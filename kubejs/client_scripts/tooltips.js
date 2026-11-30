@@ -4,12 +4,6 @@
 let $Move = Java.loadClass("com.cobblemon.mod.common.api.moves.Move")
 let $Moves = Java.loadClass("com.cobblemon.mod.common.api.moves.Moves")
 
-/** @import {$MutableComponent, $MutableComponent_} from "@package/net/minecraft/network/chat" */
-
-const MASCOT_COLOR = "#83BED9"
-const MASCOT_COLOR_DARK = "#537B8D"
-const SHIFT_INFO_COLOR = "#7CB3D6"
-
 const PLACEABLE_TOOLTIP = Text.of(`Placeable`).color(MASCOT_COLOR_DARK)
 const PLACEABLE_SNEAKING_TOOLTIP = PLACEABLE_TOOLTIP.copy().append([" while", Text.of(` sneaking`).color(MASCOT_COLOR)])
 const WEARABLE_TOOLTIP = Text.of(`Wearable`).color(MASCOT_COLOR_DARK)
@@ -224,12 +218,10 @@ ItemEvents.dynamicTooltips("show_modpack_debug_stuff", event => {
 	event.add(Text.gray(["🏴 ", Text.darkGray(event.item.getDescriptionId() ?? "none")]))
 
 	if (Platform.isLoaded("sounds")) {
-		/** @type {import {"@package/imb11/sounds/sound/context"}.$ItemStackSoundContext} */
 		let $ItemStackSoundContext = Java.tryLoadClass("dev.imb11.sounds.sound.context.ItemStackSoundContext")
 		if ($ItemStackSoundContext) {
 			let sound_context = new $ItemStackSoundContext()
-			/** @type {import("@package/net/minecraft/client/resources/sounds").$SoundInstance} */
-			let sound_instance = sound_context.handleContext(event.item, ID.mc("intentionally_empty"), 1.0, 1.0)
+			let sound_instance = /** @type {$SoundInstance} */ (sound_context.handleContext(event.item, ID.mc("intentionally_empty"), 1.0, 1.0))
 			event.add(Text.gray("🔊 ").append(Text.darkGray(sound_instance.getLocation())))
 		}
 	}
@@ -386,8 +378,27 @@ function subtle(text) {
 	return Text.of(text).color(MASCOT_COLOR_DARK).italic()
 }
 
+/** Shorthand for formatting text components.
+ * @param {$MutableComponent_} text @param {Array<$MutableComponent_>} params @returns {$MutableComponent} */
+// function tf(text, params) {
+// 	params.unshift("", text)
+// 	return Text.translateWithFallback.apply(this, params)
+// }
+
+// /** @param {$MutableComponent_} text @returns {$MutableComponent} */
+// function m(text) {
+// 	return Text.of(text).color(MASCOT_COLOR)
+// }
+
+// /** @param {$MutableComponent_} text @returns {$MutableComponent} */
+// function md(text) {
+// 	return Text.of(text).color(MASCOT_COLOR_DARK)
+// }
+
 const SHIFT_INFO_FOLDED_TOOLTIP = Text.translate("Hold [%s] for Summary", Text.white("Shift")).darkGray()
 const SHIFT_INFO_EXPANDED_TOOLTIP = Text.translate("Hold [%s] for Summary", Text.gray("Shift")).darkGray()
+const SHIFT_INFO_COLOR = "#7CB3D6"
+
 /**
  * @import {$ModifyItemTooltipsKubeEvent} from "@package/dev/latvian/mods/kubejs/item"
  * @import {$Ingredient_} from "@package/net/minecraft/world/item/crafting"

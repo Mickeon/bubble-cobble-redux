@@ -9,12 +9,12 @@ let $DiggerItem = Java.loadClass("net.minecraft.world.item.DiggerItem")
 
 StartupEvents.registry("item", event => {
 	/**
-	 * @param {import("@package/net/minecraft/world/entity/ai/attributes").$Attribute_} attribute
+	 * @param {$Attribute_} attribute
 	 * @param {string} id
 	 * @param {number} amount
-	 * @param {import("@package/net/minecraft/world/entity/ai/attributes").$AttributeModifier$Operation_} operation
-	 * @param {import("@package/net/minecraft/world/entity").$EquipmentSlotGroup_} slot
-	 * @returns {import("@package/net/minecraft/world/item/component").$ItemAttributeModifiers$Entry_}
+	 * @param {$AttributeModifier$Operation_} operation
+	 * @param {$EquipmentSlotGroup_} slot
+	 * @returns {$ItemAttributeModifiers$Entry_}
 	 */
 	function modifier(attribute, amount, operation, id, slot) {
 		return {attribute: attribute, slot: slot, modifier: {amount: amount, id: id, operation: operation}}
@@ -51,8 +51,8 @@ StartupEvents.modifyCreativeTab("minecraft:tools_and_utilities", event => {
 })
 
 // TODO: Should be called on both clients and servers, ideally. Currently only on server.
-/** @param {import("@package/dev/latvian/mods/kubejs/block").$BlockRightClickedKubeEvent} event */
-global.use_trowel_on_block = function (event) {
+/** @param {$BlockRightClickedKubeEvent} event */
+global.use_trowel_on_block = function(event) {
 	const player = event.player
 	const level = event.level
 	const hand = event.hand

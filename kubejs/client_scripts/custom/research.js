@@ -1,9 +1,4 @@
 
-let $KubeJSScreen = Java.loadClass("dev.latvian.mods.kubejs.gui.KubeJSScreen");
-let $Button$Builder = Java.loadClass("net.minecraft.client.gui.components.Button$Builder")
-let $Tooltip = Java.loadClass("net.minecraft.client.gui.components.Tooltip")
-let $ScreenEvent$Init$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Init$Post")
-
 /**
  * @import {$KubeJSMenu, $InventoryKJSSlot} from "@package/dev/latvian/mods/kubejs/gui"
  */

@@ -8,7 +8,6 @@ let $ScaleEasings = Java.loadClass("virtuoel.pehkui.api.ScaleEasings")
 
 /** @param {$Entity} entity */
 function is_creeper(entity) {
-	// return (entity.type == "minecraft:creeper" || entity.type == "undergroundworlds:icy_creeper")
 	return entity instanceof $Creeper
 }
 
@@ -73,8 +72,7 @@ EntityEvents.beforeHurt("minecraft:player", event => {
 			player.unlockAdvancement("bubble_cobble:custom/bad_dream")
 		}
 
-		/** @type {import("@package/net/minecraft/world/entity/monster/warden").$Warden} */
-		const warden = event.source.getActual()
+		const warden = /** @type {import("@package/net/minecraft/world/entity/monster/warden").$Warden} */ (event.source.getActual())
 		warden.clearAnger(player)
 		event.cancel()
 		return
@@ -87,8 +85,7 @@ NativeEvents.onEvent($ProjectileImpactEvent, event => {
 	if (event.projectile.type != "minecraft:fireball" || event.projectile.owner?.type != "minecraft:ghast") {
 		return
 	}
-	/** @type {import("@package/net/minecraft/world/entity/projectile").$Fireball} */
-	const fireball = event.projectile
+	const fireball = /** @type {import("@package/net/minecraft/world/entity/projectile").$Fireball} */ (event.projectile)
 
 	if (event.rayTraceResult.type == "entity") {
 		let first_collided_player = /** @type {$Player} */ (fireball.level.getEntitiesWithin(AABB.ofBlock(event.rayTraceResult.location)).filterPlayers().first)

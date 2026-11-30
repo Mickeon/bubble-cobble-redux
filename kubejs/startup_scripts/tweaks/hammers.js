@@ -1,8 +1,7 @@
 // requires: justhammers
 
 /**
- * @import {$Tool} from "@package/net/minecraft/world/item/component"
- * @import {$Tool$Rule} from "@package/net/minecraft/world/item/component"
+ * @import {$Tool, $Tool$Rule} from "@package/net/minecraft/world/item/component"
  */
 
 ItemEvents.modification(event => {
@@ -13,10 +12,8 @@ ItemEvents.modification(event => {
 
 		const axe_breaking_speed = is_stone ? 3.0 : 5.0
 		const ore_breaking_speed = is_stone ? 2.0 : 4.0
-		/** @type {$Tool} */
-		const tool = modified.componentMap.get("minecraft:tool")
-		/** @type {$List<$Tool$Rule>} */
-		const rules = Utils.newList()
+		const tool = /** @type {$Tool} */ (modified.componentMap.get("minecraft:tool"))
+		const rules = /** @type {$List<$Tool$Rule>} */ (Utils.newList())
 		rules.addAll(tool.rules())
 		rules.add({speed: axe_breaking_speed, blocks: "#minecraft:mineable/axe", correctForDrops: true})
 		rules.add({speed: axe_breaking_speed, blocks: "#c:glass_blocks", correctForDrops: false})

@@ -1,6 +1,5 @@
 // requires: fieldguide
 /**
- * @import {$MinecraftServer} from "@package/net/minecraft/server"
  * @import {$KubeBlockEntity, $InventoryAttachment$Wrapped} from "@package/dev/latvian/mods/kubejs/block/entity"
  */
 
@@ -38,7 +37,7 @@ StartupEvents.registry("item", event => {
 			.finishUsing((item_stack, level, living_entity) => global.finish_using_magazine(item_stack, level, living_entity))
 })
 
-/** @type {import("@package/dev/latvian/mods/kubejs/item").$ItemBehavior$FinishUsingCallback_} */
+/** @type {$ItemBehavior$FinishUsingCallback_} */
 global.finish_using_magazine = function(item_stack, level, living_entity) {
 	if (level.isClientSide()) {
 		return item_stack

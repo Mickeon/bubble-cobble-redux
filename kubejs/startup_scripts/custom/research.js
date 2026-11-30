@@ -61,7 +61,7 @@ global.research_station_on_right_click = function(event) {
 const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 	Station: {
 		// There's no other way, I need to know which players are interacting with what station.
-		/** @type {import("@package/java/util").$Map<$Player, $KubeBlockEntity>} */
+		/** @type {$Map<$Player, $KubeBlockEntity>} */
 		player_to_station_table: Utils.newMap(),
 
 		/** @param {$Player} @returns {$KubeBlockEntity?} */

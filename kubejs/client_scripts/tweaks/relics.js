@@ -1,8 +1,6 @@
 // requires: relics
 
-let $RenderTooltipEvent$Color = Java.loadClass("net.neoforged.neoforge.client.event.RenderTooltipEvent$Color")
 let $MovementInputUpdateEvent = Java.loadClass("net.neoforged.neoforge.client.event.MovementInputUpdateEvent")
-let $AbstractContainerScreen = Java.loadClass("net.minecraft.client.gui.screens.inventory.AbstractContainerScreen")
 
 ItemEvents.modifyTooltips(event => {
 	event.add("relics:ring_of_the_seven_deadly_sins", {shift: false}, [
@@ -72,24 +70,3 @@ NativeEvents.onEvent($MovementInputUpdateEvent, event => {
 		event.input.forwardImpulse = 0
 	}
 })
-
-/*
-NativeEvents.onEvent($RenderTooltipEvent$Color, event => {
-	if (!event.itemStack.has("relics:data") || !Client.player.input.up) {
-		return
-	}
-
-	const screen = Client.getCurrentScreen()
-	if (!(screen instanceof $AbstractContainerScreen) || !screen.hoveredSlot || screen.hoveredSlot.isFake()) {
-		return
-	}
-
-	// Decent, but doesn't fully stop movement.
-	// Client.player.setMotionX(Client.player.getMotionX() * 0.01)
-	// Client.player.setMotionZ(Client.player.getMotionZ() * 0.01)
-	Client.player.input.shiftKeyDown = true
-
-	researching_relic = true
-	Client.scheduleInTicks(1, () => researching_relic = false)
-})
-*/

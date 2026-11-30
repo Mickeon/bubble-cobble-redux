@@ -1,20 +1,8 @@
 // requires: mod_sets
 
-/**
- * @import {$GuiEventListener} from "@package/net/minecraft/client/gui/components/events"
- * @import {$Button} from "@package/net/minecraft/client/gui/components"
- */
-
-let $Button = Java.loadClass("net.minecraft.client.gui.components.Button")
-let $Tooltip = Java.loadClass("net.minecraft.client.gui.components.Tooltip")
-let $PauseScreen = Java.loadClass("net.minecraft.client.gui.screens.PauseScreen")
-let $TitleScreen = Java.loadClass("net.minecraft.client.gui.screens.TitleScreen")
-let $Button$Builder = Java.loadClass("net.minecraft.client.gui.components.Button$Builder")
-let $ScreenEvent$Init$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Init$Post")
-// let $ModsButton = Java.loadClass("net.neoforged.neoforge.client.gui.widget.ModsButton")
-
 // https://github.com/SettingDust/ModSets/blob/main/src/common/game/main/java/settingdust/mod_sets/game/ModSetsConfigScreenGenerator.java
 let $ModSetsConfigScreenGenerator = Java.loadClass("settingdust.mod_sets.game.ModSetsConfigScreenGenerator")
+let $TitleScreen = Java.loadClass("net.minecraft.client.gui.screens.TitleScreen")
 
 const MODS_TEXT = Text.translate("fml.menu.mods").getString()
 const SERVER_LINKS_TEXT = Text.translate("menu.server_links").getString()

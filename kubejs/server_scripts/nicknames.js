@@ -21,7 +21,7 @@ const TEXT_NICKNAME_HINT = Text.join(
 	Text.of(` 🧊 If you don't know what you're doing, make yourself a nice nickname by clicking on `),
 	Text.of(`this website`).aqua().underlined().clickOpenUrl("https://text.datapackhub.net/").hover("https://text.datapackhub.net/"),
 	Text.of(` On the bottom-left, click on "1.21.9+" and set it to "pre-1.21.5". Write something down, then click on the Copy icon on the bottom-left.`),
-).color("#83BED9")
+).color(MASCOT_COLOR)
 
 // ServerEvents.loaded(event => {
 // 	nicknames = try_read_and_parse_json(NICKNAME_JSON_PATH) ?? {}

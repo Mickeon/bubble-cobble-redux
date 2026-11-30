@@ -106,8 +106,7 @@ if (Platform.isLoaded("discord_chat_mod")) {
 }
 
 ServerEvents.basicCommand("currentstructure", event => {
-	/** @type {import("@package/net/minecraft/server/level").$ServerLevel} */
-	const level = event.level
+	const level = /** @type {$ServerLevel} */ (event.level)
 
 	const block_pos = event.block.getPos()
 	const structure_manager = level.structureManager()

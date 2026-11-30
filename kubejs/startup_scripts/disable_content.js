@@ -41,11 +41,6 @@ const DISABLED_ITEMS = [
 	// "artifacts:crystal_heart", // Needs balancing. Too many hearts at max.
 	// "artifacts:helium_flamingo", // Needs balancing. Ridiculous air time at max. Also kind of broken due to crawling keybind?
 ]
-// if (Item.exists("minecraft:copper_nugget")) { // Items do not exist yet at this stage.
-if (Platform.isLoaded("vanillabackport")) {
-	// In favour of Minecraft's own Copper Nugget.
-	DISABLED_ITEMS.push("create:copper_nugget")
-}
 
 /** @type {Array<RegistryTypes.Item>} */
 const DISABLED_ITEM_EXCEPTIONS = [
@@ -58,9 +53,15 @@ const DISABLED_ITEM_EXCEPTIONS = [
 	"gag:time_sand_pouch"
 ]
 
-global.get_disabled_ingredient = exports.get_disabled_ingredient = function () {
-	// Bit of a cache.
-	return Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	SECOND).get()
+// if (Item.exists("minecraft:copper_nugget")) { // Items do not exist yet at this stage.
+if (Platform.isLoaded("vanillabackport")) {
+	// In favour of Minecraft's own Copper Nugget.
+	DISABLED_ITEMS.push("create:copper_nugget")
+}
+
+let lazy_disabled_ingredient = Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	MINUTE)
+const get_disabled_ingredient = global.get_disabled_ingredient = exports.get_disabled_ingredient = function () {
+	return lazy_disabled_ingredient.get() // Bit of a cache.
 }
 
 /** @type {Array<RegistryTypes.Fluid>} */
@@ -84,7 +85,7 @@ global.HIDDEN_MOB_EFFECTS = exports.HIDDEN_MOB_EFFECTS = [
 ]
 
 NativeEvents.onEvent("lowest", $BuildCreativeModeTabContentsEvent, event => {
-	let evaluated_items = global.get_disabled_ingredient().stackArray
+	let evaluated_items = get_disabled_ingredient().stackArray
 	// console.log("Hiding the following items: " + evaluated_items)
 	for (const item of evaluated_items) {
 		event.remove(item, "parent_and_search_tabs")

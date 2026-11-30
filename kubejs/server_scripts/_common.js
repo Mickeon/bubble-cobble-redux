@@ -2,18 +2,22 @@
 
 /**
  * @import {$Player} from "@package/net/minecraft/world/entity/player"
- * @import {$ServerPlayer} from "@package/net/minecraft/server/level"
+ * @import {$ServerPlayer, $ServerLevel} from "@package/net/minecraft/server/level"
  * @import {$ItemStack} from "@package/net/minecraft/world/item"
  * @import {$ScheduledEvents$ScheduledEvent} from "@package/dev/latvian/mods/kubejs/util"
  * @import {$PotionContents} from "@package/net/minecraft/world/item/alchemy"
  * @import {$Entity} from "@package/net/minecraft/world/entity"
  * @import {$Level} from "@package/net/minecraft/world/level"
  * @import {$SoundEvent_, $SoundSource_} from "@package/net/minecraft/sounds"
+ * @import {$ServerLevel} from "@package/net/minecraft/server/level"
+ * @import {$CompoundTag} from "@package/net/minecraft/nbt"
  */
 
 /** @import {} from "../startup_scripts/_common" */
 this.SEC = global.SEC
 this.MIN = global.MIN
+this.MASCOT_COLOR = global.MASCOT_COLOR
+this.MASCOT_COLOR_DARK = global.MASCOT_COLOR_DARK
 this.play_sound_globally = global.play_sound_globally
 this.remap = global.remap
 this.is_eligible_for_easter_egg = global.is_eligible_for_easter_egg

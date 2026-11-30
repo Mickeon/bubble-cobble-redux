@@ -4,17 +4,24 @@ Platform.setModName("kubejs", "KubeJS (Bubble Cobble)")
 Platform.setModName("bubble_cobble", "Bubble Cobble")
 
 let $Player = Java.loadClass("net.minecraft.world.entity.player.Player")
+let $Level = Java.loadClass("net.minecraft.world.level.Level")
 let $FoodBuilder = Java.loadClass("dev.latvian.mods.kubejs.item.FoodBuilder")
 let $ItemAttributeModifiers = Java.loadClass("net.minecraft.world.item.component.ItemAttributeModifiers")
 
 /**
  * @import {RegistryTypes, SpecialTypes} from "@special/types"
- * @import {$List} from "@package/java/util"
+ * @import {$List, $Map} from "@package/java/util"
  * @import {$ItemStack} from "@package/net/minecraft/world/item"
  * @import {$Player} from "@package/net/minecraft/world/entity/player"
  * @import {$LivingEntity} from "@package/net/minecraft/world/entity"
+ * @import {$Level} from "@package/net/minecraft/world/level"
+ * @import {$MinecraftServer} from "@package/net/minecraft/server"
  * @import {$SoundEvent_, $SoundSource_} from "@package/net/minecraft/sounds"
- * @import {$ItemPredicate_} from "@package/dev/latvian/mods/kubejs/item"
+ * @import {$ItemPredicate_, $ItemBehavior$FinishUsingCallback_, $ItemBehavior$UseCallback_, $ItemBehavior$FinishUsingCallback_} from "@package/dev/latvian/mods/kubejs/item"
+ * @import {$BlockRightClickedKubeEvent} from "@package/dev/latvian/mods/kubejs/block"
+ * @import {$Attribute_, $AttributeModifier$Operation_} from "@package/net/minecraft/world/entity/ai/attributes"
+ * @import {$EquipmentSlotGroup_} from "@package/net/minecraft/world/entity"
+ * @import {$ItemAttributeModifiers$Entry_} from "@package/net/minecraft/world/item/component"
  *
  * @typedef {import("@package/dev/latvian/mods/kubejs/item").$ItemModificationKubeEvent$ItemModifications} $ItemModifications
  * @typedef {import("@package/dev/latvian/mods/kubejs/block").$BlockModificationKubeEvent$BlockModifications} $BlockModifications
@@ -22,6 +29,8 @@ let $ItemAttributeModifiers = Java.loadClass("net.minecraft.world.item.component
 
 const SEC = 20 // How many ticks in a second.
 const MIN = SEC * 60 // How many ticks in a minute.
+const MASCOT_COLOR = "#83BED9"
+const MASCOT_COLOR_DARK = "#537B8D"
 
 /** @param {number} value @param {number} min1 @param {number} max1 @param {number} min2 @param {number} max2 */
 function remap(value, min1, max1, min2, max2) {
@@ -105,6 +114,8 @@ let exports = {}
 
 global.SEC = SEC
 global.MIN = MIN
+global.MASCOT_COLOR = MASCOT_COLOR
+global.MASCOT_COLOR_DARK = MASCOT_COLOR_DARK
 global.remap = remap
 global.play_sound_globally = play_sound_globally
 global.is_eligible_for_easter_egg = is_eligible_for_easter_egg

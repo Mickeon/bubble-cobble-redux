@@ -1,7 +1,3 @@
-let $CatVariant = Java.loadClass("net.minecraft.world.entity.animal.CatVariant")
-let $ServerPlayer = Java.loadClass("net.minecraft.server.level.ServerPlayer")
-let $DimensionTransition = Java.loadClass("net.minecraft.world.level.portal.DimensionTransition")
-
 
 ItemEvents.modification(event => {
 	event.modify("cobblemon:ice_stone", /** @param {$ItemModifications} item */ item => {
@@ -26,7 +22,7 @@ StartupEvents.registry("item", event => {
 	event.create("bubble_cobble:blue_mascot_cat")
 			.displayName("Sopping Wet Thing")
 			.rarity("rare")
-			.tooltip(Text.of(`Shake him comedically for some cool noises!`).color("#83BED9"))
+			.tooltip(Text.of(`Shake him comedically for some cool noises!`).color(MASCOT_COLOR))
 			.useAnimation("brush")
 			.useDuration(item_stack => 30)
 			.use((level, player, hand) => {
@@ -128,7 +124,7 @@ StartupEvents.registry("item", event => {
 			.displayName("Super Ghostbusters")
 			.unstackable()
 			.rarity("rare")
-			.tooltip(Text.of(`Why the fuck is all the modpack full of ghost?`).color("#83BED9"))
+			.tooltip(Text.of(`Why the fuck is all the modpack full of ghost?`).color(MASCOT_COLOR))
 			.useAnimation("toot_horn")
 			.useDuration(item_stack => 30)
 			.use((level, player, hand) => {
@@ -206,7 +202,7 @@ ForgeEvents.onEvent("net.minecraftforge.event.entity.ProjectileImpactEvent", eve
 	}
 })
 */
-/** @param {import("@package/net/minecraft/server").$MinecraftServer} server */
+/** @param {$MinecraftServer} server */
 function find_mickeon(server) {
 	const player_list = server.getPlayerList()
 	return player_list.getPlayerByName("Mickeon")
@@ -214,6 +210,7 @@ function find_mickeon(server) {
 
 
 StartupEvents.registry("cat_variant", event => {
+	let $CatVariant = Java.loadClass("net.minecraft.world.entity.animal.CatVariant")
 	event.createCustom("bubble_cobble:pipi", () => new $CatVariant("bubble_cobble:textures/entity/cat/pipi.png"))
 })
 

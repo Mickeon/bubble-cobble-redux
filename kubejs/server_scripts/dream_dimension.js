@@ -487,9 +487,9 @@ const DreamDimension = {
 		let $Moves = Java.loadClass("com.cobblemon.mod.common.api.moves.Moves")
 		let $Stats = Java.loadClass("com.cobblemon.mod.common.api.pokemon.stats.Stats")
 
-		let p = /** @type {$PokemonEntity}} */ (null)
+		let p = /** @type {$PokemonEntity} */ (null)
 		level.spawnEntity("cobblemon:pokemon", entity => {
-			const pokemon_entity = /** @type {$PokemonEntity}} */ (entity)
+			const pokemon_entity = /** @type {$PokemonEntity} */ (entity)
 			const pokemon = pokemon_entity.getPokemon()
 			pokemon.setSpecies($PokemonSpecies.getByName("darkrai"))
 			pokemon.setLevel(100)

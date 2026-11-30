@@ -3,9 +3,6 @@
 /** @import {SellingManager} from "../../startup_scripts/custom/capitalism" */
 this.SellingManager = global.SellingManager
 
-let $KubeJSScreen = Java.loadClass("dev.latvian.mods.kubejs.gui.KubeJSScreen");
-// let $ScreenEvent$Init$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Init$Post")
-
 
 // NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 // 	if (!(event.screen instanceof $KubeJSScreen) || event.screen.getTitle().getString() != "Shipping Bin") {

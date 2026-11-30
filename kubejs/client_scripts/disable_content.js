@@ -9,12 +9,8 @@ RecipeViewerEvents.removeEntriesCompletely("fluid", event => {
 })
 
 ItemEvents.modifyTooltips(event => {
-	try {
 	event.add(get_disabled_ingredient(), [
 		Text.of(`This is supposed to be disabled...`).color("red_dye"),
 		Text.of(`How are you seeing this!?`).color("red"),
 	])
-	} catch (error) {
-	console.error(error)
-	}
 })

@@ -200,13 +200,11 @@ ServerEvents.tags("block", event => {
 // Also help whoever is in quicksand with thumbs up.
 PlayerEvents.decorateChat(event => {
 	const speaker = event.player
-	/** @type {string} */
 	const message = event.message
 	if (message.toLowerCase() == "hi") {
 		// const nearby_pokemon = speaker.level.getEntitiesWithin(AABB.CUBE.inflate(4).move(speaker.x, speaker.y, speaker.z)).filterSelector("@n[type=cobblemon:pokemon, nbt={Pokemon:{PokemonOriginalTrainerType:NONE}}]").first
 		let traced = speaker.rayTrace()
-		/** @type {$PokemonEntity} */
-		let attacker = traced.entity
+		let attacker = /** @type {$PokemonEntity} */ (traced.entity)
 		if (attacker?.type == "cobblemon:pokemon" && attacker?.nbt.getCompound("Pokemon").get("PokemonOriginalTrainerType") == "NONE") {
 			attacker.cry()
 			attacker.lookAt("eyes", speaker.eyePosition)

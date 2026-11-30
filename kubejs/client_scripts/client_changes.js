@@ -95,14 +95,13 @@ ClientEvents.highlight(event => {
 
 /*
 // I don't understand and I wish I did.
-const { $CreativeModeInventoryScreen } = require("@package/net/minecraft/client/gui/screens/inventory")
-const { $ScreenEvent$MouseDragged$Pre } = require("@package/net/neoforged/neoforge/client/event")
-const { $ScreenEvent$MouseDragged$Post } = require("@package/net/neoforged/neoforge/client/event")
-const { $ScreenEvent$MouseScrolled$Pre } = require("@package/net/neoforged/neoforge/client/event")
-const { $ScreenEvent$MouseScrolled$Post } = require("@package/net/neoforged/neoforge/client/event")
+let $CreativeModeInventoryScreen = Java.loadClass("net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen");
+let $ScreenEvent$MouseDragged$Pre = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$MouseDragged$Pre");
+let $ScreenEvent$MouseDragged$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$MouseDragged$Post");
+let $ScreenEvent$MouseScrolled$Pre = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$MouseScrolled$Pre");
+let $ScreenEvent$MouseScrolled$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$MouseScrolled$Post");
 if (Platform.isLoaded("item_interactions_mod")) {
 	console.log("Hi")
-	let $ScreenEvent$Init$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Init$Post")
 	NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 		if (!(event.screen instanceof $CreativeModeInventoryScreen)) {
 			return
@@ -138,6 +137,21 @@ if (Platform.isLoaded("item_interactions_mod")) {
 	})
 }
 */
+
+let $Creeper = Java.loadClass("net.minecraft.world.entity.monster.Creeper")
+
+/** @param {$Entity} entity */
+function is_creeper(entity) {
+	return entity instanceof $Creeper
+}
+
+LevelEvents.beforeExplosion(event => {
+	const { exploder } = event
+	if (!exploder || !is_creeper(exploder) || exploder.tags.contains("kubejs.exploding_safely")) {
+		return
+	}
+	event.cancel()
+})
 
 
 if (Platform.isLoaded("smartkeyprompts")) {

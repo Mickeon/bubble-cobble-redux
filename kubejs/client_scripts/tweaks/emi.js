@@ -274,7 +274,6 @@ NativeEvents.onEvent($RenderTooltipEvent$Pre, event => {
 // /** @import {$AbstractWidget} from "@package/net/minecraft/client/gui/components" */
 // // https://github.com/emilyploszaj/emi/blob/1.21/xplat/src/main/java/dev/emi/emi/screen/EmiScreenManager.java
 // let $EmiScreenManager = Java.loadClass("dev.emi.emi.screen.EmiScreenManager")
-// let $AbstractContainerScreen  = Java.loadClass("net.minecraft.client.gui.screens.inventory.AbstractContainerScreen")
 // NativeEvents.onEvent("highest", $ScreenEvent$Render$Pre, event => {
 // 	console.log(event.screen.getMenu)
 // 	if (!event.screen instanceof $AbstractContainerScreen) {

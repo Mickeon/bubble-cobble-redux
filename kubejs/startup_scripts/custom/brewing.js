@@ -1,15 +1,12 @@
 // requires: brewinandchewin
 let $ThrowableItemProjectile = Java.loadClass("net.minecraft.world.entity.projectile.ThrowableItemProjectile")
 let $ProjectileImpactEvent = Java.loadClass("net.neoforged.neoforge.event.entity.ProjectileImpactEvent")
-let $Projectile = Java.loadClass("net.minecraft.world.entity.projectile.Projectile")
-let $Level = Java.loadClass("net.minecraft.world.level.Level")
 let $Item$Properties = Java.loadClass("net.minecraft.world.item.Item$Properties")
 let $BoozeItem = Java.loadClass("umpaz.brewinandchewin.common.item.BoozeItem")
 let $ItemBuilder = Java.loadClass("dev.latvian.mods.kubejs.item.ItemBuilder")
 
 /**
- * @import {$Level} from "@package/net/minecraft/world/level"
- * @import {$Projectile} from "@package/net/minecraft/world/entity/projectile"
+ * @import {$ThrowableItemProjectile} from "@package/net/minecraft/world/entity/projectile"
  * @import {$RegistryKubeEvent} from "@package/dev/latvian/mods/kubejs/registry"
  */
 
@@ -162,7 +159,7 @@ NativeEvents.onEvent($ProjectileImpactEvent, event => {
 global.release_firebomb_whiskey = function(item_stack, level, entity, remaining_ticks) {
 	const speed = remap(remaining_ticks, 30, 0, 0.75, 1.25)
 
-	/**@type {$Projectile} */
+	/**@type {$ThrowableItemProjectile} */
 	const projectile = level.createEntity("minecraft:potion")
 	projectile.mergeNbt({Item: Item.of("bubble_cobble:firebomb_whiskey")})
 	projectile.x = entity.x

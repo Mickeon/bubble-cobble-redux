@@ -1,3 +1,4 @@
+let $DimensionTransition = Java.loadClass("net.minecraft.world.level.portal.DimensionTransition")
 let $RegisterBrewingRecipesEvent = Java.loadClass("net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent")
 
 StartupEvents.registry("mob_effect", event => {
@@ -22,7 +23,7 @@ NativeEvents.onEvent($RegisterBrewingRecipesEvent, event => {
 
 /** @param {$LivingEntity} entity */
 global.begone_effect = function(entity) {
-	if (entity instanceof $ServerPlayer) {
+	if (entity.isServerPlayer()) {
 		let dimension_transition = entity.findRespawnPositionAndUseSpawnBlock(false, $DimensionTransition.DO_NOTHING)
 		let spawn_pos = dimension_transition.pos()
 		entity.playNotifySound("minecraft:entity.enderman.teleport", "players", 1.0, 1.0)

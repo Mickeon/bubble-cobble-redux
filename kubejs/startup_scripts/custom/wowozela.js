@@ -18,7 +18,7 @@ StartupEvents.modifyCreativeTab("minecraft:tools_and_utilities", event => {
 	event.add("bubble_cobble:wowozela")
 })
 
-/** @type {import("@package/dev/latvian/mods/kubejs/item").$ItemBehavior$UseCallback_} */
+/** @type {$ItemBehavior$UseCallback_} */
 global.start_using_wowozela = function(level, player, hand) {
 	if (level.isClientSide()) {
 		return true
@@ -33,7 +33,7 @@ global.start_using_wowozela = function(level, player, hand) {
 	return true
 }
 
-/** @type {import("@package/dev/latvian/mods/kubejs/item").$ItemBehavior$FinishUsingCallback_} */
+/** @type {$ItemBehavior$FinishUsingCallback_} */
 global.release_using_wowozela = function(item_stack, level, entity) {
 	if (level.isClientSide()) {
 		return item_stack

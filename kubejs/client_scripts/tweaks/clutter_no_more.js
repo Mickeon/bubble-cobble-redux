@@ -1,10 +1,5 @@
 // requires: clutternomore
 
-/**
- * @import {$Item} from "@package/net/minecraft/world/item"
- * @import {$List} from "@package/java/util"
- */
-
 let $ShapeMap = Java.loadClass("dev.tazer.clutternomore.shape.ShapeMap")
 
 let shapes = /** @type {$List<$Item>?} */ (null)
@@ -24,7 +19,7 @@ ItemEvents.dynamicTooltips("show_available_shapes", event => {
 		return
 	}
 
-	let hovered_slot = /** @type {import("@package/net/minecraft/world/inventory").$Slot} */ (Client.getCurrentScreen()?.hoveredSlot)
+	let hovered_slot = /** @type {$Slot} */ (Client.getCurrentScreen()?.hoveredSlot)
 	if (!(hovered_slot) || hovered_slot.isFake() || !hovered_slot.allowModification(Client.player)) {
 		return
 	}
@@ -77,7 +72,6 @@ ItemEvents.dynamicTooltips("show_available_shapes", event => {
 // No More Clutter executes its block-changing logic there.
 
 let $NeoForge = Java.loadClass("net.neoforged.neoforge.common.NeoForge")
-let $AbstractContainerScreen = Java.loadClass("net.minecraft.client.gui.screens.inventory.AbstractContainerScreen")
 let $ScreenEvent$KeyPressed$Pre = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$KeyPressed$Pre")
 let $ScreenEvent$KeyPressed$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$KeyPressed$Post")
 
