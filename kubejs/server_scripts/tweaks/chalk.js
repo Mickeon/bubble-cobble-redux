@@ -81,12 +81,72 @@ ServerEvents.generateData("after_mods", event => {
 
 })
 
-// if (Platform.isLoaded("fieldguide")) {
-// // Unlock character marks depending depending on how many
-// FieldGuideEvents.entryUnlocked(event => {
-// 	event.unlockedCount
-// })
-// }
+if (Platform.isLoaded("fieldguide") && Platform.isLoaded("chalk_chars")) {
+// Unlock character marks depending depending on how many Field Guide entries have been unlocked.
+let total_characters = 0
+ServerEvents.generateData("after_mods", event => {
+	let order = 0
+	function mark_char(name, group) {
+		event.json(`chalk_chars:chalk/mark_symbol/${name}`, {
+			texture: `chalk_chars:block/mark/${name}`,
+			group: group,
+			group_priority: order,
+			required_advancement: `bubble_cobble:fieldguide/unlock_entries_` + order,
+			orientation_behavior: "up_down_cardinal"
+		})
+
+		event.json(`bubble_cobble:advancement/fieldguide/unlock_entries_` + order, {
+			parent: order > 0 ? `bubble_cobble:fieldguide/unlock_entries_` + (order - 1) : undefined,
+			criteria: {
+				impossible: {
+					trigger: "minecraft:impossible"
+				}
+			}
+		})
+		order += 1
+	}
+
+	for (let char of "abcdefghijklmnopqrstuvwxyz") {
+		mark_char(char + "_uppercase", "letters")
+	}
+	for (let char of ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]) {
+		mark_char(char, "numbers")
+	}
+	for (let char of [
+		"period", "comma", "semicolon", "colon",
+		"question", "exclamation", "hyphen", "underscore",
+		"tilde", "at", "hash", "ampersand",
+		"left_angle_braket", "right_angle_braket", "left_parenthesis", "right_parenthesis",
+		"left_square_braket", "right_square_braket", "left_brace", "right_brace",
+		"caret", "slash", "pipe", "backslash",
+		"plus", "minus", "equals", "asterisk",
+		"percent", "dollar", "apostrophe", "quotation",
+	]) {
+		mark_char(char, "punctuation")
+	}
+	total_characters = order
+})
+
+FieldGuideEvents.entryUnlocked(event => {
+	let player = /** @type {$ServerPlayer} */ (event.player)
+	let unlock_factor = KMath.clamp(Math.floor(event.unlockedCount / 2), 0, total_characters)
+	console.log(unlock_factor)
+	for (let i = 0; i < unlock_factor; i++) {
+		let advancement = "bubble_cobble:fieldguide/unlock_entries_" + i
+		if (player.isAdvancementDone(advancement)) {
+			continue
+		}
+		// Imitates what Chalk itself does when marks are unlocked.
+		player.unlockAdvancement(advancement)
+		if (!player.cooldowns.isOnCooldown("chalk:chalk")) {
+			// Spam prevention.
+			player.addItemCooldown("chalk:chalk", 10)
+			player.statusMessage = "You discovered how to draw a new mark with §bChalk§r!"
+			player.playNotifySound("chalk:item.chalk.draw", "players", 0.5, 1.0)
+		}
+	}
+})
+}
 
 // TODO: Split Chalk into Arts 'n' Crafts' Chalk sticks.
 // ServerEvents.modifyRecipeResult("", event => {
