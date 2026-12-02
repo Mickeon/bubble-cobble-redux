@@ -58,6 +58,10 @@ if (Platform.isLoaded("vanillabackport")) {
 	// In favour of Minecraft's own Copper Nugget.
 	DISABLED_ITEMS.push("create:copper_nugget")
 }
+if (Platform.isLoaded("chalk")) {
+	// In favour of Chalk's own Chalk sticks.
+	DISABLED_ITEMS.push(/^arts_and_crafts:.*_chalk_stick/)
+}
 
 let lazy_disabled_ingredient = Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	MINUTE)
 const get_disabled_ingredient = global.get_disabled_ingredient = exports.get_disabled_ingredient = function () {

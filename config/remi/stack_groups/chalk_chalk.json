@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+	"id": "chalk:chalk",
+  "name": "Chalk Sticks",
+  "contents": [
+    "chalk:chalk"
+  ]
+}

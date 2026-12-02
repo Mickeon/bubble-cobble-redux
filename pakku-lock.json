@@ -1388,6 +1388,82 @@
             ]
         },
         {
+            "pakku_id": "c2a02pT89uLLZue9",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "chalk-mod"
+            },
+            "name": {
+                "modrinth": "Chalk"
+            },
+            "id": {
+                "modrinth": "YWGP4Y1d"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chalk-neoforge-1.21.1-2.0.4.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YWGP4Y1d/versions/KaChwzyu/chalk-neoforge-1.21.1-2.0.4.jar",
+                    "id": "KaChwzyu",
+                    "parent_id": "YWGP4Y1d",
+                    "hashes": {
+                        "sha512": "3c0041c53f0031c057474631cb8ee30153d5c800f30fae1843a7ffb7bbcb74b18a805be95281e7096a92f1910cc8f7826a16023baa7afbda87c803ca423b7cf4",
+                        "sha1": "4944bcca10de0ff2c75aaed3ab898338f1433ebf"
+                    },
+                    "required_dependencies": [],
+                    "size": 793033,
+                    "date_published": "2026-11-27T14:59:10.630226Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "cyNp68dS07vwg0zw",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "chalk-chars"
+            },
+            "name": {
+                "modrinth": "Chalk: Chars"
+            },
+            "id": {
+                "modrinth": "YnpOJT0H"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chalk-chars-1.0.1.jar",
+                    "mc_versions": [
+                        "26.3",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YnpOJT0H/versions/xDozkIFm/chalk-chars-1.0.1.jar",
+                    "id": "xDozkIFm",
+                    "parent_id": "YnpOJT0H",
+                    "hashes": {
+                        "sha512": "2526786dc40924077b50235cf65fe061f7f1c13341933654da035709a70e8517cccffc3c94daa319ce2df09dade84e747a6a9f65a49b35284a100c4a11f1f9c6",
+                        "sha1": "0fddad57523e96dc417793c4c5130220193b51c9"
+                    },
+                    "required_dependencies": [],
+                    "size": 102095,
+                    "date_published": "2026-11-09T14:46:57.561830Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "9nab4Ydt0ALdQtHO",
             "type": "MOD",
             "side": "CLIENT",
