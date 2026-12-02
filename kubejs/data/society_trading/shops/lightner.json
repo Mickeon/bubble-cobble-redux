@@ -1,8 +1,11 @@
 {
 	"shop_id": "lightner",
 	"name": "Lightner",
-	"display_type": "default",
-	"texture": "bubble_cobble:textures/item/blue_mascot_cat",
+	"appearance": {
+		"display_type": "default",
+		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
+	},
+	"jei_catalyst": {"id": "minecraft:soul_lantern"},
 	"block_tag": "bubble_cobble:shops/lightner",
 	"trades": [
 		{

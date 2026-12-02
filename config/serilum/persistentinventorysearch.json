@@ -19,5 +19,21 @@
 	"keepOtherTabsScrollPosition": {
 		"//": "Whether the other creative tabs keep their scroll position.",
 		"value": true
+	},
+	"keepRecipeBookSearchQuery": {
+		"//": "Whether the recipe book search query is kept when closing the screen.",
+		"value": true
+	},
+	"keepRecipeBookTab": {
+		"//": "Whether the recipe book keeps its selected tab when closing the screen.",
+		"value": true
+	},
+	"focusRecipeBookSearchOnOpen": {
+		"//": "Whether the recipe book search box is focused when it opens. The inventory key then types into it instead of closing the screen.",
+		"value": false
+	},
+	"rightClickClearsSearch": {
+		"//": "Whether right-clicking the creative or recipe book search box clears it.",
+		"value": true
 	}
 }

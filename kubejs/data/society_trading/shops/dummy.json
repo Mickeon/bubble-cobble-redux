@@ -3,8 +3,14 @@
 	"name": {
 		"translate": "Dummy test"
 	},
-	"display_type": "default",
-	"texture": "bubble_cobble:textures/item/blue_mascot_cat",
+	"appearance": {
+		"display_type": "default",
+		"texture": "bubble_cobble:textures/item/blue_mascot_cat",
+		"purchase_sound": "create:desk_bell",
+		"purchase_sound_volume": 0.1,
+		"vary_purchase_sound": false
+	},
+	"jei_catalyst": {"id": "minecraft:red_dye"},
 	"block_tag": "bubble_cobble:shops/dummy",
 	"trades": [
 		{

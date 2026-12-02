@@ -1,8 +1,11 @@
 {
 	"shop_id": "botanist",
-	"name": "botanist",
-	"display_type": "default",
-	"texture": "bubble_cobble:textures/item/blue_mascot_cat",
+	"name": "Botanist",
+	"appearance": {
+		"display_type": "default",
+		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
+	},
+	"jei_catalyst": {"id": "minecraft:birch_sapling"},
 	"block_tag": "bubble_cobble:shops/botanist",
 	"trades": [
 		{

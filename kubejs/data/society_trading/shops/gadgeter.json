@@ -1,8 +1,11 @@
 {
 	"shop_id": "gadgeter",
-	"name": "gadgeter",
-	"display_type": "default",
-	"texture": "bubble_cobble:textures/item/blue_mascot_cat",
+	"name": "Gadgeter",
+	"appearance": {
+		"display_type": "default",
+		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
+	},
+	"jei_catalyst": {"id": "create:wrench"},
 	"block_tag": "bubble_cobble:shops/gadgeter",
 	"trades": [
 		{

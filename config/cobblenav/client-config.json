@@ -11,5 +11,6 @@
   "maxCloudNumber": 8,
   "maxCloudVelocity": 6,
   "enableItemShaking": true,
-  "enableMultipleModelItems": true
+  "enableMultipleModelItems": true,
+  "obscureUncaughtPokemon": true
 }

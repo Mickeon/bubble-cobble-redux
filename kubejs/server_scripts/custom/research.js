@@ -200,8 +200,15 @@ ServerEvents.generateData("after_mods", event => {
 			{"color":"#4866E2","text":"e"},
 			{"color":"#3F52E0","text":"s"}
 		],
-		display_type: "default",
-		texture: "bubble_cobble:textures/item/blue_mascot_cat",
+		appearance: {
+			display_type: "default",
+			texture: "bubble_cobble:textures/item/blue_mascot_cat",
+			purchase_sound: "cobblemon:block.tm_machine.item_retrieve",
+			purchase_sound_volume: 0.2
+		},
+		jei_catalyst: {
+			id: "bubble_cobble:research_station"
+		},
 		trades: []
 	}
 

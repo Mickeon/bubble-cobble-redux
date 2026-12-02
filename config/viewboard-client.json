@@ -1,5 +1,5 @@
 {
-  "_help": "Edit while Minecraft is closed; restart to apply.",
+  "_help": "Valid file edits apply automatically within about one second.",
   "_simpleMode": "Keep Keyboard View; disable other features by default.",
   "simpleMode": false,
   "_compactTooltips": "true: comma lists; false: separate binding lines.",
