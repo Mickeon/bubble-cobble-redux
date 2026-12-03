@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "chalk:chalk_box"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "chalk:item.chalk_box.open",
+  "volume": 0.2
+}

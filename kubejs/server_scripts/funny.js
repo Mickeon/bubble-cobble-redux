@@ -57,9 +57,6 @@ ItemEvents.foodEaten("cobblemon:ice_stone", event => {
 })
 
 ItemEvents.foodEaten("bubble_cobble:banana_mayo_sandwich", event => {
-	if (event.level.isClientSide()) {
-		return
-	}
 	const entity = event.entity
 	if (is_eligible_for_easter_egg(entity, "SueTheMimiga")) {
 		entity.potionEffects.add("brewinandchewin:sweet_heart", 600, 1)
@@ -68,9 +65,6 @@ ItemEvents.foodEaten("bubble_cobble:banana_mayo_sandwich", event => {
 	}
 })
 ItemEvents.foodEaten(["biomesoplenty:cattail", "biomeswevegone:cattail_sprout", "biomeswevegone:fluorescent_cattail_sprout"], event => {
-	if (event.level.isClientSide()) {
-		return
-	}
 	const entity = event.entity
 	const particle_point = entity.eyePosition.add(entity.forward.scale(0.5))
 	entity.level.spawnParticles("minecraft:dust_color_transition{from_color:[1.0, 1.0, 1.0], to_color:[1.0, 0.9, 0.5], scale: 4.0}", false,

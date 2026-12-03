@@ -138,22 +138,6 @@ if (Platform.isLoaded("item_interactions_mod")) {
 }
 */
 
-let $Creeper = Java.loadClass("net.minecraft.world.entity.monster.Creeper")
-
-/** @param {$Entity} entity */
-function is_creeper(entity) {
-	return entity instanceof $Creeper
-}
-
-LevelEvents.beforeExplosion(event => {
-	const { exploder } = event
-	if (!exploder || !is_creeper(exploder) || exploder.tags.contains("kubejs.exploding_safely")) {
-		return
-	}
-	event.cancel()
-})
-
-
 if (Platform.isLoaded("smartkeyprompts")) {
 	let $PromptUtils = Java.loadClass("com.mafuyu404.smartkeyprompts.util.PromptUtils")
 	let $KeyUtils = Java.loadClass("com.mafuyu404.smartkeyprompts.util.KeyUtils")

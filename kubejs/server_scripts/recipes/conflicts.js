@@ -69,6 +69,14 @@ ServerEvents.recipes(event => {
 	// 	json.key.L = Ingredient.of("minecraft:leather")
 	// 	event.custom(json).id(recipe.getId())
 	// })
+	if (Platform.isLoaded("vanillabackport")) {
+		// Require one more material instead of a Stick in the middle.
+		event.forEachRecipe({mod: "constructionstick", id: /_stick$/}, recipe => {
+			const json = JSON.parse(recipe.json)
+			json.pattern[1] = " X "
+			event.custom(json).id(recipe.getId())
+		})
+	}
 
 	// Recipe conflict between Minecraft's Chiseled Bookshelf and Urban Decor's calendars.
 	// Note that Minecraft's recipe is changed by Clutter No More.

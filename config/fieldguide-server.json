@@ -11,7 +11,13 @@
   "enableLensItem": false,
   "requireItemToOpen": false,
   "enableCopyingPages": true,
-  "uncopyableEntries": ["entity:minecraft/wither"],
+  "uncopyableEntries": [
+    "entity:minecraft/wither"
+  ],
+  "uncopyableCategories": [
+    "fieldguide:bosses",
+    "bubble_cobble:researches"
+  ],
   "disableObtainUnlocks": false,
   "hideTabsUntilUnlocked": false,
   "enableSpyglassScanning": true,
@@ -30,6 +36,7 @@
   "showUndiscoveredNames": true,
   "hideUndiscoveredFromSearch": false,
   "hideUndiscoveredInJade": false,
+  "showVariantsInJade": true,
   "scanSpeed": 1.0,
   "minScanHitboxSize": 1.0,
   "grantXpOnScan": true,

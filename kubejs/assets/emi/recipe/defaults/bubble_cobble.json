@@ -447,8 +447,6 @@
 		"yo_hooks:iron_grappling_hook",
 		"yo_hooks:netherite_grappling_hook_alternative"
 	],
-	"tags": {},
-	"resolutions": {},
 	"disabled": [
 		"minecraft:bowl",
 		"minecraft:paper"

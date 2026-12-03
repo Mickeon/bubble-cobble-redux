@@ -1,0 +1,9 @@
+{
+  "keys": [
+    "#arts_and_crafts:chalk_sticks",
+    "chalk:chalk"
+  ],
+  "pitch": 2.0,
+  "soundEvent": "chalk:block.mark.removed",
+  "volume": 0.2
+}

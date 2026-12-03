@@ -2,7 +2,7 @@
 
 let $KubeJSScreen = Java.loadClass("dev.latvian.mods.kubejs.gui.KubeJSScreen");
 let $Button = Java.loadClass("net.minecraft.client.gui.components.Button")
-let $Button$Builder = Java.loadClass("net.minecraft.client.gui.components.Button$Builder")
+let $ImageButton = Java.loadClass("net.minecraft.client.gui.components.ImageButton");
 let $ScreenEvent$Init$Post = Java.loadClass("net.neoforged.neoforge.client.event.ScreenEvent$Init$Post")
 let $AbstractContainerScreen = Java.loadClass("net.minecraft.client.gui.screens.inventory.AbstractContainerScreen")
 let $PauseScreen = Java.loadClass("net.minecraft.client.gui.screens.PauseScreen")

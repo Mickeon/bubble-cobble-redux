@@ -4,8 +4,7 @@
  */
 
 StartupEvents.registry("block", event => {
-	event.create("bubble_cobble:newspaper_station")
-	// event.create("bubble_cobble:magazine_station")
+	event.create("bubble_cobble:magazine_station")
 			.property(BlockProperties.HORIZONTAL_FACING)
 			.soundType(SoundType.BAMBOO_WOOD)
 			.hardness(3)
@@ -76,6 +75,10 @@ global.finish_using_magazine = function(item_stack, level, living_entity) {
 		if (description) {
 			page.set("fieldguide:custom_description", description)
 		}
+		let variant_descriptions = value.getString("variant_descriptions")
+		if (variant_descriptions) {
+			page.set("fieldguide:custom_variant_descriptions", variant_descriptions)
+		}
 
 		player.give(page)
 	}
@@ -119,6 +122,7 @@ global.magazine_station_on_right_click = function(event) {
 		pages.put(key, {
 			name: item.get("fieldguide:entry_name"),
 			description: item.get("fieldguide:custom_description"),
+			variant_descriptions: item.get("fieldguide:custom_variant_descriptions"),
 		})
 
 		if (!player.isCreative()) {
@@ -167,28 +171,3 @@ global.magazine_shuffle = function(server) {
 	}
 	server.persistentData.put("chosen_pages", chosen_pages)
 }
-
-
-// What a mess of reverse-engineering. I'd rather just store the name as it comes.
-// let entry_namespace = ID.namespace(entry_id)
-// let entry_path = ID.path(entry_id)
-// let description = newspapers.getString(key)
-// console.log(`${author} ${entry_id} ${description}`)
-// let lang_key = ""
-
-// if (entry_id.startsWith("fieldguide:cobblemon/")) {
-// 	let species_and_form = entry_path.substring("cobblemon/".length)
-// 	let underscore_index = species_and_form.lastIndexOf("_")
-// 	if (underscore_index != -1) {
-// 		species_and_form = species_and_form.substring(0, underscore_index)
-// 	}
-// 	lang_key = `cobblemon.species.${species_and_form}.name`
-// } else if (Item.exists(entry_id)) {
-// 	lang_key = Item.getItem(entry_id).getDescriptionId()
-// } else if (Block.getBlock(entry_id) != Blocks.AIR) {
-// 	lang_key = Block.getBlock(entry_id).getDescriptionId()
-// } else if (Registry.of("minecraft:entity_type").contains(entry_id)) {
-// 	lang_key = `entity_type.${entry_namespace}.${entry_path}`
-// } else {
-// 	lang_key = `fieldguide.name.${entry_namespace}.${entry_path}`
-// }

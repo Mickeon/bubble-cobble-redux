@@ -30,7 +30,7 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 		return
 	}
 
-	const modsets_button = new $Button$Builder(Text.translatableWithFallback("", "Sets"), button => {
+	const modsets_button = $Button.builder(Text.translatableWithFallback("", "Sets"), button => {
 			Client.forceSetScreen($ModSetsConfigScreenGenerator.generateScreen(event.screen))
 		})
 		// .pos(screen.width * 0.5 + 104, screen.height * 0.5 - 24)

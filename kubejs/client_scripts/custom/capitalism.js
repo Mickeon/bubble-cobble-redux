@@ -4,11 +4,24 @@
 this.SellingManager = global.SellingManager
 
 
-// NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
-// 	if (!(event.screen instanceof $KubeJSScreen) || event.screen.getTitle().getString() != "Shipping Bin") {
-// 		return
-// 	}
-// })
+NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
+	if (!(event.screen instanceof $KubeJSScreen) || event.screen.getTitle().getString() != "Shipping Bin") {
+		return
+	}
+
+	let screen = event.screen
+	if (Platform.isLoaded("emi")) {
+		let emi_search_button = new $ImageButton(
+			screen.x + 158, screen.y + 6, 12, 12, {enabled: "minecraft:icon/search", enabledFocused: "minecraft:icon/search"}, button => {
+				let $EmiApi = Java.tryLoadClass("dev.emi.emi.api.EmiApi")
+				if ($EmiApi) {
+					$EmiApi.setSearchText("#bubble_cobble:sellable")
+				}
+			})
+		emi_search_button.setTooltip($Tooltip.create(Text.translateWithFallback("", "View %s items in the recipe viewer.", Text.of(`sellable`).color(MASCOT_COLOR)).color(MASCOT_COLOR_DARK)))
+		event.addListener(emi_search_button)
+	}
+})
 
 ItemEvents.modifyTooltips(event => {
 	event.modify("#bubble_cobble:sellable", text => text.dynamic("price"))

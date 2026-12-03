@@ -1,4 +1,3 @@
-
 /**
  * @import {$KubeJSMenu, $InventoryKJSSlot} from "@package/dev/latvian/mods/kubejs/gui"
  */
@@ -18,7 +17,7 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 	let item_stack = Item.getEmpty()
 	slot.setBackground("minecraft:textures/atlas/blocks.png", "minecraft:item/empty_slot_quartz")
 
-	const research_button = new $Button$Builder(Text.translateWithFallback("", "Research"), button => {
+	const research_button = $Button.builder(Text.translateWithFallback("", "Research"), button => {
 			Client.player.sendData("bubble_cobble:donate")
 			item_stack = Item.getEmpty() // Refresh cache.
 		})
@@ -26,7 +25,7 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 		.width(56)
 		.build()
 	event.addListener(research_button)
-	const open_shop_button = new $Button$Builder(Text.translateWithFallback("", "Shop"), button => {
+	const open_shop_button = $Button.builder(Text.translateWithFallback("", "Shop"), button => {
 			Client.player.sendData("bubble_cobble:open_research_shop")
 		})
 		// .tooltip($Tooltip.create(Text.translateWithFallback("", "").color(MASCOT_COLOR_DARK)))
@@ -35,17 +34,29 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 		.build()
 	event.addListener(open_shop_button)
 
-	// Without proper tracking of opened stations on clients, this is currently buggy.
-	// const field_guide_button = new $Button$Builder(Text.translatableWithFallback("", "g"), button => {
-	// 		let $FieldGuideCategoryScreen = Java.tryLoadClass("com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen")
-	// 		if ($FieldGuideCategoryScreen) {
-	// 			Client.setScreen(new $FieldGuideCategoryScreen("research", screen))
-	// 		}
-	// 	})
-	// 	.pos(screen.x + slot.x + 64, screen.y + slot.y - 2)
-	// 	.width(24)
-	// 	.build()
-	// event.addListener(field_guide_button)
+	if (Platform.isLoaded("emi")) {
+		let emi_search_button = new $ImageButton(
+			screen.x + 158, screen.y + 6, 12, 12, {enabled: "minecraft:icon/search", enabledFocused: "minecraft:icon/search"}, button => {
+				let $EmiApi = Java.tryLoadClass("dev.emi.emi.api.EmiApi")
+				if ($EmiApi) {
+					$EmiApi.setSearchText("#bubble_cobble:researchable")
+				}
+			})
+		emi_search_button.setTooltip($Tooltip.create(Text.translateWithFallback("", "View %s items in the recipe viewer.", Text.of(`researchable`).color(MASCOT_COLOR)).color(MASCOT_COLOR_DARK)))
+		event.addListener(emi_search_button)
+	}
+
+	if (Platform.isLoaded("fieldguide")) {
+		let field_guide_button = new $ImageButton(
+			screen.x + slot.x + 72, screen.y - 18, 20, 18, {enabled: "fieldguide:widget/fieldguide_inventory_button", enabledFocused: "fieldguide:widget/fieldguide_inventory_button_highlighted"}, button => {
+			let $FieldGuideCategoryScreen = Java.tryLoadClass("com.evandev.fieldguide.client.gui.screens.FieldGuideCategoryScreen")
+			if ($FieldGuideCategoryScreen) {
+				Client.setScreen(new $FieldGuideCategoryScreen("research", screen))
+			}
+		})
+		field_guide_button.setTooltip($Tooltip.create(Text.translateWithFallback("", "View the %s.", Text.of(`Field Guide`).color(MASCOT_COLOR)).color(MASCOT_COLOR_DARK)))
+		event.addListener(field_guide_button)
+	}
 
 	function update_menu() {
 		if (item_stack.isEmpty()) {

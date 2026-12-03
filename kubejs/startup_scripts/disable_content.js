@@ -59,8 +59,22 @@ if (Platform.isLoaded("vanillabackport")) {
 	DISABLED_ITEMS.push("create:copper_nugget")
 }
 if (Platform.isLoaded("chalk")) {
-	// In favour of Chalk's own Chalk sticks.
-	DISABLED_ITEMS.push(/^arts_and_crafts:.*_chalk_stick/)
+	// Unused.
+	DISABLED_ITEMS.push(/^chalk:.+_chalk/)
+}
+if (Platform.isLoaded("copperoverthrow")) {
+	// In favour of Vanilla Backport's own Copper stuff (and Create's Copper Scaffolding).
+	DISABLED_ITEMS.push(/^copperoverthrow:.*copper_(lantern|chain|nugget|scaffolding)/)
+	// Genuinely useless due to Cutting Board.
+	DISABLED_ITEMS.push(/^copperoverthrow:.*log_stripper/)
+	DISABLED_ITEMS.push("copperoverthrow:copper_handsaw")
+	// Overpowered.
+	DISABLED_ITEMS.push("copperoverthrow:copper_double_pickaxes")
+	// In favour of Just Hammers.
+	DISABLED_ITEMS.push("copperoverthrow:copper_hammer")
+	// Useless.
+	DISABLED_ITEMS.push("copperoverthrow:copper_crowbar")
+	DISABLED_ITEMS.push("copperoverthrow:bee_catcher")
 }
 
 let lazy_disabled_ingredient = Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	MINUTE)

@@ -1,39 +1,39 @@
 // requires: arts_and_crafts
 // requires: chalk
 
+const DYE_TO_CHALK_COLOR = {
+	white: "#FFFFFF",
+	light_gray: "#BDBFBE",
+	gray: "#818285",
+	black: "#2C2D2E",
+	brown: "#BF7B43",
+	red: "#F55A49",
+	orange: "#FF9A3D",
+	yellow: "#FFDB4A",
+	lime: "#AAF048",
+	green: "#78C73C",
+	cyan: "#37DCD2",
+	light_blue: "#95E3FD",
+	blue: "#5583F8",
+	purple: "#C061FF",
+	magenta: "#F85EC4",
+	pink: "#FF87A9",
+	bleached: "#E2D4B5", // "#F2C891"
+}
+
 ServerEvents.recipes(event => {
 	let $ChalkItem = Java.loadClass("io.github.mortuusars.chalk.world.item.ChalkItem")
 
 	// Make dyed Chalk from Arts 'n' Crafts's Chalk blocks.
 	// The Chalk config's dye colors aren't loaded yet at this stage, so unfortunately on the first load those colors are completely wrong.
 	// Forcing the config to load is not easy so, fine, copypasting it is.
-	let dye_to_color = {
-		white: "#FFFFFF",
-		light_gray: "#BDBFBE",
-		gray: "#818285",
-		black: "#2C2D2E",
-		brown: "#BF7B43",
-		red: "#F55A49",
-		orange: "#FF9A3D",
-		yellow: "#FFDB4A",
-		lime: "#AAF048",
-		green: "#78C73C",
-		cyan: "#37DCD2",
-		light_blue: "#95E3FD",
-		blue: "#5583F8",
-		purple: "#C061FF",
-		magenta: "#F85EC4",
-		pink: "#FF87A9",
-		bleached: "#F2C891"
-	}
-	for (let key in dye_to_color) {
-		let dye = dye_to_color[key]
+	for (let key in DYE_TO_CHALK_COLOR) {
+		let dye = DYE_TO_CHALK_COLOR[key]
 		let chalk_item = $ChalkItem.create(Color.wrap(dye).getRgb(), 0)
 		event.stonecutting(chalk_item, [Ingredient.of(`arts_and_crafts:${key}_chalk`)]).id(`bubble_cobble:${key}_chalk`)
-		// Conversion recipe for the other chalk sticks for compatibility.
-		event.shapeless(chalk_item, [`arts_and_crafts:${key}_chalk_stick`])
 	}
-
+	 // Chalk to the other chalk. The dye color is chosen in modifyRecipeResult.
+	event.shaped(`arts_and_crafts:white_chalk_stick`, ["P"], {P:"chalk:chalk"}).id("bubble_cobble:small_chalk_stick").modifyResult("chalk_to_small_chalk")
 
 	// Chalk from Calcite doesn't make sense given Arts 'n' Crafts.
 	event.remove({id: "chalk:chalk"})
@@ -141,14 +141,55 @@ FieldGuideEvents.entryUnlocked(event => {
 		if (!player.cooldowns.isOnCooldown("chalk:chalk")) {
 			// Spam prevention.
 			player.addItemCooldown("chalk:chalk", 10)
-			player.statusMessage = "You discovered how to draw a new mark with §bChalk§r!"
+			player.statusMessage = Text.translatableWithFallback("", "You discovered how to draw a new mark with %s!", Text.of(`Chalk Sticks`).color(MASCOT_COLOR))
 			player.playNotifySound("chalk:item.chalk.draw", "players", 0.5, 1.0)
 		}
 	}
 })
 }
 
-// TODO: Split Chalk into Arts 'n' Crafts' Chalk sticks.
-// ServerEvents.modifyRecipeResult("", event => {
-// 	event.
-// })
+// Split Chalk into Arts 'n' Crafts' Chalk sticks.
+ServerEvents.modifyRecipeResult("chalk_to_small_chalk", event => {
+	const big_chalk = event.grid.find({item: "chalk:chalk"})
+	const color_component = big_chalk.get("minecraft:dyed_color")
+	const color = color_component ? color_component.rgb() : Color.WHITE_DYE.getRgb()
+	for (let key in DYE_TO_CHALK_COLOR) {
+		if (color == Color.wrap(DYE_TO_CHALK_COLOR[key]).rgb) {
+			event.item = Item.of(`arts_and_crafts:${key}_chalk_stick`)
+			break
+		}
+	}
+	event.success()
+})
+
+
+ItemEvents.foodEaten("chalk:chalk", event => {
+	let $FastColor$ARGB32 = Java.loadClass("net.minecraft.util.FastColor$ARGB32")
+
+	const entity = event.entity
+	const color_component = event.item.get("minecraft:dyed_color")
+	const color = color_component ? color_component.rgb() : Color.WHITE_DYE.getRgb()
+	let red = ($FastColor$ARGB32.red(color) / 255).toPrecision(2)
+	let green = ($FastColor$ARGB32.green(color) / 255).toPrecision(2)
+	let blue = ($FastColor$ARGB32.blue(color) / 255).toPrecision(2)
+	const particle_point = entity.eyePosition.add(entity.forward.scale(0.5))
+	entity.level.spawnParticles(`minecraft:dust_color_transition{from_color:[${red}, ${green}, ${blue}], to_color:[${red}, ${green}, ${blue}], scale: 1.0}`, false,
+		particle_point.x, particle_point.y, particle_point.z,
+		0.75, 0.5, 0.75, 50, 0.25
+	)
+	entity.attack(new DamageSource("minecraft:spit", particle_point), 1.0)
+	play_sound_at_entity(entity, "minecraft:entity.llama.spit", "players")
+
+	const player = event.player
+	if (entity.isPlayer()) {
+		let dropped_chalk_stick = Item.of("arts_and_crafts:black_chalk_stick")
+		for (let key in DYE_TO_CHALK_COLOR) {
+			if (color == Color.wrap(DYE_TO_CHALK_COLOR[key]).rgb) {
+				dropped_chalk_stick = Item.of(`arts_and_crafts:${key}_chalk_stick`)
+				break
+			}
+		}
+		dropped_chalk_stick.setDamageValue(event.item.getDamageValue())
+		entity.drop(dropped_chalk_stick, false)
+	}
+})
