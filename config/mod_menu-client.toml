@@ -158,7 +158,8 @@ mod_parents = [
 	"letmedespawn=almanac",
 	"vanillabackport=platform",
 	"cobblemonraiddens=asymmetricbattles",
-	"chalk=chalk_chars"
+	"chalk=chalk_chars",
+	"!dummmmmmy=moonlight",
 ]
 
 [main]

@@ -6666,6 +6666,48 @@
             ]
         },
         {
+            "pakku_id": "3rKV2rXp22GmQWOU",
+            "pakku_links": [
+                "tRA5KPuvorrH41UE"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "mmmmmmmmmmmm"
+            },
+            "name": {
+                "modrinth": "MmmMmmMmmMmm"
+            },
+            "id": {
+                "modrinth": "Adega8YN"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar",
+                    "id": "DldwQTMc",
+                    "parent_id": "Adega8YN",
+                    "hashes": {
+                        "sha512": "822fb8cfb22fb64893f3ac9000e6c68f49ffdc2816161bca7b06db6b51d0e6839f2a20ce36cb36518519ec01a04f4f852fe8c253da3020836f99f8bf4fa55609",
+                        "sha1": "87fb529cbb220a33fedf45a4a6f2269b8e00fffe"
+                    },
+                    "required_dependencies": [
+                        "twkfQtEc"
+                    ],
+                    "size": 215883,
+                    "date_published": "2026-09-17T12:05:56.427716Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "95j2lMi43h1u8CIc",
             "type": "MOD",
             "side": "CLIENT",
