@@ -466,7 +466,8 @@
 				{"type": "item", "id": "minecraft:flint_and_steel"}
 			],
 			"text": [
-				"Fire"
+				"Fire",
+				"Burn"
 			]
 		},
 		{
@@ -475,24 +476,6 @@
 			],
 			"text": [
 				"Selling Bin"
-			]
-		},
-		{
-			"stacks": [
-				"#item:minecraft:harnesses"
-			],
-			"text": [
-				"Ghast Saddle"
-			]
-		},
-		{
-			"stacks": [
-				"#block:minecraft:speleothems"
-			],
-			"text": [
-				"Stalactite",
-				"Stalagmite",
-				"Speleothem"
 			]
 		},
 		{
@@ -511,6 +494,20 @@
 			"text": [
 				"Shrub",
 				"Bush"
+			]
+		},
+		{
+			"stacks": [
+				{"type": "item", "id": "waterframes:frame"},
+				{"type": "item", "id": "waterframes:projector"},
+				{"type": "item", "id": "waterframes:tv"},
+				{"type": "item", "id": "waterframes:big_tv"},
+				{"type": "item", "id": "waterframes:tv_box"}
+			],
+			"text": [
+				"Video Player",
+				"Youtube",
+				"GIF"
 			]
 		}
 	]

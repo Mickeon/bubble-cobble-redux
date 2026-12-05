@@ -48,13 +48,13 @@ ServerEvents.tags("item", event => {
 	event.add("c:mushrooms", "ribbits:toadstool") // No, it doesn't make sense?
 	event.add("create:pulpifiable", "biomeswevegone:shrub", "biomeswevegone:firecracker_flower_bush", "cobblemon:medicinal_leek")
 	event.add("create:blaze_burner_fuel/regular", "cobblemon:charcoal_stick", "cobblemon:fire_stone", "mega_showdown:fire_tera_shard", "mynethersdelight:bullet_pepper", "mynethersdelight:pepper_powder" )
-	event.add("create:blaze_burner_fuel/special", "cobblemon:fire_gem", "cobblemon:fire_stone_block", "mega_showdown:firium_z",
+	event.add("create:blaze_burner_fuel/special", "cobblemon:fire_gem", "cobblemon:fire_stone_block", "cobblemon:flame_orb", "mega_showdown:firium_z",
 		"mynethersdelight:chilidog", "mynethersdelight:hot_cream", "mynethersdelight:hot_cream_cone",
 		"mynethersdelight:spicy_hoglin_stew", "mynethersdelight:hot_wings", "mynethersdelight:hot_wings_bucket",
 		"mynethersdelight:spicy_curry", "mynethersdelight:rock_soup", "minersdelight:rock_soup_cup",
 		"minersdelight:spicy_hoglin_stew_cup", "minersdelight:spicy_noodle_soup_cup", "mynethersdelight:fried_hoglin_chop",
 		"mynethersdelight:spicy_noodle_soup", "mynethersdelight:plate_of_ghasta_with_cream",
-		"mynethersdelight:magma_cake_slice", "mynethersdelight:magma_cake_block",
+		"mynethersdelight:magma_cake_slice", "mynethersdelight:magma_cake_block", "mynethersdelight:blazier"
 	)
 	event.add("amendments:sets_on_fire", "#create:blaze_burner_fuel/special",
 		"minecraft:campfire", "minecraft:soul_campfire", "minecraft:lava_bucket", "supplementaries:fire_pit",
@@ -214,6 +214,7 @@ ServerEvents.tags("block", event => {
 	// Weird, and bugged.
 	event.add("supplementaries:un_rotatable", "#c:relocation_not_supported", "#lootr:containers")
 
+	event.add("farmersdelight:heat_sources", "#toughasnails:heating_blocks") // Biomes o' Plenty fills this tag up.
 	event.add("bubble_cobble:very_hot", "#farmersdelight:heat_sources")
 	event.add("supplementaries:lights_gunpowder", "#bubble_cobble:very_hot") // This has weird consequences (e.g. Campfire lights up Gunpowder)
 	event.add("create:passive_boiler_heaters", "#bubble_cobble:very_hot")

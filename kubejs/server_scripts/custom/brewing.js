@@ -56,7 +56,7 @@ ServerEvents.recipes(event => {
 */
 
 /**
- * @param {$RecipesKubeEvent} event
+ * @param {import("@package/dev/latvian/mods/kubejs/recipe").$RecipesKubeEvent} event
  * @param {import("@package/net/neoforged/neoforge/fluids").$FluidStack} fluid_result
  * @param {Temperature} temperature
  * @param {Array<$Ingredient>} ingredients
@@ -73,7 +73,7 @@ function fermenting(event, fluid_result, temperature, ingredients, item_result, 
 		temperature: temperature,
 		result: fluid_result,
 		unit: "millibuckets"
-	})
+	}).id("bubble_cobble:fermenting/" + fluid_result.fluid.idLocation.path)
 
 	event.custom({
 		type: "brewinandchewin:keg_pouring",
@@ -84,7 +84,7 @@ function fermenting(event, fluid_result, temperature, ingredients, item_result, 
 		output: item_result,
 		container: Item.of("minecraft:glass_bottle"),
 		unit: "millibuckets"
-	})
+	}).id("bubble_cobble:keg_pouring/" + item_result.idLocation.path)
 }
 
 ServerEvents.tags("item", event => {

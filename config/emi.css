@@ -345,7 +345,7 @@
 	 * Set the default recipe for a given stack in the output of a recipe to that
 	 * recipe.
 	 */
-	default-stack: "shift key.keyboard.v";
+	default-stack: "key.mouse.middle";
 
 	/**
 	 * Display the recipe tree for a given stack.

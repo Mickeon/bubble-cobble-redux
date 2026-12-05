@@ -7,13 +7,13 @@
 			"category": "create:automatic_packing"
 		},
 		{
-			"category": "minersdelight:copper_pot_cooking"
+			"category": "create:automatic_shaped"
 		},
 		{
 			"id": "toomanyrecipeviewers:/create/potion_of_luck1"
 		},
 		{
-			"id": "/sophisticatedstorage:.*maincolor/",
+			"id": "/^sophisticatedstorage:.*maincolor/",
 			"category": "minecraft:crafting"
 		},
 		{
@@ -27,6 +27,9 @@
 		},
 		{
 			"id": "gag:/energized_hearthstone"
+		},
+		{
+			"id": "emi_loot:/block_drops/minecraft/blocks/empty"
 		}
 	]
 }

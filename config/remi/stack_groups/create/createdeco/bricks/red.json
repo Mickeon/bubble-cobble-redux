@@ -29,6 +29,8 @@
     "createdeco:tiled_red_brick_slab",
     "createdeco:tiled_red_brick_stairs",
     "createdeco:tiled_red_brick_wall",
-    "createdeco:tiled_red_bricks"
+    "createdeco:tiled_red_bricks",
+    "handcrafted:bricks_pillar_trim",
+    "handcrafted:bricks_corner_trim"
   ]
 }

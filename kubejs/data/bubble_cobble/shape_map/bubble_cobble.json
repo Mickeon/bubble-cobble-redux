@@ -1,6 +1,19 @@
 {
 	"priority": 600,
 	"add": {
+		"create:framed_glass": [
+			"create:vertical_framed_glass",
+			"create:horizontal_framed_glass",
+			"create:tiled_glass"
+		],
+		"create:framed_glass_pane": [
+			"create:vertical_framed_glass_pane",
+			"create:horizontal_framed_glass_pane",
+			"create:tiled_glass_pane"
+		],
+		"create:packager": [
+			"create:repackager"
+		],
 		"createdeco:decal_warning": [
 			"createdeco:decal_creeper",
 			"createdeco:decal_skull",
@@ -24,16 +37,6 @@
 			"createdeco:decal_fire_diamond",
 			"createdeco:decal_no_entry"
 		],
-		"create:framed_glass": [
-			"create:vertical_framed_glass",
-			"create:horizontal_framed_glass",
-			"create:tiled_glass"
-		],
-		"create:framed_glass_pane": [
-			"create:vertical_framed_glass_pane",
-			"create:horizontal_framed_glass_pane",
-			"create:tiled_glass_pane"
-		],
 		"copycats:copycat_pane": [
 			"copycats:copycat_flat_pane"
 		],
@@ -51,6 +54,9 @@
 		],
 		"copycats:copycat_light_weighted_pressure_plate": [
 			"copycats:copycat_heavy_weighted_pressure_plate"
+		],
+		"sliceanddice:sprinkler": [
+			"sliceanddice:floor_sprinkler"
 		]
 	}
 }

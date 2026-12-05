@@ -131,6 +131,10 @@ ItemEvents.modifyTooltips(event => {
 		})
 	}
 
+	if (Platform.isLoaded("vanillabackport")) {
+			event.add(["minecraft:resin_clump"], PLACEABLE_TOOLTIP)
+	}
+
 	//#region These mostly existed as tests, but they're relatively innocuous.
 	event.modify("minecraft:skeleton_skull", text => {
 		text.dynamic("skeleton_skull")
