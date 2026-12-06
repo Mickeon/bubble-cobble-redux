@@ -1,0 +1,19 @@
+{
+  "cachePath": "cache/ChatImage",
+  "MaxFileSize": 10240,
+  "limitWidth": 125,
+  "limitHeight": 124,
+  "paddingLeft": 0,
+  "paddingRight": 0,
+  "paddingTop": 1,
+  "paddingBottom": 1,
+  "gifSpeed": 3,
+  "nsfw": true,
+  "cqCode": true,
+  "checkImageUri": false,
+  "dragImage": false,
+  "dragUseCicode": false,
+  "pasteImageUseCicode": false,
+  "experimentalTextComponentCompatibility": true,
+  "timeout": 60
+}

@@ -38,6 +38,7 @@ key_key.yo_hooks.jump:key.mouse.right:
 key_key.yo_hooks.climb:key.keyboard.space:
 key_key.yo_hooks.climb_down:key.keyboard.left.shift:
 key_key.yo_hooks.prevent_use:key.keyboard.unknown:
+key_config.chatimage.key:key.keyboard.unknown:
 key_key.modernfix.config:key.keyboard.unknown:
 key_iris.keybind.reload:key.keyboard.unknown:
 key_iris.keybind.toggleShaders:key.keyboard.i:

@@ -1464,6 +1464,44 @@
             ]
         },
         {
+            "pakku_id": "W3RNJtcDcn3CyHkX",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "chatimage"
+            },
+            "name": {
+                "modrinth": "ChatImage"
+            },
+            "id": {
+                "modrinth": "zhVN1dvW"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ChatImage-1.4.7+1.21.0+neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/zhVN1dvW/versions/hqAoNNVF/ChatImage-1.4.7+1.21.0+neoforge.jar",
+                    "id": "hqAoNNVF",
+                    "parent_id": "zhVN1dvW",
+                    "hashes": {
+                        "sha512": "e835bcf7a27ff04c713359fe9d64277a929de5e6271da9b86702cff62d9e9b980853fa1a4cc54e0b9e7e39bdf4dcf44ccbdf51b5444e717e71a8ab1fd14e4c64",
+                        "sha1": "5050acc4d27e8118eede0c67c3c0a86e41f3ec1a"
+                    },
+                    "required_dependencies": [],
+                    "size": 702438,
+                    "date_published": "2025-04-08T03:21:11.853832Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "9nab4Ydt0ALdQtHO",
             "type": "MOD",
             "side": "CLIENT",

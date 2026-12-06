@@ -95,6 +95,7 @@ mod_badges = [
 	"chalk=experimental",
 	"chalk_chars=experimental",
 	"mc2discord=experimental",
+	"chatimage=experimental",
 ]
 #Make mods apear under another mod in this format "parenModId=childId1, childId2", add ! at the beginning of parentId to prevent creating a fake parent
 mod_parents = [
