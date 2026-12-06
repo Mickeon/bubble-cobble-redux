@@ -4696,6 +4696,48 @@
             ]
         },
         {
+            "pakku_id": "OSmjm7d6VWwT8TzN",
+            "pakku_links": [
+                "FRH8x7aM7qqa72Vz"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "fastsuite"
+            },
+            "name": {
+                "modrinth": "FastSuite"
+            },
+            "id": {
+                "modrinth": "roccmqou"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "FastSuite-1.21.1-6.0.7.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/roccmqou/versions/OQZRQcDM/FastSuite-1.21.1-6.0.7.jar",
+                    "id": "OQZRQcDM",
+                    "parent_id": "roccmqou",
+                    "hashes": {
+                        "sha512": "16356d513a7569d3b6815c4697b916098e0fdfbe2f2d0189c19099e95569a363d1442607b32666c7028a2c702040bdaf18b4224bcc5a39fe32dc38b00947534f",
+                        "sha1": "9dd867fe29642d9e3f2f9059f1abf372936fbabc"
+                    },
+                    "required_dependencies": [
+                        "tCkE8p2N"
+                    ],
+                    "size": 28192,
+                    "date_published": "2026-06-19T01:19:32.689889Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "uazAtmjLk98avNtX",
             "type": "MOD",
             "slug": {
