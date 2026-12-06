@@ -7642,6 +7642,44 @@
             ]
         },
         {
+            "pakku_id": "2HBcnzmWZfusc50q",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "open-in-inventory"
+            },
+            "name": {
+                "modrinth": "Open In Inventory"
+            },
+            "id": {
+                "modrinth": "zzHF1h48"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "open_in_inventory-neoforge-2.1.2+1.21.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/zzHF1h48/versions/MWQuaWr6/open_in_inventory-neoforge-2.1.2+1.21.1.jar",
+                    "id": "MWQuaWr6",
+                    "parent_id": "zzHF1h48",
+                    "hashes": {
+                        "sha512": "59e77238257661ffff7db1ad9a82f151d45d7a93c56c76f1fac9ec106a6a24abcdf52bf63b15e370921e749fa514ff734ba2fdf5f63563feb884d67f7fb88736",
+                        "sha1": "36aa796596e7b09c843e8a3a0e57423b19aebca9"
+                    },
+                    "required_dependencies": [],
+                    "size": 82664,
+                    "date_published": "2026-11-29T12:38:44.261413Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "xyOlDseWEWCJK906",
             "type": "MOD",
             "side": "BOTH",
