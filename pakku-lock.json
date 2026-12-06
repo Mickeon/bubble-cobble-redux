@@ -3718,44 +3718,6 @@
             ]
         },
         {
-            "pakku_id": "5wrSHeOZdcFXYQim",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "discord-chat-connect"
-            },
-            "name": {
-                "modrinth": "Discord & Chat Images"
-            },
-            "id": {
-                "modrinth": "yIWYj2mo"
-            },
-            "export": false,
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "discord_chat_mod-neoforge-1.21.1-2.8.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yIWYj2mo/versions/Vex9GS2V/discord_chat_mod-neoforge-1.21.1-2.8.0.jar",
-                    "id": "Vex9GS2V",
-                    "parent_id": "yIWYj2mo",
-                    "hashes": {
-                        "sha512": "221130f959a8f78d406006a3d38dd1a23075c9bd05c7e60025aad8b48775cb7bf3cc74b577bba1d65c078c7a8cd6ee0456f31604dd9ffc3acbbc698e448ecb6a",
-                        "sha1": "287923e6ab102e3a6dba2a3253775551d33c53e5"
-                    },
-                    "required_dependencies": [],
-                    "size": 19184536,
-                    "date_published": "2026-08-30T11:56:43.751948Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "eCP4baIYDbDMHajv",
             "type": "MOD",
             "side": "BOTH",
@@ -6588,6 +6550,44 @@
                     ],
                     "size": 3124293,
                     "date_published": "2026-09-20T08:46:42.993291Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "jz9iilgSobo7xKZO",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "mc2discord"
+            },
+            "name": {
+                "modrinth": "Mc2Discord"
+            },
+            "id": {
+                "modrinth": "Cfbcv7uF"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "mc2discord-neoforge-1.21.1-4.4.0.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Cfbcv7uF/versions/oBfAabqN/mc2discord-neoforge-1.21.1-4.4.0.jar",
+                    "id": "oBfAabqN",
+                    "parent_id": "Cfbcv7uF",
+                    "hashes": {
+                        "sha512": "9230a71aa092798990f27ad2822bae3d83daadbc623323caf6f4ff7b18babb8f619d47b59ec23a5c775a13f82b052cdca34dd951d33507b0af59d7a05ebe8d29",
+                        "sha1": "ee2bd4b8c27e66badc4142ad9929079e4ac790fd"
+                    },
+                    "required_dependencies": [],
+                    "size": 20061129,
+                    "date_published": "2026-11-07T23:25:22.782080Z"
                 }
             ]
         },
