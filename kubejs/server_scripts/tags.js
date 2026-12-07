@@ -411,6 +411,7 @@ ServerEvents.tags("block", event => {
 		event.add("cobblemon:natural", "minecraft:pale_moss_carpet") // Possibly an oversight from them. Pale Moss is tagged properly.
 		event.add("mowziesmobs:concrete", "#minecraft:concrete_slabs", "#minecraft:concrete_stairs")
 		event.add("farmersdelight:mineable/knife", "#minecraft:wool_slabs", "#minecraft:wool_stairs")
+		event.add("supplementaries:un_rotatable", "minecraft:straw_bed")
 
 		let copper_lanterns = [
 			"minecraft:copper_lantern",

@@ -36,7 +36,7 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 
 	if (Platform.isLoaded("emi")) {
 		let emi_search_button = new $ImageButton(
-			screen.x + 158, screen.y + 6, 12, 12, {enabled: "minecraft:icon/search", enabledFocused: "minecraft:icon/search"}, button => {
+			screen.x + 158, screen.y + 6, 12, 12, {enabled: "minecraft:icon/search", enabledFocused: "moonlight:search"}, button => {
 				let $EmiApi = Java.tryLoadClass("dev.emi.emi.api.EmiApi")
 				if ($EmiApi) {
 					$EmiApi.setSearchText("#bubble_cobble:researchable")

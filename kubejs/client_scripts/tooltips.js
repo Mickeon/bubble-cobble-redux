@@ -90,7 +90,7 @@ ItemEvents.modifyTooltips(event => {
 				Text.of(["• and so much more!"]).color(MASCOT_COLOR_DARK)
 			])
 		})
-		event.add(["urban_decor:towel_bar"], [subtle("Can contain").append(Text.gold(" any towel"))])
+		event.add(["urban_decor:towel_bar"], [subtle("Can contain").append(Text.of(" any towel").color(MASCOT_COLOR))])
 	}
 
 	if (Platform.isLoaded("connectiblechains")) {
@@ -177,6 +177,7 @@ ItemEvents.dynamicTooltips("add_sophisticated_marker", event => {
 	event.lines[0] = Text.of(event.lines[0]).append(event.item.mod == "sophisticatedbackpacks" ? " 🎒" : " 📦")
 })
 
+if (!Platform.isLoaded("cleanertooltips")) {
 ItemEvents.dynamicTooltips("show_tool_durability", event => {
 	const item = event.item
 	if (!item.damaged) {
@@ -204,6 +205,7 @@ ItemEvents.dynamicTooltips("show_tool_durability", event => {
 		]).darkGray()
 	])
 })
+}
 
 ItemEvents.dynamicTooltips("skeleton_skull", event => {
 	event.add(Text.gray("Could this have been ").append(Client.player.name).append("'s head?"))
