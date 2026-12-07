@@ -1,8 +1,10 @@
 {
+  "_comment": "Changed the sound event, volume, and pitch. Added Dart.",
   "keys": [
-    "#minecraft:arrows"
+    "#minecraft:arrows",
+    "mowziesmobs:dart"
   ],
-  "pitch": 1.2,
-  "soundEvent": "minecraft:item.crossbow.loading_end",
-  "volume": 0.3
+  "pitch": 1.5,
+  "soundEvent": "minecraft:block.bamboo.step",
+  "volume": 0.25
 }

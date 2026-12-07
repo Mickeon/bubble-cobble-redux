@@ -1,0 +1,50 @@
+{
+  "attributes": {
+    "x": 0,
+    "y": 0,
+    "duration": 80,
+    "speedY": 48,
+    "speedX": 0,
+    "frictionX": 0.9,
+    "frictionY": 0.95,
+    "accelerationY": -2.5,
+    "count": 2
+  },
+  "attributes_variance": {
+    "x": 4,
+    "y": 8,
+    "speedY": 2,
+    "speedX": 32,
+    "frictionX": 0.05,
+    "frictionY": 0.01,
+    "duration": 20,
+    "count": 1
+  },
+    "events": {
+      "onPickup": {
+        "particles": [
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FFEE4444", "count": 1, "duration": 40},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FF4AE865", "count": 1, "duration": 40},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FFEEC233", "count": 1, "duration": 40},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FF4444FF", "count": 1, "duration": 40}
+        ]
+      },
+      "onShake": {
+        "use": "onPickup",
+        "interval": 50,
+        "interval_variance": 20
+      },
+      "onPut": {
+        "particles": [
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FFEE4444"},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FF4AE865"},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FFEEC233"},
+          {"id": "supplementaries:confetti_dyed", "color_start": "#FF4444FF"}
+        ]
+      }
+  },
+
+  "applies": [
+    {"id": "supplementaries:pignata"}
+  ]
+}

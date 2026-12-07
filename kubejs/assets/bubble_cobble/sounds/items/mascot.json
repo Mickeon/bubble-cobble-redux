@@ -2,7 +2,7 @@
   "keys": [
     "bubble_cobble:blue_mascot_cat"
   ],
-  "pitch": 2.0,
-  "soundEvent": "cobblemon:pokemon.glaceon.cry",
-  "volume": 0.01
+  "pitch": 1.0,
+  "soundEvent": "bubble_cobble:item.grab.mascot",
+  "volume": 0.1
 }

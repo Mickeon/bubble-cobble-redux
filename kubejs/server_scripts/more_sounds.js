@@ -101,13 +101,23 @@ ServerEvents.tags("block", event => {
 	// A bit arbitrary.
 	event.add("bubble_cobble:sounds/clay_bricks", /^createdeco:.*brick/, "supplementaries:gravel_bricks", "supplementaries:suspicious_gravel_bricks")
 	event.add("bubble_cobble:sounds/end_stone_bricks", /^create:.*brick/, "supplementaries:ash_bricks", "supplementaries:ash_bricks_stairs", "supplementaries:ash_bricks_slab", "supplementaries:ash_bricks_wall")
+	if (Platform.isLoaded("urban_decor")) {
+		event.add("bubble_cobble:sounds/quartz", /^urban_decor:.*porcelain/).remove("urban_decor:porcelain_table")
+	}
+	if (Platform.isLoaded("vanillabackport")) {
+		// Because it is using sounds from Vanilla Backport.
+		event.add("bubble_cobble:sounds/resin_bricks", /^biomeswevegone:.*dacite_brick/)
+	}
 })
 
 ServerEvents.tags("item", event => {
 	event.add("more_sounds:crystal", "cobblemonraiddens:raidite")
-	event.add("more_sounds:interference", "cobblemonraiddens:raid_shard")
-	event.add("more_sounds:papers", "via_romana:charting_map", "cobblemon:blunder_policy", "cobblemon:cleanse_tag", "cobblemon:red_card", "cobblemon:spell_tag", "cobblemon:weakness_policy")
-	event.add("more_sounds:plates", "create:schedule", "cobblemonraiddens:catching_charm", "cobblemonraiddens:wishing_piece")
+	event.add("more_sounds:equipment", "relics:kinetic_belt", "relics:piglin_mask", "relics:reflective_necklace", "relics:shield_of_retaliation")
+	event.add("more_sounds:dark_magic", "relics:sphere_of_self_sacrifice", "relics:ring_of_the_seven_deadly_sins")
+	event.add("more_sounds:interference", "cobblemonraiddens:raid_shard", "relics:clot_of_time")
+	event.add("more_sounds:leather_things", "relics:hunting_belt", "relics:chef_hat")
+	event.add("more_sounds:plates", "create:schedule", "cobblemonraiddens:catching_charm", "cobblemonraiddens:wishing_piece", "mega_showdown:booster_energy", "relics:golden_tooth")
+	// event.add("more_sounds:wooden", "relics:chorus_staff") // Uses sounds:block.spruce_planks.place. Sounds like sturdy, thick wood.
 	if (Platform.isLoaded("numismatics")) {
 		event.add("more_sounds:plates", "#numismatics:cards", "#numismatics:id_cards", "#numismatics:authorized_cards", "numismatics:banking_guide")
 	}
@@ -118,6 +128,7 @@ ServerEvents.tags("item", event => {
 		"#cobblemon:regional_delicacies",
 		"#c:foods/fruit",
 		"#farmersdelight:snacks",
+		"#mega_showdown:oricorio_nectar",
 		"#mynethersdelight:stuffed_hoglin_items",
 		"biomeswevegone:blooming_oddion",
 		"brewinandchewin:cheesy_pasta",
@@ -191,6 +202,8 @@ ServerEvents.tags("item", event => {
 		"farmersdelight:sweet_berry_cheesecake_slice",
 		"farmersdelight:raw_pasta",
 		"farmersdelight:roast_chicken",
+		"mega_showdown:dynamax_candy",
+		"mega_showdown:max_honey",
 		"minecraft:honeycomb",
 		"minecraft:honeycomb_block",
 		"minecraft:pumpkin_pie",
@@ -227,7 +240,6 @@ ServerEvents.tags("item", event => {
     	"supplementaries:soap",
 	)
 	event.add("bubble_cobble:sounds/grass_crunchy",
-		/.*banner_pattern/, // Better than nothing...
 		"arts_and_crafts:lotus_pistils",
 		"biomeswevegone:cooked_oddion_bulb",
 		"biomeswevegone:cooked_white_puffball_cap",
@@ -265,6 +277,8 @@ ServerEvents.tags("item", event => {
     	"mynethersdelight:ghasmati",
     	"mynethersdelight:ghast_salad",
 		"mynethersdelight:strider_egg",
+		"relics:cooked_meatball", // Better than nothing...
+		"relics:raw_meatball", // Better than nothing...
 		"undergroundworlds:jungle_spores",
 	)
 	event.add("bubble_cobble:sounds/glass_frozen",
@@ -289,9 +303,11 @@ ServerEvents.tags("item", event => {
 		"bits_n_bobs:lightbulb",
 		"bits_n_bobs:nixie_board",
     	"herbalbrews:jug",
+		"mega_showdown:adrenaline_orb",
 		"minecraft:ender_pearl",
 		"minecraft:ender_eye",
 		"minecraft:glass_bottle",
+		"relics:cut_glass_boot",
 	)
 	event.add("bubble_cobble:sounds/spicy_food",
 		"minersdelight:rock_soup_cup",
@@ -319,6 +335,22 @@ ServerEvents.tags("item", event => {
 		"#mega_showdown:silvally_memory",
 		"cobblemon:technical_machine",
 	)
+	event.add("bubble_cobble:sounds/fangs",
+		"cobblemon:deep_sea_tooth",
+		"cobblemon:dragon_fang",
+		"cobblemon:quick_claw",
+		"cobblemon:razor_fang",
+		"cobblemon:razor_claw",
+		"cobblemon:sharp_beak",
+		"cobblemon:shed_shell",
+		"crittersandcompanions:pearl",
+		"mowziesmobs:naga_fang",
+		"mowziesmobs:naga_fang_dagger",
+		"mynethersdelight:strider_rock",
+		"relics:pet_bone",
+		"undergroundworlds:spider_fang"
+	)
+	event.add("bubble_cobble:sounds/spawn_eggs", /spawn_egg$/)
 
 	if (Platform.isLoaded("crittersandcompanions")) {
 		event.add("bubble_cobble:sounds/grass_crunchy", "crittersandcompanions:silk")

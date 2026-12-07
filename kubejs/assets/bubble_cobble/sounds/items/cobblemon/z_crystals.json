@@ -1,9 +1,11 @@
 {
   "keys": [
     "#mega_showdown:z_crystal",
-    "#mega_showdown:tera_shard"
+    "mega_showdown:adamant_crystal",
+    "mega_showdown:tera_orb",
+    "mega_showdown:zygarde_cube"
   ],
-  "pitch": 1.5,
-  "soundEvent": "cobblemon:block.display_case.hit",
+  "pitch": 1.0,
+  "soundEvent": "cobblemon:block.type_gem_block.place",
   "volume": 0.25
 }

@@ -4,7 +4,7 @@
     "create:empty_schematic",
     "create:schematic_and_quill"
   ],
-  "pitch": 2.0,
-  "soundEvent": "minecraft:item.book.page_turn",
-  "volume": 0.5
+  "pitch": 0.9,
+  "soundEvent": "cobblemon:block.item_block.paper_large.place",
+  "volume": 0.25
 }

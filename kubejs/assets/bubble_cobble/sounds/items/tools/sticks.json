@@ -1,0 +1,14 @@
+{
+  "keys": [
+    "bubble_cobble:ruler",
+    "bubble_cobble:wowozela",
+    "minecraft:stick",
+    "mowziesmobs:blowgun",
+    "supplementaries:flute",
+    "supplementaries:slingshot",
+    "relics:rider_flute"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "minecraft:block.bamboo.step",
+  "volume": 0.25
+}

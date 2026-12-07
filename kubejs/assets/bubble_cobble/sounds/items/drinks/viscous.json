@@ -1,18 +1,15 @@
 {
   "keys": [
-    "cobblemon:moomoo_milk",
-    "create_bic_bit:frying_oil_bottle",
+    "artifacts:cloud_in_a_bottle",
     "create_bic_bit:ketchup_bottle",
     "create_bic_bit:mayonnaise_bottle",
-    "farmersdelight:milk_bottle",
-    "minersdelight:water_cup",
-    "minersdelight:milk_cup",
-    "snowyspirit:eggnog",
-    "supplementaries:lumisene_bottle",
     "crittersandcompanions:sea_bunny_slime_bottle",
-    "crittersandcompanions:snail_slime_bottle"
+    "crittersandcompanions:snail_slime_bottle",
+    "mega_showdown:prison_bottle",
+    "minecraft:honey_bottle",
+    "supplementaries:lumisene_bottle"
   ],
-  "pitch": 1.25,
-  "soundEvent": "more_sounds:item.bottled_viscous.slosh",
+  "pitch": 1.1,
+  "soundEvent": "cobblemon:block.item_block.bottle_liquid.place",
   "volume": 0.25
 }

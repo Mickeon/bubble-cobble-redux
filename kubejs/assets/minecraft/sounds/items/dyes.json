@@ -1,4 +1,5 @@
 {
+  "_comment": "Changed the sound event (was minecraft:item.dye.use), added Snowball.",
   "keys": [
     "#c:dyes",
     "minecraft:snowball"

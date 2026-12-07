@@ -1,0 +1,14 @@
+{
+  "_comment": "Removed Blaze Powder, Honey Bottle, Honeycomb.",
+  "keys": [
+    "minecraft:fermented_spider_eye",
+    "minecraft:ghast_tear",
+    "minecraft:glistering_melon_slice",
+    "minecraft:magma_cream",
+    "minecraft:rabbit_foot",
+    "minecraft:rotten_flesh",
+    "minecraft:slime_ball",
+    "minecraft:spider_eye"
+  ],
+  "soundEvent": "minecraft:block.slime_block.hit"
+}

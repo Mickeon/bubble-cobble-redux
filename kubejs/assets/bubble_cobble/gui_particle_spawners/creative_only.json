@@ -13,16 +13,18 @@
   },
 
   "applies": [
-    {"id": "minecraft:barrier"},
-    {"id": "minecraft:structure_void"},
-    {"id": "minecraft:jigsaw"},
-    {"id": "minecraft:structure_block"},
-    {"id": "moonlight:spawn_box"},
+    {"id": "cobblemon:habitat_block"},
+    {"id": "create:creative_blaze_cake"},
     {"id": "create:creative_crate"},
     {"id": "create:creative_fluid_tank"},
     {"id": "create:creative_motor"},
-    {"id": "create:creative_blaze_cake"},
     {"id": "create:handheld_worldshaper"},
+    {"id": "minecraft:barrier"},
+    {"id": "minecraft:debug_stick"},
+    {"id": "minecraft:jigsaw"},
+    {"id": "minecraft:structure_block"},
+    {"id": "minecraft:structure_void"},
+    {"id": "moonlight:spawn_box"},
     {"id": "numismatics:creative_vendor"}
   ]
 }

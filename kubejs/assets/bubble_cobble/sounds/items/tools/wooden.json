@@ -1,14 +1,7 @@
 {
   "keys": [
-    "#snowyspirit:sleds",
-    "bubble_cobble:ruler",
     "minecraft:wooden_spear",
-    "mowziesmobs:blowgun",
-    "mowziesmobs:dart",
-    "mowziesmobs:sculptor_staff",
-    "mowziesmobs:sand_rake",
-    "supplementaries:flute",
-    "supplementaries:slingshot"
+    "mowziesmobs:sand_rake"
   ],
   "soundEvent": "minecraft:item.axe.strip"
 }

@@ -1,0 +1,11 @@
+{
+  "_comment": "Experience Nuggets are overshadowed by some other sound definition, but that's okay.",
+  "keys": [
+    "#c:nuggets",
+    "minecraft:tripwire_hook",
+    "supplementaries:bubble_blower"
+  ],
+  "pitch": 2.0,
+  "soundEvent": "cobblemon:block.item_block.metal_can.place",
+  "volume": 0.25
+}

@@ -1,0 +1,12 @@
+{
+  "keys": [
+    "cobblemon:assault_vest",
+    "cobblemon:eject_pack",
+    "cobblemon:protective_pads",
+    "cobblemon:punching_glove",
+    "cobblemon:safety_goggles"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "minecraft:item.armor.equip_wolf",
+  "volume": 0.15
+}

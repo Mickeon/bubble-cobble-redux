@@ -1,0 +1,16 @@
+{
+  "keys": [
+    "cobblemon:deep_sea_scale",
+    "cobblemon:dragon_scale",
+    "cobblemon:prism_scale",
+    "crittersandcompanions:pearl_necklace_1",
+    "crittersandcompanions:pearl_necklace_2",
+    "crittersandcompanions:pearl_necklace_3",
+    "mega_showdown:lustrous_globe",
+    "mowziesmobs:sculptor_staff",
+    "relics:chorus_staff"
+  ],
+  "pitch": 1.5,
+  "soundEvent": "cobblemon:block.tatami.step",
+  "volume": 0.25
+}

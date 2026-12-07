@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "relics:leafy_mantle"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:move.razorleaf.actor_1",
+  "volume": 0.15
+}

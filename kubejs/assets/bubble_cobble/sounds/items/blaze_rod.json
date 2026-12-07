@@ -1,0 +1,9 @@
+{
+  "keys": [
+    "minecraft:blaze_rod",
+    "mynethersdelight:blazier"
+  ],
+  "pitch": 1.75,
+  "soundEvent": "cobblemon:move.ember.target",
+  "volume": 0.2
+}

@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "#bubble_cobble:sounds/fangs"
+  ],
+  "pitch": 2.0,
+  "soundEvent": "minecraft:block.bone_block.hit",
+  "volume": 0.25
+}

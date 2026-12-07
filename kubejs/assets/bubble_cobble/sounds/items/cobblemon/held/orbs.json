@@ -1,0 +1,19 @@
+{
+  "keys": [
+    "cobblemon:eviolite",
+    "cobblemon:flame_orb",
+    "cobblemon:life_orb",
+    "cobblemon:light_ball",
+    "cobblemon:smoke_ball",
+    "cobblemon:toxic_orb",
+    "mega_showdown:adamant_orb",
+    "mega_showdown:blue_orb",
+    "mega_showdown:lustrous_orb",
+    "mega_showdown:red_orb",
+    "mega_showdown:soul_dew",
+    "mega_showdown:star_core"
+  ],
+  "pitch": 0.75,
+  "soundEvent": "cobblemon:block.item_block.jar_glass_liquid.step",
+  "volume": 0.5
+}

@@ -1,0 +1,13 @@
+{
+  "keys": [
+    "#mega_showdown:ogerpon_mask",
+    "cobblemon:everstone",
+    "cobblemon:oval_stone",
+    "mega_showdown:sparkling_stone_dark",
+    "mega_showdown:sparkling_stone_light",
+    "mowziesmobs:bluff_rod"
+  ],
+  "pitch": 1.75,
+  "soundEvent": "cobblemon:block.evolution_stone_block.step",
+  "volume": 0.25
+}

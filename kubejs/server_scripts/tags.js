@@ -32,6 +32,7 @@ ServerEvents.tags("item", event => {
 	event.add("c:ores", "#cobblemonraiddens:raidite_ores") // TODO: Report this. Also missing in block tag.
 	event.add("c:ores_in_ground/stone", "cobblemonraiddens:raidite_ore") // TODO: Report this. Also missing in block tag.
 	event.add("c:ores_in_ground/deepslate", "cobblemonraiddens:deepslate_raidite_ore") // TODO: Report this. Also missing in block tag.
+	event.add("c:loom_patterns", "sleep_tight:moon_banner_pattern", "supplementaries:dragon_banner_pattern", "undergroundworlds:frost_banner_pattern", "undergroundworlds:desert_banner_pattern") // Reported: https://github.com/MehVahdJukaar/Supplementaries/issues/2217, https://github.com/MehVahdJukaar/sleep_tight/issues/156, https://codeberg.org/HexagonNico/UndergroundWorlds/issues/17
 
 	// More compatibility.
 	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple")

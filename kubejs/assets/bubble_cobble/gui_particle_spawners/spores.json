@@ -1,0 +1,37 @@
+{
+  "attributes": {
+    "y": -4,
+    "frictionY": 0.75,
+    "speedY": 0,
+    "accelerationY": -2,
+    "duration": 60,
+    "color_start": "#FF5E8F51",
+    "color_end": "#00385630",
+    "count": 2
+  },
+  "attributes_variance": {
+    "x": 6,
+    "y": 1,
+    "speedY": 1,
+    "accelerationY": 1,
+    "count": 1
+  },
+  "events": {
+    "onIdle": {
+      "interval": 20,
+      "interval_variance": 10,
+      "particles": [
+        {
+          "id": "minecraft:falling_spore_blossom"
+        }
+      ]
+    },
+    "onCarried": {
+      "use": "onIdle"
+    }
+  },
+
+  "applies": [
+    {"id": "minecraft:spore_blossom"}
+  ]
+}

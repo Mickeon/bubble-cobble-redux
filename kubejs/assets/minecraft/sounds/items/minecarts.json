@@ -1,15 +1,16 @@
 {
+  "_comment": "Added modded minecarts.",
   "keys": [
+    "create:chest_minecart_contraption",
+    "create:furnace_minecart_contraption",
+    "create:minecart_contraption",
     "minecraft:chest_minecart",
     "minecraft:command_block_minecart",
     "minecraft:furnace_minecart",
     "minecraft:hopper_minecart",
     "minecraft:minecart",
     "minecraft:tnt_minecart",
-    "supplementaries:dispenser_minecart",
-    "create:minecart_contraption",
-    "create:chest_minecart_contraption",
-    "create:furnace_minecart_contraption"
+    "supplementaries:dispenser_minecart"
   ],
   "pitch": 1.75,
   "soundEvent": "sounds:block.sheet_metal.step",

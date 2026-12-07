@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "#mega_showdown:genesect_drive"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "minecraft:block.candle.place",
+  "volume": 0.25
+}

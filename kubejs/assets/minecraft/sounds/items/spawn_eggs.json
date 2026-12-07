@@ -1,0 +1,8 @@
+{
+  "_comment": "Use our own tag for spawn eggs, removed Egg, lower pitch.",
+  "keys": [
+    "#bubble_cobble:sounds/spawn_eggs"
+  ],
+  "pitch": 0.5,
+  "soundEvent": "minecraft:block.sniffer_egg.plop"
+}

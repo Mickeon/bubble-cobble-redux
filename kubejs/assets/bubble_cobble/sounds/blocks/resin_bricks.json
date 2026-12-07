@@ -1,0 +1,26 @@
+{
+  "_comment": "Requires Vanilla Backport",
+  "enabled": true,
+  "group": {
+    "break": {
+      "sound_id": "minecraft:block.resin_bricks.break"
+    },
+    "fall": {
+      "sound_id": "minecraft:block.resin_bricks.fall"
+    },
+    "hit": {
+      "sound_id": "minecraft:block.resin_bricks.hit"
+    },
+    "pitch": 1.0,
+    "place": {
+      "sound_id": "minecraft:block.resin_bricks.place"
+    },
+    "step": {
+      "sound_id": "minecraft:block.resin_bricks.step"
+    },
+    "volume": 1.0
+  },
+  "keys": [
+    "#bubble_cobble:sounds/resin_bricks"
+  ]
+}

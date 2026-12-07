@@ -2,7 +2,7 @@
   "keys": [
     "#cobblemon:pokedex"
   ],
-  "pitch": 0.75,
-  "soundEvent": "cobblemon:item.pokedex.click",
-  "volume": 0.25
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:item.tm.use",
+  "volume": 0.2
 }

@@ -1,12 +1,13 @@
 {
   "keys": [
-    "mowziesmobs:wrought_helmet",
-    "mowziesmobs:wrought_axe",
     "cobblemon:auspicious_armor",
-    "cobblemon:malicious_armor",
     "cobblemon:heavy_duty_boots",
+    "cobblemon:malicious_armor",
     "mega_showdown:rusted_shield",
-    "mega_showdown:rusted_sword"
+    "mega_showdown:rusted_sword",
+    "minecraft:netherite_horse_armor",
+    "mowziesmobs:wrought_helmet",
+    "mowziesmobs:wrought_axe"
   ],
   "pitch": 1.25,
   "soundEvent": "minecraft:item.armor.equip_netherite"

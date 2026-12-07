@@ -1,0 +1,42 @@
+{
+  "attributes": {
+    "y": 2,
+    "frictionX": 0.75,
+    "frictionY": 0.75,
+    "speedY": -12,
+    "accelerationY": 1,
+    "duration": 80,
+    "color_start": "#FFFCFCDE",
+    "color_end": "#00FCFCDE"
+  },
+  "attributes_variance": {
+    "x": 8,
+    "y": 8,
+    "speedX": 4,
+    "speedY": 6,
+    "accelerationX": 2.5,
+    "accelerationY": 3,
+    "frictionX": 0.15,
+    "frictionY": 0.05,
+    "brightness_start": 0.5,
+    "brightness_end": 0.1
+  },
+  "events": {
+    "onIdle": {
+      "interval": 20,
+      "interval_variance": 5,
+      "particles": [
+        {
+          "id": "minecraft:firefly"
+        }
+      ]
+    },
+    "onCarried": {
+      "use": "onIdle"
+    }
+  },
+
+  "applies": [
+    {"id": "minecraft:firefly_bush"}
+  ]
+}

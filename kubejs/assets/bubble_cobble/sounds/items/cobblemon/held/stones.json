@@ -1,0 +1,14 @@
+{
+  "keys": [
+    "cobblemon:black_augurite",
+    "cobblemon:hard_stone",
+    "cobblemon:lagging_tail",
+    "mega_showdown:griseous_core",
+    "mega_showdown:griseous_orb",
+    "mega_showdown:zygarde_cell",
+    "mowziesmobs:earthrend_gauntlet"
+  ],
+  "pitch": 0.75,
+  "soundEvent": "minecraft:block.calcite.hit",
+  "volume": 0.5
+}

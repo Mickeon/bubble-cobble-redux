@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "supplementaries:pignata"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "supplementaries:entity.pignata.hit",
+  "volume": 0.25
+}

@@ -1,9 +1,14 @@
 {
   "_comment": "I genuinely have no idea what to use this sound for, I just know it sounds good.",
   "keys": [
-    "supplementaries:bellows",
+    "#snowyspirit:sleds",
+    "#brewinandchewin:cheese_wheels/ripe",
+    "#brewinandchewin:cheese_wheels/unripe",
+    "brewinandchewin:tankard",
     "displaydelight:food_plate",
-    "displaydelight:small_food_plate"
+    "displaydelight:small_food_plate",
+    "supplementaries:bellows"
+
   ],
   "pitch": 1.25,
   "soundEvent": "sounds:block.loom.hit",

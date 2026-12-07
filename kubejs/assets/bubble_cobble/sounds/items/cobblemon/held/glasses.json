@@ -6,7 +6,8 @@
     "cobblemon:metronome",
     "mega_showdown:maxie_glasses",
     "snowyspirit:snow_globe",
-    "supplementaries:hourglass"
+    "supplementaries:hourglass",
+    "relics:experience_disperser"
   ],
   "pitch": 2.0,
   "soundEvent": "cobblemon:block.display_case.hit",

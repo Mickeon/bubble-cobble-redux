@@ -1,0 +1,13 @@
+{
+  "keys": [
+    "create:chocolate_bucket",
+    "create:honey_bucket",
+    "bubble_cobble:renuvium_bucket",
+    "minecraft:lava_bucket",
+    "mynethersdelight:hot_cream",
+    "mynethersdelight:hot_wings_bucket"
+  ],
+  "pitch": 1.5,
+  "soundEvent": "minecraft:item.bucket.fill_lava",
+  "volume": 0.5
+}

@@ -1,9 +1,10 @@
 {
+  "_comment": "Changed the sound event (requires Vanilla Backport).",
   "keys": [
     "minecraft:bow",
     "minecraft:crossbow"
   ],
-  "pitch": 1.2,
-  "soundEvent": "minecraft:item.crossbow.loading_start",
-  "volume": 0.3
+  "pitch": 1.3,
+  "soundEvent": "minecraft:item.spear_wood.attack",
+  "volume": 0.15
 }

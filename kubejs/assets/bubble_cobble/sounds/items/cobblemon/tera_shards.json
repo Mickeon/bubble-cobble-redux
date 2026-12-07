@@ -1,0 +1,11 @@
+{
+  "keys": [
+    "#mega_showdown:tera_shard",
+    "cobblemon:cell_battery",
+    "cobblemon:clear_amulet",
+    "cobblemon:miracle_seed"
+  ],
+  "pitch": 1.75,
+  "soundEvent": "cobblemon:block.type_gem_block.place",
+  "volume": 0.25
+}

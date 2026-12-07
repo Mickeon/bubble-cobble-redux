@@ -261,6 +261,24 @@
 			}
 		]
 	},
+	"item.grab.mascot": {
+		"sounds": [
+			{
+				"name": "cobblemon:pokemon/glaceon/glaceon_cry",
+				"pitch": 2.0,
+				"volume": 0.25,
+				"weight": 12
+			},
+			{
+				"name": "bubble_cobble:voice/gup_1",
+				"weight": 3
+			},
+			{
+				"name": "bubble_cobble:voice/gup_2",
+				"weight": 5
+			}
+		]
+	},
 	"item.grab.spray_can": {
 		"sounds": [
 			"bubble_cobble:item/grab/spray_can"
@@ -269,19 +287,22 @@
 	"item.grab.type_gem": {
 		"sounds": [
 			{
-				"name": "sounds:block/copper_ore/break1",
-				"pitch": 1.75,
-				"weight": 30
+				"name": "cobblemon:block/type_gem/type_gem_block_place_1",
+				"volume": 0.5,
+				"pitch": 1.1,
+				"weight": 20
 			},
 			{
-				"name": "sounds:block/copper_ore/break2",
-				"pitch": 1.75,
-				"weight": 30
+				"name": "cobblemon:block/type_gem/type_gem_block_place_2",
+				"volume": 0.5,
+				"pitch": 1.1,
+				"weight": 20
 			},
 			{
-				"name": "sounds:block/copper_ore/break3",
-				"pitch": 1.75,
-				"weight": 30
+				"name": "cobblemon:block/type_gem/type_gem_block_place_3",
+				"volume": 0.5,
+				"pitch": 1.1,
+				"weight": 20
 			},
 			{
 				"name": "bubble_cobble:item/grab/emerald",

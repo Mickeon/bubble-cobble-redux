@@ -1,0 +1,9 @@
+{
+  "keys": [
+    "cobblemon:red_card",
+    "fieldguide:page"
+  ],
+  "pitch": 1.0,
+  "soundEvent": "cobblemon:block.item_block.paper_small.place",
+  "volume": 0.25
+}

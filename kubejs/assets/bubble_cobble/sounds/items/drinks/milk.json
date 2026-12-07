@@ -1,0 +1,13 @@
+{
+  "keys": [
+    "cobblemon:moomoo_milk",
+    "create_bic_bit:frying_oil_bottle",
+    "farmersdelight:milk_bottle",
+    "minersdelight:milk_cup",
+    "minersdelight:water_cup",
+    "snowyspirit:eggnog"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "more_sounds:item.bottled_viscous.slosh",
+  "volume": 0.25
+}

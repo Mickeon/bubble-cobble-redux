@@ -1,0 +1,12 @@
+{
+  "keys": [
+    "#c:loom_patterns",
+    "bubble_cobble:magazine",
+    "via_romana:charting_map",
+    "cobblemon:scroll_of_darkness",
+    "cobblemon:scroll_of_waters"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:block.item_block.paper_large.place",
+  "volume": 0.25
+}

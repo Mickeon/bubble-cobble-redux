@@ -1,0 +1,13 @@
+{
+  "_comment": "Removed Stick and Debug Stick.",
+  "keys": [
+    "minecraft:carrot_on_a_stick",
+    "minecraft:warped_fungus_on_a_stick",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_hoe",
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_shovel",
+    "minecraft:wooden_sword"
+  ],
+  "soundEvent": "minecraft:item.axe.strip"
+}

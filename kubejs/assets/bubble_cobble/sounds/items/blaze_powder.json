@@ -1,0 +1,10 @@
+{
+  "_comment": "Requires Vanilla Backport.",
+  "keys": [
+    "minecraft:blaze_powder",
+    "minecraft:bone_meal"
+  ],
+  "pitch": 0.75,
+  "soundEvent": "minecraft:block.dried_ghast.fall",
+  "volume": 0.25
+}

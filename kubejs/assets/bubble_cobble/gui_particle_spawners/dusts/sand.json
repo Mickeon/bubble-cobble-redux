@@ -1,0 +1,21 @@
+{
+  "parent": "bubble_cobble:dusts/base",
+  "attributes": {
+    "color_start": "#FFECD394",
+    "color_end": "#66B4A454"
+  },
+
+  "applies": [
+    {"id": "biomeswevegone:quicksand"},
+    {"id": "biomeswevegone:sandy_dirt"},
+    {"id": "biomeswevegone:sandy_dirt_path"},
+    {"id": "biomeswevegone:sandy_farmland"},
+    {"id": "bubble_cobble:banana_mayo_sandwich"},
+    {"id": "cobblemon:soft_sand"},
+    {"id": "lootr:suspicious_sand"},
+    {"id": "minecraft:sand"},
+    {"id": "minecraft:suspicious_sand"},
+    {"id": "mowziesmobs:raked_sand"},
+    {"id": "undergroundworlds:quicksand_bucket"}
+  ]
+}

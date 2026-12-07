@@ -1,7 +1,9 @@
 {
   "attributes": {
     "duration": 20,
-    "speedY": 1,
+    "speedY": 4,
+    "frictionX": 0.85,
+    "frictionY": 0.85,
     "color_start": "#FFFFFFFF",
     "color_end": "#F0DECCB9"
   },
@@ -41,10 +43,12 @@
     {"id": "mega_showdown:keystone_block"},
     {"id": "mega_showdown:keystone_ore"},
     {"id": "mega_showdown:mega_stone"},
+    {"id": "mega_showdown:mega_stone_crystal"},
     {"id": "mega_showdown:sparkling_stone_dark"},
     {"id": "mega_showdown:sparkling_stone_light"},
     {"id": "mega_showdown:wishing_star"},
     {"id": "mega_showdown:zygarde_cube"},
+    {"id": "mynethersdelight:enchanted_golden_egg"},
     {"id": "numismatics:sun"}
   ]
 }

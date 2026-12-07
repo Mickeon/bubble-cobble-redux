@@ -1,0 +1,8 @@
+{
+  "_comment": "Changed sound event, pitch, use c:bones tag, remove Bone Meal.",
+  "keys": [
+    "#c:bones"
+  ],
+  "pitch": 1.5,
+  "soundEvent": "minecraft:block.bone_block.place"
+}

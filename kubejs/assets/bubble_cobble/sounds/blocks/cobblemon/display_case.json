@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "group": {
+    "break": {
+      "sound_id": "cobblemon:block.display_case.break"
+    },
+    "fall": {
+      "sound_id": "cobblemon:block.display_case.fall"
+    },
+    "hit": {
+      "sound_id": "cobblemon:block.display_case.hit"
+    },
+    "pitch": 1.0,
+    "place": {
+      "sound_id": "cobblemon:block.display_case.place"
+    },
+    "step": {
+      "sound_id": "cobblemon:block.display_case.step"
+    },
+    "volume": 1.0
+  },
+  "keys": [
+    "cobblemon:restoration_tank",
+    "sophisticatedstorage:tank",
+    "sophisticatedstorage:copper_tank",
+    "sophisticatedstorage:iron_tank",
+    "sophisticatedstorage:gold_tank",
+    "sophisticatedstorage:diamond_tank",
+    "sophisticatedstorage:netherite_tank"
+  ]
+}

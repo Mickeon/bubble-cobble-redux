@@ -1,0 +1,10 @@
+{
+  "_comment": "Removed nuggets, raw ores, and Netherite Scrap.",
+  "keys": [
+    "minecraft:copper_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:netherite_ingot"
+  ],
+  "soundEvent": "minecraft:block.metal.break"
+}

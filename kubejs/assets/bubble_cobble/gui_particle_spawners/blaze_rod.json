@@ -1,0 +1,40 @@
+{
+  "attributes": {
+    "x": -7,
+    "y": -7,
+    "speedX": 3.5,
+    "speedY": 3.5,
+    "accelerationY": 1.5,
+    "accelerationX": 0.5,
+    "frictionX": 0.9,
+    "frictionY": 0.8,
+    "duration": 50,
+    "count": 1,
+    "brightness_end": 0.2,
+    "color_start": "#88FFFFFF",
+    "color_end": "#FFAFA033"
+  },
+  "attributes_variance": {
+    "x": 1,
+    "y": 1,
+    "speedX": 1.5,
+    "speedY": 0.5,
+    "accelerationX": 0.5,
+    "duration": 20,
+    "brightness_end": 0.2
+  },
+  "events": {
+    "onIdle": {
+      "interval": 120,
+      "interval_variance": 40,
+      "particles": [{"id": "smoke"}]
+    },
+    "onCarried": {
+      "use": "onIdle"
+    }
+  },
+
+  "applies": [
+    {"id": "minecraft:blaze_rod"}
+  ]
+}

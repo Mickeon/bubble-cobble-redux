@@ -6,16 +6,13 @@
     "create:cinder_flour",
     "create:powdered_obsidian",
     "create:wheat_flour",
-    "cobblemon:bright_powder",
-    "cobblemon:metal_powder",
-    "cobblemon:quick_powder",
     "cobblemon:silver_powder",
-    "cobblemon:soft_sand",
     "cobblemon:charcoal_stick",
     "herbalbrews:herbal_infusion",
     "mynethersdelight:pepper_powder",
     "reliquified_artifacts:mimi_dust"
   ],
   "pitch": 2.0,
-  "soundEvent": "minecraft:block.gravel.hit"
+  "soundEvent": "minecraft:block.gravel.hit",
+  "volume": 0.25
 }

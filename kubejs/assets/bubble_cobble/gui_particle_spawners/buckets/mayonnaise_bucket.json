@@ -8,5 +8,8 @@
     "color_start": "#00201010"
   },
 
-  "applies": [{"id": "create_bic_bit:mayonnaise_bucket"}]
+  "applies": [
+    {"id": "create_bic_bit:mayonnaise_bucket"},
+    {"id": "minecraft:sulfur_cube_bucket"}
+  ]
 }

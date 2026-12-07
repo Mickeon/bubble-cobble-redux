@@ -1,0 +1,10 @@
+{
+  "keys": [
+     "relics:ghostly_mantle",
+     "relics:glitchy_mantle",
+     "relics:midnight_mantle"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:move.gust.target",
+  "volume": 0.15
+}

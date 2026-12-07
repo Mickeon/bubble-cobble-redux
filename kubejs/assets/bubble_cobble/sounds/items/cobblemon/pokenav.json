@@ -4,7 +4,7 @@
     "#cobblenav:pokefinder",
     "cobblenav:fishingnav_item"
   ],
-  "pitch": 2.0,
-  "soundEvent": "cobblemon:pc.drop",
-  "volume": 0.1
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:block.tm_machine.open",
+  "volume": 0.25
 }
