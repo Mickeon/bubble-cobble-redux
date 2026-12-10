@@ -376,6 +376,18 @@
 			"bubble_cobble:voice/cut_that_out"
 		]
 	},
+	"voice.gup": {
+		"sounds": [
+			{
+				"name": "bubble_cobble:voice/gup_1",
+				"weight": 3
+			},
+			{
+				"name": "bubble_cobble:voice/gup_2",
+				"weight": 5
+			}
+		]
+	},
 	"voice.keel_over_and_die" : {
 		"sounds": [
 			"bubble_cobble:voice/keel_over_and_die"

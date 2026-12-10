@@ -12,6 +12,10 @@
     "minecraft:player.entity_interaction_range"
   ],
   "modifierIdBlacklist": [
+    "bubble_cobble:holder/float_stone",
+    "bubble_cobble:holder/punching_glove",
+    "bubble_cobble:holder/air_balloon",
+    "bubble_cobble:holder/iron_ball",
     "minecraft:enchantment.efficiency/mainhand",
     "apotheosis:overworld/royalty_modifier_apothic_attributes.head_#"
   ],

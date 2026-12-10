@@ -89,6 +89,7 @@ StartupEvents.registry("sound_event", event => {
 	event.create("bubble_cobble:crash.fruit_got")
 	event.create("bubble_cobble:crash.life_got")
 	event.create("bubble_cobble:voice.cut_that_out")
+	event.create("bubble_cobble:voice.gup")
 	event.create("bubble_cobble:voice.sniper_apple")
 	event.create("bubble_cobble:item.bearded_dragon_chirp")
 	event.create("bubble_cobble:entity.enderman.bones_cracking")

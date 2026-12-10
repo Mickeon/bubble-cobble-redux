@@ -1,0 +1,41 @@
+{
+  "attributes": {
+    "x": 8,
+    "y": 8,
+    "speedX": 1.5,
+    "speedY": 0.5,
+    "accelerationY": 0.5,
+    "accelerationX": 0.1,
+    "frictionX": 0.9,
+    "frictionY": 0.8,
+    "duration": 50,
+    "count": 3,
+    "color_start": "#66FFFFFF",
+    "color_end": "#00FFFFFF"
+  },
+  "attributes_variance": {
+    "x": 1,
+    "y": 1,
+    "speedX": 0.5,
+    "speedY": 0.5,
+    "accelerationX": 0.2,
+    "duration": 20
+  },
+  "events": {
+    "onIdle": {
+      "interval": 120,
+      "interval_variance": 40,
+      "particles": [{"id": "supplementaries:bomb_smoke"}]
+    },
+    "onCarried": {
+      "interval": 2,
+      "particles": [{"id": "supplementaries:bomb_smoke", "duration": 20}]
+    }
+  },
+
+  "applies": [
+    {"id": "bubble_cobble:firebomb_whiskey"},
+    {"id": "supplementaries:bomb"},
+    {"id": "supplementaries:bomb_blue"}
+  ]
+}

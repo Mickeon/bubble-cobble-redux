@@ -1,0 +1,12 @@
+{
+  "parent": "item_interactions:enchanting_table",
+
+  "attributes": {
+    "frictionX": 0.99,
+    "frictionY": 0.99
+  },
+
+  "applies": [
+    {"id": "via_romana:charting_map"}
+  ]
+}

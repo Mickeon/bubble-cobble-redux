@@ -1,0 +1,26 @@
+{
+  "parent": "bubble_cobble:blaze_rod",
+
+  "attributes": {
+    "x": 2,
+    "y": -5,
+    "speedX": -25.0,
+    "speedY": 4.5,
+    "accelerationY": 2.0,
+    "accelerationX": 1.25,
+    "frictionX": 0.9,
+    "frictionY": 0.8,
+    "duration": 40,
+    "count": 3
+  },
+  "attributes_variance": {
+    "x": 6,
+    "y": 1,
+    "frictionX": 0.01,
+    "count": 1
+  },
+
+  "applies": [
+    {"id": "minecraft:blaze_powder"}
+  ]
+}

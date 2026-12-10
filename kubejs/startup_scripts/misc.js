@@ -72,6 +72,68 @@ ItemEvents.modification(event => {
 	// event.modify(["minecraft:golden_pickaxe", "minecraft:golden_axe", "minecraft:golden_shovel", "minecraft:golden_hoe", "minecraft:golden_sword", "farmersdelight:golden_knife"], /** @param {$ItemModifications} modified */ modified => {
 	// 	modified.resetComponents().set("minecraft:enchantments", {fortune:2,looting:2})
 	// })
+
+	// Fire resistance to some items as Quality of Life, plus some arbitrary choices.
+	event.modify([
+		"artifacts:obsidian_skull",
+		"cobblemon:ability_patch",
+		"cobblemon:auspicious_armor", // Recyclable into Netherite.
+		"cobblemon:black_augurite",
+		"cobblemon:fire_stone_block",
+		"cobblemon:fire_stone",
+		"cobblemon:flame_orb",
+		"cobblemon:heavy_duty_boots",
+		"cobblemon:loaded_dice",
+		"cobblemon:malicious_armor", // Recyclable into Netherite.
+		"cobblemon:nether_fire_stone_ore",
+		"cobblemonraiddens:wishing_piece",
+		"create_deepfried:lava_chicken",
+		"create:wand_of_symmetry",
+		"mega_showdown:brendan_mega_cuff",
+		"mega_showdown:burn_drive",
+		"mega_showdown:chill_drive",
+		"mega_showdown:dna_splicer",
+		"mega_showdown:douse_drive",
+		"mega_showdown:dynamax_band",
+		"mega_showdown:mega_meteorid_fire_ore",
+		"mega_showdown:omni_ring",
+		"mega_showdown:power_spot",
+		"mega_showdown:shock_drive",
+		"mega_showdown:wishing_star",
+		"mega_showdown:zygarde_cube",
+		"minecraft:beacon",
+		"minecraft:blaze_rod",
+		"minecraft:crying_obsidian",
+		"minecraft:deepslate_diamond_ore",
+		"minecraft:diamond_ore",
+		"minecraft:diamond_pickaxe", // Butter fingers.
+		"minecraft:diamond",
+		"minecraft:dragon_egg",
+		"minecraft:enchanting_table",
+		"minecraft:end_rod",
+		"minecraft:ender_chest",
+		"minecraft:heavy_core",
+		"minecraft:mace",
+		"minecraft:magma_block",
+		"minecraft:magma_cream",
+		"minecraft:nether_star",
+		"minecraft:obsidian",
+		"minecraft:respawn_anchor",
+		"minecraft:wither_rose",
+		"minecraft:wither_skeleton_skull",
+		"mynethersdelight:blazier", // Blaze Rod.
+		"mynethersdelight:spicy_cotton", // Blaze Rod.
+		"mynethersdelight:spicy_skewer", // Blaze Rod.
+		"sophisticatedcore:ender_linker",
+		"supplementaries:ash", // Burning things more carefreely.
+		"zamega:darkranite",
+		"zamega:heatranite",
+		"zamega:magearnite",
+		"zamega:zeraorite",
+		"zamega:zygardite",
+	], modified => {
+		modified.setFireResistant()
+	})
 })
 
 // Pokemon Egg hatching effect.

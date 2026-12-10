@@ -35,6 +35,7 @@
   },
 
   "applies": [
+    {"id": "bubble_cobble:firebomb_whiskey"},
     {"id": "minecraft:blaze_rod"}
   ]
 }

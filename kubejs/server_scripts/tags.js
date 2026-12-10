@@ -35,11 +35,13 @@ ServerEvents.tags("item", event => {
 	event.add("c:loom_patterns", "sleep_tight:moon_banner_pattern", "supplementaries:dragon_banner_pattern", "undergroundworlds:frost_banner_pattern", "undergroundworlds:desert_banner_pattern") // Reported: https://github.com/MehVahdJukaar/Supplementaries/issues/2217, https://github.com/MehVahdJukaar/sleep_tight/issues/156, https://codeberg.org/HexagonNico/UndergroundWorlds/issues/17
 
 	// More compatibility.
-	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple")
-	event.add("cobblemon:held/visibility/hat", "farmersdelight:skillet", "#supplementaries:flags")
 	event.add("brewinandchewin:raw_meats", "#c:foods/raw_meat")
 	event.add("c:cheese", "#brewinandchewin:foods/cheese_wedge") // Required because we disabled Bitterballen's cheese, but this tag is used in recipes.
+	event.add("c:tool/knives", "mowziesmobs:naga_fang_dagger")
+	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple")
+	event.add("cobblemon:held/visibility/hat", "farmersdelight:skillet", "#supplementaries:flags")
 	event.add("cobblemon:pokedex_screen", "mowziesmobs:glowing_jelly")
+	event.add("farmersdelight:enchantable/knife", "mowziesmobs:naga_fang_dagger")
 	event.add("supplementaries:pedestal_downright", "#c:tools/spear")
 	event.add("supplementaries:pedestal_upright", "#c:tools/knives", "mega_showdown:rusted_sword")
 	event.add("supplementaries:statue_tools", "minecraft:mace", "bubble_cobble:trowel", "bubble_cobble:ruler")

@@ -82,7 +82,9 @@
     "via_romana:charting_map",
     "bubble_cobble:firebomb_whiskey",
     "cobblemon:lobaila",
-    "cobblemon:wide_lens"
+    "cobblemon:wide_lens",
+    "cobblemon:air_balloon",
+    "cobblemon:sticky_barb"
   ],
   "enableAnimationSmoothing": true,
   "enableInWorldMapRendering": true,

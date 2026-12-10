@@ -16,11 +16,40 @@ ItemEvents.modification(event => {
 	event.modify("farmersdelight:skillet",  /** @param {$ItemModifications} modified */ modified => {
 		modified.addAttributeModifier("minecraft:generic.armor", {id: "minecraft:generic.armor_resistance", amount: 1, operation: "add_value"}, "head")
 	})
+
+	// Only doing what it says on the tin.
+	event.modify("cobblemon:iron_ball", modified => {
+		// modified.addAttributeModifier("minecraft:generic.movement_speed", {id: "bubble_cobble:holder/iron_ball", amount: -0.5, operation: "add_multiplied_base"}, "hand")
+		// modified.addAttributeModifier("minecraft:generic.jump_strength", {id: "bubble_cobble:holder/iron_ball", amount: -1, operation: "add_multiplied_base"}, "hand")
+		modified.set("minecraft:attribute_modifiers", {showInTooltip: false, modifiers: [
+			{attribute: "minecraft:generic.movement_speed", modifier: {id: "bubble_cobble:holder/iron_ball", amount: -0.5, operation: "add_multiplied_base"}, slot: "hand"},
+			{attribute: "minecraft:generic.jump_strength", modifier: {id: "bubble_cobble:holder/iron_ball", amount: -1.0, operation: "add_multiplied_base"}, slot: "hand"}
+		]})
+	})
+	event.modify("cobblemon:punching_glove", modified => {
+		modified.addAttributeModifier("minecraft:generic.attack_damage", {id: "bubble_cobble:holder/punching_glove", amount: 1.0, operation: "add_value"}, "mainhand")
+		modified.addAttributeModifier("minecraft:generic.attack_knockback", {id: "bubble_cobble:holder/punching_glove", amount: 2.0, operation: "add_value"}, "mainhand")
+		modified.set("minecraft:attribute_modifiers", modified.get("minecraft:attribute_modifiers").withTooltip(false))
+
+	})
+	event.modify("cobblemon:float_stone", modified => {
+		modified.addAttributeModifier("minecraft:generic.gravity", {id: "bubble_cobble:holder/float_stone", amount: -0.5, operation: "add_multiplied_base"}, "hand")
+		modified.set("minecraft:attribute_modifiers", modified.get("minecraft:attribute_modifiers").withTooltip(false))
+	})
+	if (Platform.isLoaded("vanillabackport")) {
+		event.modify("cobblemon:air_balloon", modified => {
+			modified.addAttributeModifier("minecraft:air_drag_modifier", {id: "bubble_cobble:holder/air_balloon", amount: 1.0, operation: "add_multiplied_base"}, "hand")
+			modified.addAttributeModifier("minecraft:generic.gravity", {id: "bubble_cobble:holder/air_balloon", amount: -1.0, operation: "add_multiplied_base"}, "hand")
+			modified.addAttributeModifier("minecraft:generic.jump_strength", {id: "bubble_cobble:holder/air_balloon", amount: -1.0, operation: "add_multiplied_base"}, "hand")
+			modified.set("minecraft:attribute_modifiers", modified.get("minecraft:attribute_modifiers").withTooltip(false))
+		})
+	}
 })
 
 StartupEvents.registry("item", event => {
 	event.create("bubble_cobble:blue_mascot_cat")
 			.displayName("Sopping Wet Thing")
+			.maxStackSize((Date.now() - Date.UTC(2000, 7, 20, 0, 0, 0, 0)) / 31556952000)
 			.rarity("rare")
 			.tooltip(Text.of(`Shake him comedically for some cool noises!`).color(MASCOT_COLOR))
 			.useAnimation("brush")
@@ -102,7 +131,7 @@ StartupEvents.registry("item", event => {
 					.alwaysEdible()
 					.effect("brewinandchewin:sweet_heart", 30, 0, 1)
 			)
-			.maxStackSize(63)
+			.maxStackSize(11)
 			.rarity("uncommon")
 			.jukeboxPlayable("bubble_cobble:mint")
 	event.create("bubble_cobble:horse_urine_bottle")

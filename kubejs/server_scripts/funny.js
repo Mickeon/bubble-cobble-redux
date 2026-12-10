@@ -6,6 +6,7 @@
  */
 
 const $FoodBuilder = Java.loadClass("dev.latvian.mods.kubejs.item.FoodBuilder")
+const $LivingEquipmentChangeEvent = Java.loadClass("net.neoforged.neoforge.event.entity.living.LivingEquipmentChangeEvent")
 
 
 ServerEvents.recipes(event => {
@@ -524,22 +525,20 @@ PlayerEvents.tick(event => {
 // })
 
 // Craftable Roses from Rose Bushes, but... owch.
-let $PlayerEvent$ItemCraftedEvent  = Java.loadClass("net.neoforged.neoforge.event.entity.player.PlayerEvent$ItemCraftedEvent")
-NativeEvents.onEvent($PlayerEvent$ItemCraftedEvent, event => {
-	if (event.crafting.id == "biomeswevegone:rose" && event.inventory.countItem("minecraft:rose_bush")) {
-		const entity = event.entity
-		entity.damage(1, new DamageSource("biomesoplenty:bramble", entity, entity, entity.position().add(entity.forward)))
-		entity.addMotion(0, 0.1, 0)
-		entity.hurtMarked = true
-		entity.statusMessage = "Ow my hand"
+ItemEvents.crafted("biomeswevegone:rose", event => {
+	if (event.inventory.count("minecraft:rose_bush") > 0) {
+		const player = event.player
+		player.damage(1, new DamageSource("biomesoplenty:bramble", entity, entity, player.position().add(player.forward)))
+		player.addMotion(0, 0.1, 0)
+		player.hurtMarked = true
+		player.statusMessage = "Ow my hand"
 	}
 })
 
 // Finally found this illusion... (https://www.reddit.com/r/MinecraftMemes/comments/1x4f75u/crazy_illusion/)
-const SKELETON_ITEM = "minecraft:poisonous_potato"
-const $LivingEntity = Java.loadClass("net.minecraft.world.entity.LivingEntity")
+const SKELETON_ITEM = "minecraft:bone"
 ItemEvents.entityInteracted("minecraft:air", event => {
-	if (!(event.target instanceof $LivingEntity)
+	if (!event.target.isLiving()
 	|| event.target.type != "minecraft:skeleton"
 	|| event.target.getArmorCoverPercentage() > 0.0
 	|| !event.target.isAlive()
@@ -618,4 +617,189 @@ BlockEvents.rightClicked("create:desk_bell", event => {
 		play_sound_globally(level, block.pos.center, "bubble_cobble:voice.cut_that_out", "blocks", 0.5)
 	}
 	data.putLong("bell_rang_tick", server.tickCount)
+})
+
+// Gup.
+ItemEvents.dropped("bubble_cobble:blue_mascot_cat", event => {
+	const item_entity = event.itemEntity
+	event.server.scheduleRepeatingInTicks(40, callback => {
+		if (item_entity.isRemoved()) {
+			callback.clear()
+			return
+		}
+		if (item_entity.isInWaterOrBubble() && !item_entity.level.getBlockState(item_entity.blockPosition().above()).isAir()) {
+			item_entity.playSound("bubble_cobble:voice.gup", 0.25, 1.0 + 0.1 * Math.random())
+		}
+		callback.timer = 40 + 40 * Math.random()
+	})
+})
+
+// Only doing what it says on the tin.
+NativeEvents.onEvent($LivingEquipmentChangeEvent, event => {
+	// if (!event.entity.isPlayer() || event.slot.type != "hand") {
+	if (event.slot.type != "hand") {
+		return
+	}
+	if (event.to.id == "cobblemon:flame_orb") {
+		if (!event.entity.isOnFire()) {
+			event.entity.addEffect(MobEffectUtil.of("minecraft:fire_resistance", 2, 0, true, false, false))
+			event.entity.setRemainingFireTicks(20)
+		}
+	} else
+	if (event.to.id == "cobblemon:toxic_orb") {
+		if (!event.entity.hasEffect("minecraft:poison")) {
+			event.entity.addEffect(MobEffectUtil.of("minecraft:poison", 20, 0, true, false, false))
+		}
+	} else
+	if (event.to.id == "cobblemon:sticky_barb") {
+		event.entity.server.scheduleRepeatingInTicks(SEC * 3, callback => {
+			if (event.entity.isRemoved() || event.entity.getEquipment(event.slot) != event.to) {
+				callback.clear()
+				return
+			}
+			event.entity.damage(1, "minecraft:thorns")
+			if (event.entity.isPlayer() && !event.entity.isCreative()) {
+				event.entity.addItemCooldown("cobblemon:sticky_barb", SEC) // Hint that it's the barb doing it.
+			}
+			callback.reschedule(SEC) // Leanway is over.
+		})
+	} else
+	if (event.to.id == "cobblemon:choice_band") {
+		let attacked = false
+		event.entity.server.scheduleRepeatingInTicks(5, callback => {
+			if (event.entity.isRemoved() || event.entity.getEquipment(event.slot) != event.to) {
+				callback.clear()
+				return
+			}
+			if (!attacked && event.entity.swinging) {
+				attacked = true
+				return
+			}
+			if (event.entity.swinging) {
+				return
+			}
+			event.entity.swing("main_hand", true)
+			if (event.entity.isServerPlayer()) {
+				let player = event.entity
+				let entity_in_front = player.rayTraceEntity(e => {
+					return player.distanceToEntity(e) < player.entityInteractionRange() && e.isAttackable()
+				})
+				if (entity_in_front) {
+					player.resetAttackStrengthTicker()
+					player.attack(entity_in_front)
+				}
+			}
+		})
+	}else
+	if (event.to.id == "cobblemon:destiny_knot") {
+		if (!event.entity.isServerPlayer()) {
+			return
+		}
+		let player = event.entity
+		let hearts_around = function(entity) {
+			let bb = entity.getBoundingBox()
+			entity.level.spawnParticles("minecraft:heart", false,
+				bb.center.x(), bb.center.y(), bb.center.z(),
+				bb.getXsize() * 0.5, bb.getYsize() * 0.5, bb.getZsize() * 0.5,
+				1, 0
+			)
+		}
+		event.entity.server.scheduleRepeatingInTicks(SEC * 0.5, callback => {
+			if (event.entity.isRemoved() || event.entity.getEquipment(event.slot) != event.to) {
+				callback.clear()
+				return
+			}
+			hearts_around(player)
+			let target = player.rayTraceEntity(e => {
+				if (e.isLiving()
+				&& e.hasLineOfSight(player)
+				&& e.canEntityBeSeen(player)) {
+					let $PokemonEntity = Java.loadClass("com.cobblemon.mod.common.entity.pokemon.PokemonEntity")
+					if (e instanceof $PokemonEntity) {
+						return e.isOwnedBy(player)
+					} else if (e.isPlayer()) {
+						if (e.username == "Mickeon" || e.username == "mAIgehound") {
+							return true
+						}
+						let couple = [player.username, e.username]
+						return (couple.includes("CandleClockwork") && couple.includes("CantieLabs"))
+						|| (couple.includes("Polyfluff") && couple.includes("Fableworks"))
+						|| (couple.includes("Spintopple") && couple.includes("SniperZee"))
+					}
+				}
+				return false
+			})
+			if (target) {
+				hearts_around(target)
+				player.addEffect(MobEffectUtil.of("brewinandchewin:sweet_heart", SEC * 3, 0, true, true))
+				target.addEffect(MobEffectUtil.of("brewinandchewin:sweet_heart", SEC * 3, 0, true, true))
+			}
+
+		})
+	}
+})
+
+/** @type {Record<RegistryTypes.Item, (player: $ServerPlayer, item: $ItemStack, event: import("@package/dev/latvian/mods/kubejs/entity").$AfterLivingEntityHurtKubeEvent)>} */
+let HELD_ITEM_ON_HIT_REACTIONS = {
+	"cobblemon:air_balloon": function(player, item, event) {
+		player.push(new Vec3d(0, -2, 0))
+		play_sound_at_entity(player, "supplementaries:item.confetti_popper", "players", 0.5, 0.75)
+
+		item.consume(1, player)
+		player.drop(item.copyAndClear(), false).setPickUpDelay(SEC)
+	},
+	"cobblemon:eject_button": function(player, item, event) {
+		let source_position = event.source.sourcePosition
+		player.setOnGround(false) // So it flies at a consistent speed.
+		player.push(source_position.vectorTo(player.position()).normalize().scale(3).with("y", 2))
+		player.addEffect(MobEffectUtil.of("minecraft:slow_falling", SEC * 3, 0, true, false, false))
+		play_sound_at_entity(player, "minecraft:entity.wind_charge.wind_burst", "players")
+
+		item.consume(1, player)
+	},
+	"cobblemon:sticky_barb": function(player, item, event) {
+		if (event.source.actual && event.source.actual.isLiving() && event.source.isDirect()) {
+			let attacker = event.source.actual
+			let target_slot = ""
+			if (attacker.getEquipment("mainhand").isEmpty()) {
+				target_slot = "mainhand"
+			} else if (attacker.getEquipment("offhand").isEmpty()) {
+				target_slot = "offhand"
+			}
+			if (target_slot) {
+				attacker.setEquipment(target_slot, item.copyAndClear())
+				let $Mob = Java.loadClass("net.minecraft.world.entity.Mob")
+				if (attacker instanceof $Mob) {
+					attacker.setDropChance(target_slot, $Mob.PRESERVE_ITEM_DROP_CHANCE)
+				}
+			}
+		}
+	},
+	"cobblemon:leftovers": function(player, item, event) {
+		player.addEffect(MobEffectUtil.of("minecraft:regeneration", SEC * 6, 0, true, false, false))
+	},
+	"cobblemon:black_sludge": function(player, item, event) {
+		player.addEffect(MobEffectUtil.of("minecraft:poison", SEC * 6, 0, true, false, false))
+	},
+	"cobblemon:cell_battery": function(player, item, event) {
+		if (event.source["is(net.minecraft.tags.TagKey)"]("minecraft:is_lightning")) {
+			player.addEffect(MobEffectUtil.of("minecraft:strength", MIN * 2, 10))
+			play_sound_at_entity(player, "minecraft:item.mace.smash_ground_heavy", "players", 1.0, 0.5)
+			item.consume(1, player)
+		}
+	}
+}
+
+// Again, only doing what it says on the tin.
+EntityEvents.afterHurt("minecraft:player", event => {
+	if (event.source.actual == event.player) {
+		return
+	}
+	// let player = /** @type {$ServerPlayer} */ (event.player)
+	let player = event.player
+	for (let item of [player.offhandItem, player.mainHandItem]) {
+		if (HELD_ITEM_ON_HIT_REACTIONS[item?.id]) {
+			HELD_ITEM_ON_HIT_REACTIONS[item.id](player, item, event)
+		}
+	}
 })

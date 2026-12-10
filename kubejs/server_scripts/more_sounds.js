@@ -116,6 +116,7 @@ ServerEvents.tags("item", event => {
 	event.add("more_sounds:dark_magic", "relics:sphere_of_self_sacrifice", "relics:ring_of_the_seven_deadly_sins")
 	event.add("more_sounds:interference", "cobblemonraiddens:raid_shard", "relics:clot_of_time")
 	event.add("more_sounds:leather_things", "relics:hunting_belt", "relics:chef_hat")
+	event.add("more_sounds:filled_sacks", "herbalbrews:herbal_infusion")
 	event.add("more_sounds:plates", "create:schedule", "cobblemonraiddens:catching_charm", "cobblemonraiddens:wishing_piece", "mega_showdown:booster_energy", "relics:golden_tooth")
 	// event.add("more_sounds:wooden", "relics:chorus_staff") // Uses sounds:block.spruce_planks.place. Sounds like sturdy, thick wood.
 	if (Platform.isLoaded("numismatics")) {
@@ -202,7 +203,6 @@ ServerEvents.tags("item", event => {
 		"farmersdelight:sweet_berry_cheesecake_slice",
 		"farmersdelight:raw_pasta",
 		"farmersdelight:roast_chicken",
-		"mega_showdown:dynamax_candy",
 		"mega_showdown:max_honey",
 		"minecraft:honeycomb",
 		"minecraft:honeycomb_block",

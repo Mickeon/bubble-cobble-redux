@@ -1,8 +1,10 @@
 {
   "_comment": "Requires Vanilla Backport.",
   "keys": [
+    "mega_showdown:dynamax_candy",
     "minecraft:blaze_powder",
-    "minecraft:bone_meal"
+    "minecraft:bone_meal",
+    "supplementaries:candy"
   ],
   "pitch": 0.75,
   "soundEvent": "minecraft:block.dried_ghast.fall",
