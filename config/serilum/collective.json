@@ -18,7 +18,7 @@
 	},
 	"enablePatronPets": {
 		"//": "Enables pets for Patrons. Will be added in a future release.",
-		"value": true
+		"value": false
 	},
 	"commandsAskForConfirmation": {
 		"//": "Whether commands of Serilum's mods that overwrite or change a lot at once first ask you to click [Confirm].",
@@ -28,13 +28,17 @@
 		"//": "Whether Collective should attempt to download translations if the client language is set to something other than English. Uses files from https://github.com/Serilum/.translations, downloaded via https://translations.serilum.com/. Hosted via CloudFlare Pages.",
 		"value": true
 	},
+	"downloadMissingEnglishTranslations": {
+		"//": "Whether Collective downloads English text that a newer Serilum mod uses but this Collective version doesn't include yet.",
+		"value": false
+	},
 	"pushTranslationResourcePack": {
 		"//": "On a server, sends connecting players without Collective a resource pack so custom item names from server-side Serilum mods show up in their own language. Off by default; without it they see the server language instead (see serverLanguage).",
 		"value": false
 	},
 	"requireTranslationResourcePack": {
 		"//": "Marks the resource pack as required, so an accidental decline only kicks the player and asks again next join instead of being remembered for good. Turn off to make it optional.",
-		"value": true
+		"value": false
 	},
 	"serverLanguage": {
 		"//": "The language Serilum mod text shows in for players without Collective who aren't sent the resource pack. Uses locale codes like en_us or de_de.",

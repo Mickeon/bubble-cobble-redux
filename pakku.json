@@ -94,6 +94,7 @@
         "!config/animatedhearts-client.toml",
         "!config/shepard_sound_streaks-client.toml",
         "!config/resource_remover*",
+        "!config/nerb/*",
         "!*lightspeed*",
         "!*locomotionmap.json"
     ],

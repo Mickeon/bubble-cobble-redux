@@ -8,6 +8,8 @@
       "resource_world:dream_dimension": "#FBCFFF"
     },
     "timeTintEnabled": true,
+    "sunBacklightColor": 16775140,
+    "moonBacklightColor": 10797055,
     "dayTint": 16767152,
     "noonTint": 16777215,
     "eveningTint": 16752768,
@@ -21,6 +23,7 @@
     "nightFade": 0.0,
     "nightFadeTransitionOnly": false,
     "shaderPackWarningsEnabled": true,
+    "vanillaCloudWarningEnabled": true,
     "distantHorizonsCompatibility": true,
     "syncCloudDistanceWithDistantHorizons": false,
     "translucentLayerOverlap": false,
@@ -81,6 +84,7 @@
     "shootingStarBloom": 2.0,
     "shootingStarColorVariation": 1.0,
     "skyGradientsEnabled": true,
+    "blendSunBacklightAtTwilight": true,
     "fogUsesHorizonColor": true,
     "fogHorizonTintStrength": 0.6,
     "skyGradientOpacity": 1.0,
@@ -98,6 +102,31 @@
     "nightHorizonColor": 4204111,
     "nightZenithColor": 1514312,
     "nightGradientStrength": 1.0,
+    "stylizedSky": {
+      "enabled": false,
+      "useHorizonColorForFog": false,
+      "blendSunBacklightAtTwilight": true,
+      "morning": {
+        "startTick": 22600,
+        "horizonColor": 16355732,
+        "zenithColor": 6370122
+      },
+      "day": {
+        "startTick": 2000,
+        "horizonColor": 15776748,
+        "zenithColor": 10385587
+      },
+      "evening": {
+        "startTick": 11500,
+        "horizonColor": 16551047,
+        "zenithColor": 5516866
+      },
+      "night": {
+        "startTick": 14000,
+        "horizonColor": 5517920,
+        "zenithColor": 2300204
+      }
+    },
     "milkyWayEnabled": true,
     "milkyWayPixelationEnabled": true,
     "milkyWayPixelationResolution": 320,
@@ -133,5 +162,21 @@
     "endSkyLightningIntensity": 2.0,
     "endSkySurgeFrequency": 3.0,
     "endSkySurgeStrength": 1.0
+  },
+  "shaderPackOverrides": {
+    "all": true,
+    "clouds": false,
+    "skyGradients": false,
+    "horizonFog": false,
+    "sunOrbit": false,
+    "moonOrbit": false,
+    "stars": false,
+    "shootingStars": false,
+    "milkyWay": false,
+    "aurora": false,
+    "lightning": false,
+    "endSky": false,
+    "endVeil": false,
+    "timeTransitions": false
   }
 }

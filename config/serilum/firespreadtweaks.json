@@ -1,8 +1,12 @@
 {
 	"//": "These settings are easier to change in-game! Mod List -> Fire Spread Tweaks -> Config",
 	"Enable Fire Spread Tweaks": {
-		"//": "Whether Fire Spread Tweaks is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart. Do not disable a mod that adds blocks or items to an existing world, they will be removed.",
+		"//": "Whether Fire Spread Tweaks is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
 		"value": true
+	},
+	"disableFireTickOnWorldLoad": {
+		"//": "Whether the mod turns the fire spread gamerule off every time a world loads.",
+		"value": false
 	},
 	"timeFireBurnsInTicks": {
 		"//": "The time a fire will keep burning for in ticks. 20 ticks = 1 second. min: 0, max: 72,000",
