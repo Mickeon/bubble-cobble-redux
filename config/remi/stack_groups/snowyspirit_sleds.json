@@ -1,7 +1,5 @@
 {
   "type": "remi:tag",
-  "id": "snowyspirit:sleds",
   "tag": "snowyspirit:sleds",
-  "registry": "minecraft:item",
-  "enabled": true
+  "priority": 1
 }

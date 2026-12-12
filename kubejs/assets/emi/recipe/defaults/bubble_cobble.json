@@ -1064,13 +1064,15 @@
 		"yo_hooks:netherite_grappling_hook_alternative"
 	],
 	"tags": {
-		"#item:create:valve_handles": "item:create:copper_valve_handle",
+		"#item:c:chests/wooden": "item:minecraft:chest",
+		"#item:c:glass_blocks": "item:minecraft:glass",
 		"#item:cobblemon:plaques": "item:cobblemon:white_plaque",
 		"#item:cobblenav:pokenav": "item:cobblenav:pokenav_item_base",
-		"#item:minecraft:coals": "item:minecraft:coal",
-		"#item:minecraft:harnesses": "item:minecraft:white_harness",
+		"#item:create:valve_handles": "item:create:copper_valve_handle",
 		"#item:handcrafted:cushions": "item:handcrafted:white_cushion",
 		"#item:handcrafted:sheets": "item:handcrafted:white_sheet",
+		"#item:minecraft:coals": "item:minecraft:coal",
+		"#item:minecraft:harnesses": "item:minecraft:white_harness",
 		"#item:snowyspirit:gingerbreads": "item:snowyspirit:gingerbread",
 		"#item:snowyspirit:gumdrops": "item:snowyspirit:gumdrop_white"
 	},

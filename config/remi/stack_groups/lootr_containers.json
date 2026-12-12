@@ -1,7 +1,5 @@
 {
   "type": "remi:tag",
-  "id": "lootr:containers",
   "tag": "lootr:containers",
-  "registry": "minecraft:item",
-  "enabled": true
+  "priority": 1
 }

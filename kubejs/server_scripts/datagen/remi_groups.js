@@ -31,7 +31,7 @@ global.datagen.functions.remi_groups = function() {
 		"biomesoplenty:maple",
 		"biomesoplenty:palm",
 		"biomesoplenty:pine",
-		{id: "biomesoplenty:redwood", display_name: "Redder Wood"},
+		{id: "biomesoplenty:redwood", display_name: "Redder"},
 		"biomesoplenty:umbran",
 		"biomesoplenty:willow",
 		"biomeswevegone:aspen",

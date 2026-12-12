@@ -46,6 +46,9 @@ ServerEvents.tags("item", event => {
 	if (Platform.isLoaded("fieldguide")) {
 		event.add("fieldguide:blacklisted", item_ids)
 	}
+	if (Platform.isLoaded("clutternomore")) {
+		event.add("clutternomore:shape_map_blacklist", item_ids)
+	}
 })
 
 if (!is_dev()) {

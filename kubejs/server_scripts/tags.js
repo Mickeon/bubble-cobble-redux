@@ -7,7 +7,6 @@ ServerEvents.tags("item", event => {
 	event.add("minecraft:fences", "farmersdelight:rope_fence") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412
 	event.add("minecraft:fence_gates", "farmersdelight:rope_fence_gate") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412,
 	event.add("c:foods/raw_fish", "minersdelight:squid", "minersdelight:glow_squid", "minersdelight:tentacles") // We only really use this ourselves (+ Bitterballen) for haunting Zinc. Perhaps these definitions should be removed.
-	event.add("c:foods", "crittersandcompanions:koi_fish")
 	event.add("c:foods/food_poisoning", "minersdelight:copper_carrot", "minersdelight:bat_wing", "minersdelight:arthropod", "minersdelight:squid", "mynethersdelight:ghasta", "mynethersdelight:ghast_dough")
 	event.add("c:buckets",
 		"biomesoplenty:blood_bucket", "biomesoplenty:liquid_null_bucket", // Reported: https://github.com/Glitchfiend/BiomesOPlenty/issues/2440.
@@ -42,9 +41,6 @@ ServerEvents.tags("item", event => {
 	event.add("cobblemon:held/visibility/hat", "farmersdelight:skillet", "#supplementaries:flags")
 	event.add("cobblemon:pokedex_screen", "mowziesmobs:glowing_jelly")
 	event.add("farmersdelight:enchantable/knife", "mowziesmobs:naga_fang_dagger")
-	event.add("supplementaries:pedestal_downright", "#c:tools/spear")
-	event.add("supplementaries:pedestal_upright", "#c:tools/knives", "mega_showdown:rusted_sword")
-	event.add("supplementaries:statue_tools", "minecraft:mace", "bubble_cobble:trowel", "bubble_cobble:ruler")
 
 	// Makes sense.
 	event.add("c:eggs", "undergroundworlds:spider_egg", "sleep_tight:bedbug_eggs")
@@ -71,38 +67,6 @@ ServerEvents.tags("item", event => {
 
 	event.add("bubble_cobble:emi/chest_loot_icon","minecraft:chest", "minecraft:barrel", "lootr:lootr_barrel", "lootr:lootr_chest", "lootr:lootr_shulker", "lootr:decorated_pot", "lootrmon:gilded_chest", "cobblemonraiddens:raid_pouch")
 	event.add("bubble_cobble:emi/block_drops_icon", "#c:ore_rates/singular")
-
-	// Why not? It's fun.
-	event.add("supplementaries:blackboard_white",      "minecraft:sugar", "cobblemon:white_apricorn", "cobblemon:white_mint_leaf", "arts_and_crafts:white_paintbrush", "arts_and_crafts:white_chalk_stick")
-	event.add("supplementaries:blackboard_light_gray", "minecraft:iron_ingot", "minecraft:clay_ball", "arts_and_crafts:light_gray_paintbrush", "arts_and_crafts:light_gray_chalk_stick")
-	event.add("supplementaries:blackboard_gray",       "supplementaries:ash", "supplementaries:ash_brick", "arts_and_crafts:gray_paintbrush", "arts_and_crafts:gray_chalk_stick")
-	event.add("supplementaries:blackboard_black",      "minecraft:ink_sac", "minecraft:flint", "minecraft:netherite_ingot", "cobblemon:black_apricorn", "arts_and_crafts:black_paintbrush", "arts_and_crafts:black_chalk_stick")
-	event.add("supplementaries:blackboard_brown",      "create:bar_of_chocolate", "arts_and_crafts:brown_paintbrush", "arts_and_crafts:brown_chalk_stick")
-	event.add("supplementaries:blackboard_red",        "minecraft:redstone", "minecraft:beetroot", "minecraft:nether_wart", "minecraft:brick", "cobblemon:red_apricorn", "cobblemon:red_mint_leaf", "biomeswevegone:red_glowcane_powder", "arts_and_crafts:red_paintbrush", "arts_and_crafts:red_chalk_stick")
-	event.add("supplementaries:blackboard_orange",     "minecraft:copper_ingot", "arts_and_crafts:orange_paintbrush", "arts_and_crafts:orange_chalk_stick")
-	event.add("supplementaries:blackboard_yellow",     "minecraft:gold_ingot", "cobblemon:yellow_apricorn", "biomeswevegone:yellow_glowcane_powder", "arts_and_crafts:yellow_paintbrush", "arts_and_crafts:yellow_chalk_stick")
-	event.add("supplementaries:blackboard_lime",       "minecraft:emerald", "cobblemon:green_mint_leaf", "biomeswevegone:green_glowcane_powder", "arts_and_crafts:lime_paintbrush", "arts_and_crafts:lime_chalk_stick")
-	event.add("supplementaries:blackboard_green",      "minecraft:moss_block", "minecraft:moss_carpet", "minersdelight:moss", "cobblemon:green_apricorn", "arts_and_crafts:green_paintbrush", "arts_and_crafts:green_chalk_stick")
-	event.add("supplementaries:blackboard_cyan",       "minecraft:prismarine_shard", "cobblemon:cyan_mint_leaf", "arts_and_crafts:cyan_paintbrush", "arts_and_crafts:cyan_chalk_stick")
-	event.add("supplementaries:blackboard_light_blue", "minecraft:diamond", "biomesoplenty:glowworm_silk", "biomeswevegone:blue_glowcane_powder", "arts_and_crafts:light_blue_paintbrush", "arts_and_crafts:light_blue_chalk_stick")
-	event.add("supplementaries:blackboard_blue",       "minecraft:lapis_lazuli", "cobblemon:blue_apricorn", "cobblemon:blue_mint_leaf", "biomeswevegone:blueberries", "arts_and_crafts:blue_paintbrush", "arts_and_crafts:blue_chalk_stick")
-	event.add("supplementaries:blackboard_purple",     "minecraft:amethyst_shard", "arts_and_crafts:purple_paintbrush", "arts_and_crafts:purple_chalk_stick")
-	event.add("supplementaries:blackboard_magenta",    "arts_and_crafts:magenta_paintbrush", "arts_and_crafts:magenta_chalk_stick")
-	event.add("supplementaries:blackboard_pink",       "cobblemon:pink_apricorn", "arts_and_crafts:pink_paintbrush", "arts_and_crafts:pink_chalk_stick")
-
-	event.add("supplementaries:hourglass_dusts",
-		"#biomeswevegone:glowcane_powder",
-		"#cobblemon:remedies",
-		"create:powdered_obsidian",
-		"cobblemon:soft_sand",
-		"mynethersdelight:pepper_powder",
-		"reliquified_artifacts:mimi_dust",
-	)
-	event.add("supplementaries:pancake_syrup", "create:chocolate_bucket")
-	if (Item.exists("minecraft:copper_sword")) {
-		event.add("supplementaries:causes_lightning_when_held", "minecraft:copper_sword", "minecraft:copper_axe")
-	}
-	event.add("supplementaries:overencumbering", "#create:toolboxes", "#create:packages", /^sophisticatedstorage:.*shulker_box/)
 
 	// We reserve Accessories for Mega Showdown, and use Curios for Backpacks/Artifacts.
 	event.removeAll("accessories:back")
@@ -147,6 +111,7 @@ ServerEvents.tags("item", event => {
 	}
 
 	if (Platform.isLoaded("crittersandcompanions")) {
+		event.add("c:foods", "crittersandcompanions:koi_fish")
 		event.add("c:foods/safe_raw_fish", "crittersandcompanions:koi_fish")
 		event.add("c:buckets/entity_water", "crittersandcompanions:koi_fish_bucket", "crittersandcompanions:sea_bunny_bucket", "crittersandcompanions:dumbo_octopus_bucket")
 		event.add("crittersandcompanions:ferret_food", "#c:foods/raw_chicken")
@@ -185,13 +150,11 @@ ServerEvents.tags("item", event => {
 
 ServerEvents.tags("block", event => {
 	// Accidental omissions from the mod creators.
-	event.add("minecraft:all_signs", "supplementaries:way_sign_wall") // https://github.com/MehVahdJukaar/Supplementaries/pull/1921
 	// event.add("create:single_block_inventories", "supplementaries:sack", "supplementaries:safe", "supplementaries:pulley_block") // Doesn't seem to be useful for us?
 	event.add("farmersdelight:mineable/knife", "#c:ropes") // Also includes Supplementaries's rope. Reported: https://github.com/vectorwing/FarmersDelight/discussions/1413
 	event.add("minecraft:combination_step_sound_blocks",
 		"#bubble_cobble:coinstacks",
 		"#snowyspirit:gumdrops",
-		"supplementaries:crank", // I forgot to report here: https://github.com/MehVahdJukaar/Supplementaries/pull/1932
 		"yungscavebiomes:ice_sheet"
 	)
 	event.add("create:brittle", // Allows these blocks to be assembled/unassembled in contraptions without destroying themselves.
@@ -201,11 +164,11 @@ ServerEvents.tags("block", event => {
 
 	// Other omissions that make sense.
 	event.add("create:windmill_sails", "#supplementaries:flags")
-	event.add("create:fan_transparent", "supplementaries:wind_vane", "supplementaries:gold_bars", "supplementaries:globe", "supplementaries:globe_sepia", "cobblemon:water_stone_block", "cobblemon:fire_stone_block") // Fun.
+	// event.add("create:fan_transparent", "supplementaries:wind_vane", "supplementaries:gold_bars", "supplementaries:globe", "supplementaries:globe_sepia", "cobblemon:water_stone_block", "cobblemon:fire_stone_block") // Fun.
+	event.add("create:fan_transparent", "cobblemon:water_stone_block", "cobblemon:fire_stone_block") // Fun.
 	event.add("create:fan_processing_catalysts/splashing", "cobblemon:water_stone_block")
 	event.add("create:fan_processing_catalysts/smoking", "cobblemon:campfire")
 	event.add("create:fan_processing_catalysts/blasting", "mynethersdelight:magma_cake_block", "cobblemon:fire_stone_block")
-	event.add("create:wrench_pickup", "supplementaries:bellows", "supplementaries:crank", "supplementaries:cog_block", "supplementaries:crystal_display", "supplementaries:faucet", "supplementaries:gunpowder", "supplementaries:relayer", "supplementaries:redstone_illuminator", "create:turntable", "supplementaries:spring_launcher", "supplementaries:gunpowder", "supplementaries:sconce_lever", "supplementaries:turn_table", "supplementaries:grouper", "supplementaries:cannon", "supplementaries:pulley_block", "supplementaries:speaker_block", "supplementaries:wind_vane") // TODO: Report this.
 	event.add("supplementaries:water_holder", "minersdelight:sticky_basket") // TODO: Report this? Supplementaries can't account for everyone, can it?
 	event.add("minecraft:mineable/shear", "farmersdelight:rope")
 	event.add("herbalbrews:allows_cooking", "mynethersdelight:nether_stove")
@@ -472,12 +435,9 @@ ServerEvents.tags("fluid", event => {
 })
 
 ServerEvents.tags("entity_type", event => {
-	event.add("supplementaries:urn_spawn", "minecraft:tropical_fish", "minecraft:rabbit", "crittersandcompanions:jumping_spider") // Funny.
-	// event.add("supplementaries:ash_blacklist", "minecraft:allay", "") // TODO: Report this. No mob seems to drop ash for some reason?
-	event.add("supplementaries:flute_pet", "minecraft:iron_golem", "minecraft:snow_golem", "minecraft:player", "minecraft:turtle")
 	event.add("artifacts:creepers", "undergroundworlds:icy_creeper")
 	event.add("create:ignore_seat", "minecraft:bee")
-	event.add("farmersdelight:dog_food_users", "cobblemon:pokemon", "crittersandcompanions:ferret")
+	event.add("farmersdelight:dog_food_users", "cobblemon:pokemon")
 	event.add("passablefoliage:no_slowness", "biomeswevegone:oddion", "cobblemon:pokemon", "minecraft:allay", "minecraft:bee", "minecraft:cat", "minecraft:fox", "minecraft:creeper", "minecraft:ocelot", "minecraft:parrot", "minecraft:rabbit", "minecraft:silverfish", "minecraft:warden", "mowziesmobs:lantern", "sleep_tight:bedbug",  "undergroundworlds:icy_creeper", "undergroundworlds:jungle_bee")
 
 	if (Platform.isLoaded("offgrid")) {
@@ -485,7 +445,9 @@ ServerEvents.tags("entity_type", event => {
 	}
 
 	if (Platform.isLoaded("crittersandcompanions")) {
+		event.add("farmersdelight:dog_food_users", "crittersandcompanions:ferret")
 		event.add("passablefoliage:no_slowness", "crittersandcompanions:dragonfly", "crittersandcompanions:jumping_spider", "crittersandcompanions:ladybug", "crittersandcompanions:leaf_insect", "crittersandcompanions:red_panda", "crittersandcompanions:roly_poly", "crittersandcompanions:shima_enaga", "crittersandcompanions:snail", "crittersandcompanions:stag_beetle", "crittersandcompanions:stick_bug", "crittersandcompanions:weevil")
+		event.add("supplementaries:urn_spawn", "crittersandcompanions:jumping_spider")
 	}
 
 	if (Platform.isLoaded("cozycafe")) {

@@ -158,7 +158,7 @@
 	# - Just a small QoL feature. Some worldgen mods (e.g. Lithosphere) when used in combination with Advanced/Refined humidity can be VERY slow with this process.
 	#   Advanced Humidity basically takes forever and is unusable, and Refined humidity can take 2 or more minutes for this process to finish.
 	# - Be sure to check out the [stronghold-generation-tweaks] section for options to speed up this process!
-	showStrongholdProgress = true
+	showStrongholdProgress = false
 
 [humidity-world]
 	#[humidity-world] are the world-specific settings for humidity (aka vegetation).
