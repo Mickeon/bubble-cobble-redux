@@ -212,7 +212,6 @@ key_key.packdev_toolkit.copy_translation_key:key.keyboard.unknown:
 key_key.packdev_toolkit.export_description:key.keyboard.unknown:
 key_key.extendedhotbar.switch:key.keyboard.x:
 key_key.extendedhotbar.toggle:key.keyboard.f8:
-key_key.bridgingmod.toggle_bridging:key.keyboard.unknown:
 key_key.easybuilding.show_grid:key.keyboard.tab:SHIFT
 key_key.sophisticatedsorter.sort:key.keyboard.unknown:
 key_key.sophisticatedsorter.disable:key.keyboard.keypad.6:
