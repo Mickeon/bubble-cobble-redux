@@ -70,8 +70,7 @@
     "mods": [
       "iris",
       "colorwheel",
-      "colorwheel_patcher",
-      "enhancedcelestials2shaders"
+      "colorwheel_patcher"
     ]
   },
   "enchanted_retexture_set": {
