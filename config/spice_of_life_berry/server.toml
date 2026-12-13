@@ -3,7 +3,7 @@
 
 [food_detection]
 	foodDetectionTags = ["c:foods", "c:foods/soup", "c:drinks", "brewinandchewin:fermented_drinks", "bubble_cobble:wines"]
-	forcedFoodItems = []
+	forcedFoodItems = ["minecraft:golden_carrot", "minecraft:golden_apple"]
 	manualFoodItemsCanBeEaten = true
 	foodNutritionOverrides = []
 
@@ -396,7 +396,7 @@
 	# Default: 8
 	# Range: 1 ~ 64
 	defaultUncategorizedFoodMaxStackSize = 64
-	foodStackSizeOverrides = ["minecraft:enchanted_golden_apple=1", "minecraft:golden_apple=4", "minecraft:mushroom_stew=4"]
+	foodStackSizeOverrides = ["minecraft:enchanted_golden_apple=1", "minecraft:mushroom_stew=4", "minecraft:golden_apple=12", "minecraft:golden_carrot=12"]
 
 [food_eat_time]
 	enableFoodEatTimeMultipliers = true

@@ -1,0 +1,54 @@
+{
+	"__comment": "Generated data. Do not edit manually.",
+	"type": "remi:group",
+	"id": "quark:wood_sets/ancient",
+	"name": {
+		"text": "",
+		"extra": [
+			{
+				"text": "Ashen",
+				"color": "#D1B1A1"
+			},
+			" Wood Set"
+		]
+	},
+	"priority": 1,
+	"contents": [
+		"item:quark:ancient_boat",
+		"item:quark:ancient_bookshelf",
+		"item:quark:ancient_button",
+		"item:quark:ancient_chest",
+		"item:quark:ancient_chest_boat",
+		"item:quark:ancient_door",
+		"item:quark:ancient_fence",
+		"item:quark:ancient_fence_gate",
+		"item:quark:ancient_fruit",
+		"item:quark:ancient_hanging_sign",
+		"item:quark:ancient_hedge",
+		"item:quark:ancient_ladder",
+		"item:quark:ancient_leaf_carpet",
+		"item:quark:ancient_leaves",
+		"item:quark:ancient_log",
+		"item:quark:ancient_planks",
+		"item:quark:ancient_planks_slab",
+		"item:quark:ancient_planks_stairs",
+		"item:quark:ancient_planks_vertical_slab",
+		"item:quark:ancient_post",
+		"item:quark:ancient_pressure_plate",
+		"item:quark:ancient_sapling",
+		"item:quark:ancient_sign",
+		"item:quark:ancient_trapdoor",
+		"item:quark:ancient_wood",
+		"item:quark:hollow_ancient_log",
+		"item:quark:lootr_ancient_chest",
+		"item:quark:stripped_ancient_log",
+		"item:quark:stripped_ancient_post",
+		"item:quark:stripped_ancient_wood",
+		"item:quark:trapped_ancient_chest",
+		"item:quark:trapped_lootr_ancient_chest",
+		"item:quark:vertical_ancient_planks",
+		"item:snowyspirit:quark/sled_ancient",
+		"item:supplementaries:quark/cannon_boat_ancient",
+		"item:supplementaries:quark/way_sign_ancient"
+	]
+}

@@ -187,6 +187,7 @@
     "net.satisfy.herbalbrews.client.gui.TeaKettleGui": true,
     "org.embeddedt.modernfix.screen.ModernFixConfigScreen": true,
     "org.embeddedt.modernfix.screen.ModernFixOptionInfoScreen": true,
+    "org.violetmoon.quark.addons.oddities.client.screen.CrateScreen": true,
     "org.z2six.ezactions.gui.editor.CategoryEditScreen": true,
     "org.z2six.ezactions.gui.editor.CommandActionEditScreen": false,
     "org.z2six.ezactions.gui.editor.config.ColorPickerScreen": true,

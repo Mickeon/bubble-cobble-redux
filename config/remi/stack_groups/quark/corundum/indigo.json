@@ -1,0 +1,11 @@
+{
+  "type": "remi:group",
+  "id": "quark:indigo_corundum",
+  "contents": [
+    "quark:indigo_corundum",
+    "quark:indigo_corundum_cluster",
+    "quark:indigo_corundum_pane",
+    "quark:indigo_crystal_lamp",
+    "quark:waxed_indigo_corundum"
+  ]
+}

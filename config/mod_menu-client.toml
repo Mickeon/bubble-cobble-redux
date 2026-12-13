@@ -96,6 +96,7 @@ mod_badges = [
 	"chalk_chars=experimental",
 	"mc2discord=experimental",
 	"chatimage=experimental",
+	"zeta=library",
 ]
 #Make mods apear under another mod in this format "parenModId=childId1, childId2", add ! at the beginning of parentId to prevent creating a fake parent
 mod_parents = [
@@ -162,6 +163,7 @@ mod_parents = [
 	"cobblemonraiddens=asymmetricbattles",
 	"chalk=chalk_chars",
 	"!dummmmmmy=moonlight",
+	"!quark=biolith, quark_ponders, zeta",
 ]
 
 [main]

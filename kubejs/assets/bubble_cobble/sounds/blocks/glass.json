@@ -1,4 +1,5 @@
 {
+  "_comment": "Quark blocks do not work for some reason",
   "enabled": true,
   "group": {
     "break": {
@@ -24,6 +25,7 @@
     "#c:glass_blocks",
     "create:framed_glass_door",
     "create:framed_glass_trapdoor",
+    "quark:blaze_lantern",
     "supplementaries:redstone_illuminator"
   ]
 }

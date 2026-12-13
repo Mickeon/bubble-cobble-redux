@@ -1,6 +1,7 @@
 {
   "_comment": "Requires Vanilla Backport.",
   "keys": [
+    "#quark:shards",
     "mega_showdown:dynamax_candy",
     "minecraft:blaze_powder",
     "minecraft:bone_meal",

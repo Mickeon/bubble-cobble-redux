@@ -362,6 +362,7 @@
     "title": "Storage...",
     "icon": "sophisticatedbackpacks:copper_backpack",
     "note": "Sophisticated Storage \u0026 Co.",
+    "hideFromMainRadial": true,
     "bundleKeybindEnabled": true,
     "children": [
       {
@@ -476,12 +477,12 @@
       },
       {
         "id": "key_19b8afad8c5",
-        "title": "Reacharound Placement",
-        "icon": "minecraft:birch_slab",
-        "note": "From Bridging Mod",
+        "title": "Rotation Lock",
+        "icon": "createdeco:decal_top_right",
+        "note": "From Quark",
         "action": {
           "type": "KEY",
-          "name": "key.bridgingmod.toggle_bridging",
+          "name": "quark.keybind.lock_rotation",
           "toggle": false,
           "mode": "AUTO"
         }
@@ -538,6 +539,136 @@
         "action": {
           "type": "KEY",
           "name": "key.cobblemon-battle-extras.battle_logs",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Emotes...",
+    "title": "Emotes...",
+    "icon": "cobblemon:sweet_heart",
+    "note": "From Quark",
+    "bundleKeybindEnabled": true,
+    "children": [
+      {
+        "id": "key_1a26b96152c",
+        "title": "Yes",
+        "icon": "cobblemon:blue_apricorn",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.yes",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b965328",
+        "title": "Wave",
+        "icon": "arts_and_crafts:blue_paintbrush",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.wave",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b96abb2",
+        "title": "Cheer",
+        "icon": "cobblemonraiddens:cheer_defense",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.cheer",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b97926c",
+        "title": "Headbang",
+        "icon": "supplementaries:bomb_blue",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.headbang",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b97015f",
+        "title": "Clap",
+        "icon": "cobblemon:protective_pads",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.clap",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b9755e0",
+        "title": "Point",
+        "icon": "create:brass_hand",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.point",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b972c79",
+        "title": "Think",
+        "icon": "mega_showdown:dark_tera_shard",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.think",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b977520",
+        "title": "Shrug",
+        "icon": "cobblemon:smoke_ball",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.shrug",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b968549",
+        "title": "Salute",
+        "icon": "biomeswevegone:purple_sage",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.salute",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b97ab08",
+        "title": "Weep",
+        "icon": "mynethersdelight:ghast_dough",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.weep",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "key_1a26b95c817",
+        "title": "No",
+        "icon": "cobblemon:pink_apricorn",
+        "action": {
+          "type": "KEY",
+          "name": "quark.emote.no",
           "toggle": false,
           "mode": "AUTO"
         }

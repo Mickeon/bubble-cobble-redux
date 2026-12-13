@@ -24,7 +24,7 @@ ServerEvents.recipes(event => {
 			I: "cobblemon:ice_stone",
 			C: "brewinandchewin:flaxen_cheese_wedge",
 			W: "minecraft:blue_wool",
-			S: "minecraft:diamond",
+			S: Item.exists("quark:diamond_heart") ? "quark:diamond_heart" : "minecraft:diamond",
 		},
 	)
 	event.recipes.create.milling([

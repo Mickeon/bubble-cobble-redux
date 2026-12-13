@@ -1,4 +1,5 @@
 {
+  "_comment": "Quark blocks do not work for some reason",
   "enabled": true,
   "group": {
     "break": {
@@ -24,6 +25,10 @@
     "biomeswevegone:borealis_ice",
     "yungscavebiomes:rare_ice",
     "yungscavebiomes:icicle",
-    "yungscavebiomes:ice_sheet"
+    "yungscavebiomes:ice_sheet",
+    "quark:permafrost",
+    "quark:permafrost_slab",
+    "quark:permafrost_stairs",
+    "quark:permafrost_wall"
   ]
 }

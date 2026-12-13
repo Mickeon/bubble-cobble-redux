@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "id": "quark:pathfinders_quills",
+  "name": "Pathfinder's Quills",
+  "contents": [
+    "quark:pathfinders_quill"
+  ]
+}

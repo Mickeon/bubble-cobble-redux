@@ -78,6 +78,7 @@
 /player_models
 /immersive_furniture
 /defaultoptions.journal.json
+/.qmenu_opened.marker
 *panoptic*
 
 # Cache.

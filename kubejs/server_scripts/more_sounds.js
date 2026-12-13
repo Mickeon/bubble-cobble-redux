@@ -97,6 +97,24 @@ ServerEvents.tags("block", event => {
 			`urban_decor:${wood_type}_grandfather_clock`,
 			`urban_decor:${wood_type}_piano`,
 		)
+		if (Platform.isLoaded("quark")) {
+			event.add(`bubble_cobble:sounds/${wood_type}_log`,
+				`quark:hollow_${wood_type}_log`,
+				`quark:${wood_type}_post`
+			)
+			event.add(`bubble_cobble:sounds/${wood_type}_object`,
+				`quark:stripped_${wood_type}_post`,
+				`quark:${wood_type}_ladder`
+			)
+			// event.add(`bubble_cobble:sounds/${wood_type}_planks`,
+			// 	`quark:vertical_${wood_type}_planks`,
+			// 	`quark:${wood_type}_vertical_slab`,
+			// )
+			// event.add(`bubble_cobble:sounds/${wood_type}_leaves`,
+			// 	`quark:${wood_type}_hedge`,
+			// 	`quark:${wood_type}_leaf_carpet`
+			// )
+		}
 	}
 	// A bit arbitrary.
 	event.add("bubble_cobble:sounds/clay_bricks", /^createdeco:.*brick/, "supplementaries:gravel_bricks", "supplementaries:suspicious_gravel_bricks")
@@ -107,6 +125,10 @@ ServerEvents.tags("block", event => {
 	if (Platform.isLoaded("vanillabackport")) {
 		// Because it is using sounds from Vanilla Backport.
 		event.add("bubble_cobble:sounds/resin_bricks", /^biomeswevegone:.*dacite_brick/)
+	}
+	if (Platform.isLoaded("quark")) {
+		event.add("bubble_cobble:sounds/raw_gold_block", /^quark:raw_gold/, "quark:golden_apple_crate", "quark:golden_carrot_crate")
+		event.add("bubble_cobble:sounds/clay_bricks", /^quark:cobblestone/)
 	}
 })
 
@@ -361,5 +383,16 @@ ServerEvents.tags("item", event => {
 	if (Platform.isLoaded("vanillabackport")) {
 		event.add("more_sounds:leather_things", "#minecraft:bundles", "#minecraft:harnesses")
 		event.add("bubble_cobble:sounds/sticky_sturdy", "minecraft:resin_brick")
+	}
+
+	if (Platform.isLoaded("quark")) {
+		event.add("more_sounds:magic_items", "quark:smithing_template_rune")
+		event.add("more_sounds:dark_magic", "quark:monster_box", "quark:soul_bead")
+		event.add("more_sounds:filled_bottles", "quark:bottled_cloud")
+		event.add("more_sounds:leather_things", "quark:forgotten_hat", "quark:seed_pouch")
+		event.add("more_sounds:netherite_equip", "quark:flamerang")
+		event.add("more_sounds:wooden", /^quark:egg_parrot/, "quark:pickarang") // TODO: Parrot Eggs should use egg sound.
+		event.add("bubble_cobble:sounds/glass_frozen", "quark:diamond_heart") // Better than nothing...
+		event.add("bubble_cobble:sounds/grass_crunchy", "quark:moss_paste", "quark:pathfinders_quill")
 	}
 })

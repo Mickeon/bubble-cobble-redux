@@ -244,6 +244,7 @@ StartupEvents.registry("cat_variant", event => {
 })
 
 // Put Skillet on your head with some really shoddy code.
+if (!Platform.isLoaded("quark")) {
 NativeEvents.onEvent($ItemStackedOnOtherEvent, event => {
 	// console.log(event.slot.getSlotIndex())
 	if (event.carriedItem.isEmpty()
@@ -261,3 +262,4 @@ NativeEvents.onEvent($ItemStackedOnOtherEvent, event => {
 		event.setCanceled(true)
 	}
 })
+}

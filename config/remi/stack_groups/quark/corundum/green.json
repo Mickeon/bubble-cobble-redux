@@ -1,0 +1,11 @@
+{
+  "type": "remi:group",
+  "id": "quark:green_corundum",
+  "contents": [
+    "quark:green_corundum",
+    "quark:green_corundum_cluster",
+    "quark:green_corundum_pane",
+    "quark:green_crystal_lamp",
+    "quark:waxed_green_corundum"
+  ]
+}

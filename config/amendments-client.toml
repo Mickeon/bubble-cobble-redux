@@ -151,10 +151,6 @@
 		#Spread legs a bit sideways while swimming upright
 		leg_splay = false
 
-[buckets]
-	#Makes Axolotl buckets show the color of the axolotl inside
-	axolotl_variants = true
-
 [hotbar]
 	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
 	raise_bar = false

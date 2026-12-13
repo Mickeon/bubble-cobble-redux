@@ -149,6 +149,7 @@ const SellingManager = global.SellingManager = exports.SellingManager = {
 		"minecraft:cooked_salmon": 24 * 1.5,
 		"minecraft:cooked_cod": 16 * 1.5,
 		"minecraft:popped_chorus_fruit": 16 * 1.5,
+		"quark:cooked_crab_leg": 24 * 1.5,
 		// Cooking Pot.
 		"farmersdelight:pasta_with_meatballs": 84 * 2.0,
 		"farmersdelight:mushroom_rice": 72 * 2.0,
@@ -202,6 +203,27 @@ const SellingManager = global.SellingManager = exports.SellingManager = {
 		"minecraft:heartbreak_pottery_sherd": 80,
 		"minecraft:howl_pottery_sherd": 80,
 
+		// Geology.
+		"quark:diamond_heart": 752,
+		"quark:red_corundum": 32,
+		"quark:red_corundum_cluster": 16,
+		"quark:orange_corundum": 32,
+		"quark:orange_corundum_cluster": 16,
+		"quark:yellow_corundum": 32,
+		"quark:yellow_corundum_cluster": 16,
+		"quark:green_corundum": 32,
+		"quark:green_corundum_cluster": 16,
+		"quark:blue_corundum": 32,
+		"quark:blue_corundum_cluster": 16,
+		"quark:indigo_corundum": 32,
+		"quark:indigo_corundum_cluster": 16,
+		"quark:violet_corundum": 32,
+		"quark:violet_corundum_cluster": 16,
+		"quark:white_corundum": 32,
+		"quark:white_corundum_cluster": 16,
+		"quark:black_corundum": 32,
+		"quark:black_corundum_cluster": 16,
+
 		// Miscellaneous.
 		"create:experience_nugget": 2,
 		"create:experience_block": 18,
@@ -225,5 +247,9 @@ const SellingManager = global.SellingManager = exports.SellingManager = {
 		"farmersdelight:straw": 3,
 		"farmersdelight:straw_bale": 27,
 		"farmersdelight:canvas": 12,
+		"quark:bonded_leather": 72,
+		"quark:bonded_rabbit_hide": 108,
+		"quark:dragon_scale": 330,
+		"quark:forgotten_hat": 112,
 	},
 }

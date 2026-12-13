@@ -60,6 +60,9 @@ global.datagen.functions.remi_groups = function() {
 		"biomeswevegone:witch_hazel",
 		"biomeswevegone:zelkova",
 		"biomeswevegone:palo_verde",
+		{id: "quark:ancient", display_name: "Ashen", exclude: ["quark:ancient_tome"]},
+		{id: "quark:azalea"},
+		{id: "quark:blossom", display_name: "Trumpet"},
 		{id: "mynethersdelight:powdery", exclude: ["mynethersdelight:powdery_torch"]},
 	]
 	const all_item_ids = Registry.of("item").getValues()

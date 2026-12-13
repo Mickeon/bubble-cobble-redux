@@ -1,4 +1,5 @@
 {
+  "_comment": "Quark blocks do not work for some reason",
   "enabled": true,
   "group": {
     "break": {
@@ -29,6 +30,9 @@
     "biomeswevegone:cattail_thatch",
     "biomeswevegone:cattail_thatch_stairs",
     "biomeswevegone:cattail_thatch_slab",
-    "biomeswevegone:cattail_thatch_carpet"
+    "biomeswevegone:cattail_thatch_carpet",
+    "quark:thatch",
+    "quark:thatch_slab",
+    "quark:thatch_stairs"
   ]
 }

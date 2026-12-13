@@ -1,6 +1,7 @@
 {
   "keys": [
-    "minecraft:sulfur_cube_bucket"
+    "minecraft:sulfur_cube_bucket",
+    "quark:slime_in_a_bucket"
   ],
   "pitch": 1.25,
   "soundEvent": "minecraft:item.bucket.empty_sulfur_cube",

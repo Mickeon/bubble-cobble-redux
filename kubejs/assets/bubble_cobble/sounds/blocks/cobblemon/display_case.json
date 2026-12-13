@@ -1,4 +1,5 @@
 {
+  "_comment": "Quark blocks do not work for some reason",
   "enabled": true,
   "group": {
     "break": {
@@ -20,6 +21,8 @@
     "volume": 1.0
   },
   "keys": [
+    "#quark:crystal_lamp",
+    "#quark:framed_glasses",
     "cobblemon:restoration_tank",
     "minecraft:beacon",
     "sophisticatedstorage:tank",

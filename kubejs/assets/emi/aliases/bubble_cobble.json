@@ -16,7 +16,8 @@
 		{
 			"stacks": [
 				"#item:create:seats",
-				"#handcrafted:dining_benches"
+				"#item:handcrafted:dining_benches",
+				"#item:quark:stools"
 			],
 			"text": [
 				"Stool",
@@ -115,6 +116,7 @@
 			"stacks": [
 				"#item:bubble_cobble:lanterns",
 				"#item:supplementaries:candle_holders",
+				"#item:quark:crystal_lamp",
 				"item:minecraft:sea_lantern",
 				"item:minecraft:redstone_lamp",
 				"item:createdeco:blue_andesite_lamp",
@@ -146,7 +148,13 @@
 				"item:supplementaries:end_stone_lamp",
 				"item:supplementaries:stone_lamp",
 				"item:bits_n_bobs:lightbulb",
-				"item:bits_n_bobs:headlamp"
+				"item:bits_n_bobs:headlamp",
+				"item:quark:blaze_lantern",
+				"item:quark:duskbound_lantern",
+				"item:quark:stone_lamp",
+				"item:quark:stone_brick_lamp",
+				"item:quark:paper_lantern",
+				"item:quark:paper_lantern_sakura"
 			],
 			"text": [
 				"Lamp",
@@ -283,7 +291,8 @@
 				{"type": "item", "id": "gag:time_sand_pouch"},
 				{"type": "item", "id": "minecraft:bundle"},
 				{"type": "item", "id": "farmersdelight:rice_bag"},
-				{"type": "item", "id": "herbalbrews:tea_leaf_crate"}
+				{"type": "item", "id": "herbalbrews:tea_leaf_crate"},
+				{"type": "item", "id": "quark:seed_pouch"}
 			],
 			"text": [
 				"Sack",
@@ -322,7 +331,8 @@
 				{"type": "item", "id": "farmersdelight:full_tatami_mat"},
 				{"type": "item", "id": "farmersdelight:half_tatami_mat"},
 				{"type": "item", "id": "minecraft:moss_carpet"},
-				{"type": "item", "id": "supplementaries:doormat"}
+				{"type": "item", "id": "supplementaries:doormat"},
+				{"type": "item", "id": "quark:bamboo_mat_carpet"}
 			],
 			"text": [
 				"Carpet",
@@ -508,6 +518,15 @@
 				"Video Player",
 				"Youtube",
 				"GIF"
+			]
+		},
+		{
+			"stacks": [
+				{"type": "item", "id": "quark:permafrost"},
+				{"type": "item", "id": "quark:permaforst_bricks"}
+			],
+			"text": [
+				"Ice"
 			]
 		}
 	]

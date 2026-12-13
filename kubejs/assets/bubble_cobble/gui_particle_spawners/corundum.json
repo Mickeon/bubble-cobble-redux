@@ -1,0 +1,78 @@
+{
+  "attributes": {
+    "accelerationX": 0,
+    "accelerationY": -0.05,
+    "frictionX": 0.975,
+    "frictionY": 0.975,
+    "color_start": "#FFFFFFFF",
+    "color_end": "#80FFFFFF",
+    "duration": 80
+  },
+  "attributes_variance": {
+    "x": 4,
+    "y": 4,
+    "speedX": 2,
+    "speedY": 2,
+    "color_start": "#FF000000",
+    "color_end": "#80000000",
+    "duration": 5,
+    "count": 1
+  },
+  "events": {
+    "onIdle": {
+      "interval": 40,
+      "interval_variance": 10,
+      "particles": [
+        {
+          "id": "minecraft:end_rod",
+          "x": 16,
+          "y": 16,
+          "speedX": -6,
+          "speedY": -6
+        },
+        {
+          "id": "minecraft:end_rod",
+          "x": -16,
+          "y": 16,
+          "speedX": 6,
+          "speedY": -6
+        },
+        {
+          "id": "minecraft:end_rod",
+          "x": 16,
+          "y": -16,
+          "speedX": -6,
+          "speedY": 6
+        },
+        {
+          "id": "minecraft:end_rod",
+          "x": -16,
+          "y": -16,
+          "speedX": 6,
+          "speedY": 6
+        }
+      ]
+    },
+    "onCarried": {
+      "interval": 40,
+      "particles": [
+        {
+          "id": "minecraft:end_rod",
+          "duration": 30
+        }
+      ]
+    }
+  },
+
+  "applies": [
+    {"id": "quark:red_corundum"},
+    {"id": "quark:orange_corundum"},
+    {"id": "quark:yellow_corundum"},
+    {"id": "quark:green_corundum"},
+    {"id": "quark:blue_corundum"},
+    {"id": "quark:indigo_corundum"},
+    {"id": "quark:violet_corundum"},
+    {"id": "quark:white_corundum"},
+    {"id": "quark:black_corundum"}
+  ]
+}

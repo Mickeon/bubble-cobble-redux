@@ -76,6 +76,17 @@ if (Platform.isLoaded("copperoverthrow")) {
 	DISABLED_ITEMS.push("copperoverthrow:copper_crowbar")
 	DISABLED_ITEMS.push("copperoverthrow:bee_catcher")
 }
+if (Platform.isLoaded("quark")) {
+	DISABLED_ITEMS.push(
+		// Not today, we're not depending on them.
+		/^quark:.*vertical_slab/,
+		// In favour of Quark's own Thatch.
+		"mowziesmobs:thatch_block",
+		// In favour of our own Mud Pillar and Chiseled Mud Brick.
+		"quark:carved_mud_bricks",
+		"quark:mud_pillar",
+	)
+}
 
 let lazy_disabled_ingredient = Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	MINUTE)
 const get_disabled_ingredient = global.get_disabled_ingredient = exports.get_disabled_ingredient = function () {
@@ -147,6 +158,16 @@ if (Platform.isClientEnvironment() && !is_dev()) {
 		"key.spice_of_life_berry.open_editor",
 		"chunksfadein.keybinds.toggleMod",
 		"key.dungeonconfig.open", // Defaults to CTRL + K.
+		"quark.keybind.variant_selector", // Defaults to R.
+		"quark.keybind.change_hotbar", // Defaults to Z.
+		"quark.keybind.sort_player",
+		"quark.keybind.sort_inventory",
+		"quark.keybind.patreon_emote.dance",
+		"quark.keybind.patreon_emote.tpose",
+		"quark.keybind.patreon_emote.dab",
+		"quark.keybind.patreon_emote.jet",
+		"quark.keybind.patreon_emote.exorcist",
+		"quark.keybind.patreon_emote.zombie",
 	])
 
 	StartupEvents.postInit(event => {

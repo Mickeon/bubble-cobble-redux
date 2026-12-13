@@ -311,6 +311,33 @@ StartupEvents.modifyCreativeTab("relics:relics", event => {
 	event.add("artifacts:mimic_spawn_egg")
 })
 
+if (Platform.isLoaded("quark")) {
+// The misalignment bothers me so bad that I'm going to do this.
+StartupEvents.modifyCreativeTab("minecraft:building_blocks", event => {
+	for (let wood of ["oak", "spruce", "birch", "jungle", "acacia", "arts_and_crafts:cork", "dark_oak", "mangrove", "cherry", "quark:ancient", "quark:azalea", "quark:blossom", "bamboo", "crimson", "warped"]) {
+		let shoved_stacks = [Item.of(`${wood}_pressure_plate`), Item.of(`${wood}_button`)]
+		if (wood == "bamboo") {
+			shoved_stacks.push(Item.of("minecraft:bamboo_mosaic"))
+		}
+		event.remove(shoved_stacks)
+		event.add(shoved_stacks)
+	}
+	if (Platform.isLoaded("vanillabackport")) {
+		// For some reaosn the Pale Oak Log is alone on its own.
+		event.remove("minecraft:pale_oak_log")
+		event.addBefore("minecraft:stripped_pale_oak_log", "minecraft:pale_oak_log")
+	}
+})
+}
+
+if (Platform.isLoaded("idas")) {
+remove_and_merge_into_tab("idas:idas_tab", "minecraft:tools_and_utilities", [
+	"idas:disc_fragment_slither",
+	"idas:music_disc_slither",
+	"idas:music_disc_calidum",
+])
+}
+
 // Remove all non-max level Enchanted Books from searches, which is more than whatever mod is doing this already.
 // Commenting out for now, as it fails on startup for some reason.
 // StartupEvents.modifyCreativeTab("minecraft:ingredients", event => {

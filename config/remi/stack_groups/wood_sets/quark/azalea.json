@@ -1,0 +1,53 @@
+{
+	"__comment": "Generated data. Do not edit manually.",
+	"type": "remi:group",
+	"id": "quark:wood_sets/azalea",
+	"name": {
+		"text": "",
+		"extra": [
+			{
+				"text": "Azalea",
+				"color": "#7FCC19"
+			},
+			" Wood Set"
+		]
+	},
+	"priority": 1,
+	"contents": [
+		"item:quark:azalea_boat",
+		"item:quark:azalea_bookshelf",
+		"item:quark:azalea_button",
+		"item:quark:azalea_chest",
+		"item:quark:azalea_chest_boat",
+		"item:quark:azalea_door",
+		"item:quark:azalea_fence",
+		"item:quark:azalea_fence_gate",
+		"item:quark:azalea_hanging_sign",
+		"item:quark:azalea_hedge",
+		"item:quark:azalea_ladder",
+		"item:quark:azalea_leaf_carpet",
+		"item:quark:azalea_log",
+		"item:quark:azalea_planks",
+		"item:quark:azalea_planks_slab",
+		"item:quark:azalea_planks_stairs",
+		"item:quark:azalea_planks_vertical_slab",
+		"item:quark:azalea_post",
+		"item:quark:azalea_pressure_plate",
+		"item:quark:azalea_sign",
+		"item:quark:azalea_trapdoor",
+		"item:quark:azalea_wood",
+		"item:quark:flowering_azalea_hedge",
+		"item:quark:flowering_azalea_leaf_carpet",
+		"item:quark:hollow_azalea_log",
+		"item:quark:lootr_azalea_chest",
+		"item:quark:stripped_azalea_log",
+		"item:quark:stripped_azalea_post",
+		"item:quark:stripped_azalea_wood",
+		"item:quark:trapped_azalea_chest",
+		"item:quark:trapped_lootr_azalea_chest",
+		"item:quark:vertical_azalea_planks",
+		"item:snowyspirit:quark/sled_azalea",
+		"item:supplementaries:quark/cannon_boat_azalea",
+		"item:supplementaries:quark/way_sign_azalea"
+	]
+}

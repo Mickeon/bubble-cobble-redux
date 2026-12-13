@@ -651,7 +651,7 @@
 		#When true, mobs that expose inventories or container menus are not capturable.
 		disallowInventoryEntities = false
 		#Entity types or entity tags prefixed with # that cannot be captured.
-		entityBlockList = ["cobblemon:empty_pokeball", "cobblemon:pokemon", "create:package", "sleep_tight:dreamer_essence_dummy"]
+		entityBlockList = ["cobblemon:empty_pokeball", "cobblemon:pokemon", "create:package", "sleep_tight:dreamer_essence_dummy", "quark:toretoise"]
 		#Entity types or entity tags prefixed with # treated as hostile by mob catcher slot cost and tier rules.
 		hostileOverrides = ["minecraft:sniffer", "minecraft:villager", "minecraft:wandering_trader"]
 		#Entity types or entity tags prefixed with # treated as passive by mob catcher slot cost and tier rules.
