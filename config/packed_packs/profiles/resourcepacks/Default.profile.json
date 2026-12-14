@@ -2,6 +2,7 @@
   "locked": true,
   "name": "Default",
   "description": "",
+  "inactive": false,
   "overrides": {
     "file/modpack": {
       "required": true,

@@ -113,6 +113,14 @@
               "type": "boolean",
               "id": "chunksfadein"
             }
+          },
+          {
+            "text": "🖌️ Polytone",
+            "description": ["Responsible of many visual improvements. ",{"color":"#76DEEA","text":"Colored lights"},", custom colors for sky, fog, blocks, items, and many more tweaks. Required by some resource packs.\n\nDoes not have much of a performance impact by itself. Disable if there are issues."],
+            "controller": {
+              "type": "boolean",
+              "id": "polytone"
+            }
           }
         ]
       }

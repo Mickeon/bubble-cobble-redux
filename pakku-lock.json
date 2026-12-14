@@ -8356,6 +8356,43 @@
             ]
         },
         {
+            "pakku_id": "StcPhqJBWSkVnaLd",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "polytone"
+            },
+            "name": {
+                "modrinth": "Polytone"
+            },
+            "id": {
+                "modrinth": "3qAYkBMB"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "polytone-1.21-5.3.8-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/Ty5Aowoi/polytone-1.21-5.3.8-neoforge.jar",
+                    "id": "Ty5Aowoi",
+                    "parent_id": "3qAYkBMB",
+                    "hashes": {
+                        "sha512": "35a74af530df7819c0cb6877b51e094bd1738732a36f5c32f5e515172753acc2c10d9107d67d712fd6b946960c931d727029e8a9c1dfa84c31930e026d96b4e2",
+                        "sha1": "e9814fe5f81b66e1017a74ba5f8df1669b9ac2b4"
+                    },
+                    "required_dependencies": [],
+                    "size": 1806379,
+                    "date_published": "2026-11-09T00:29:39.722541Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "KpbkJ9nm0tEXu648",
             "type": "MOD",
             "side": "CLIENT",
@@ -11996,6 +12033,52 @@
                     "required_dependencies": [],
                     "size": 21473,
                     "date_published": "2026-11-20T16:54:13.958160Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "WLDnrLySLJsuEvY7",
+            "pakku_links": [
+                "StcPhqJBWSkVnaLd"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "rainbows-foliage"
+            },
+            "name": {
+                "modrinth": "rainbow's foliage: polytone"
+            },
+            "id": {
+                "modrinth": "bY2CaVIh"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "rainbows-foliage-polytone-edition-v2.2.zip",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21.11",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bY2CaVIh/versions/JQtvC8uB/rainbows-foliage-polytone-edition-v2.2.zip",
+                    "id": "JQtvC8uB",
+                    "parent_id": "bY2CaVIh",
+                    "hashes": {
+                        "sha512": "27d6ba7b5cac68a6df1bb5957bc13b0e149910eadd7f79ae0c89cc7df289d295610b1808f1280a5e3dc088aca182f18f3f5d1d2189e4b3517a2da38cf29ef667",
+                        "sha1": "bdf87562ae85617ae6f7cdfd41bc4d281ad36a7b"
+                    },
+                    "required_dependencies": [
+                        "3qAYkBMB"
+                    ],
+                    "size": 4182799,
+                    "date_published": "2026-10-31T16:02:04.428105Z"
                 }
             ]
         },

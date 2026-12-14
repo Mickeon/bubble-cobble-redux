@@ -1,0 +1,22 @@
+{
+  "polytone:lenient_loading": false,
+  "polytone:legacy_parsing": true,
+  "polytone:particles_throttle": 1.0,
+  "polytone:auto_particle_rate_limit": false,
+  "polytone:custom_particles_async": false,
+  "polytone:show_config_button": true,
+  "polytone:post_shaders_occlude_held_items": true,
+  "polytone:colored_lights_backend": "built_in",
+  "polytone:voxel_volume_width": 128.0,
+  "polytone:voxel_volume_height": 128.0,
+  "polytone:far_light_range": 512.0,
+  "polytone:light_spread_steps": 3.0,
+  "polytone:texture_light_colors": false,
+  "polytone:smooth_entity_lighting": "local_player",
+  "rainbowsfoliage:wavy_leaves_compat": false,
+  "rainbowsfoliage:rotate_plants": true,
+  "rainbowsfoliage:particle_grass": true,
+  "rainbowsfoliage:force_enable_pbr": false,
+  "rainbowsfoliage:bushiness": "bushy",
+  "rainbowsfoliage:better_snow": true
+}

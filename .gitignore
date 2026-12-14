@@ -79,6 +79,7 @@
 /immersive_furniture
 /defaultoptions.journal.json
 /.qmenu_opened.marker
+/polytone*
 *panoptic*
 
 # Cache.
