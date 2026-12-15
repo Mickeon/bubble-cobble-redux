@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"biomeswevegone:yellow_glowcane",
+		"biomeswevegone:yellow_glow_bottle",
+		"cobblemon:shiny_stone_block"
+	],
+	"colored_light": "#FBFCA5"
+}

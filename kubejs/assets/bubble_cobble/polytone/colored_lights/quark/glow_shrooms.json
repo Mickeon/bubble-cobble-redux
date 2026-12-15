@@ -1,0 +1,9 @@
+{
+	"require_mods": "quark",
+	"targets": [
+		"quark:glow_shroom",
+		"quark:glow_shroom_block",
+		"quark:potted_glow_shroom"
+	],
+	"colored_light": "#4FC8FF"
+}

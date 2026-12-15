@@ -1,0 +1,12 @@
+{
+	"targets": [
+		"mynethersdelight:powdery_torch",
+		"mynethersdelight:wall_powdery_torch",
+		"mynethersdelight:blazier_block",
+		"cobblemon:fire_stone_block",
+		"cobblemon:sun_stone_block",
+		"biomesoplenty:burning_blossom",
+		"biomesoplenty:potted_burning_blossom"
+	],
+	"colored_light": "#EBB687"
+}

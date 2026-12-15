@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:end_portal",
+		"minecraft:end_portal_frame",
+		"minecraft:end_gateway"
+	],
+	"colored_light": "#3FD9C0"
+}

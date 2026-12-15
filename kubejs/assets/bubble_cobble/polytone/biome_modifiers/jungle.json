@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"minecraft:jungle",
+		"minecraft:bamboo_jungle",
+		"minecraft:sparse_jungle"
+	],
+	"fog_color": 5487274,
+	"sky_color": 7198934
+}

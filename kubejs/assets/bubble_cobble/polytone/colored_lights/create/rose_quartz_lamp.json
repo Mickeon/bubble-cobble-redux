@@ -1,0 +1,6 @@
+{
+	"targets": [
+		"create:rose_quartz_lamp"
+	],
+	"colored_light": "#FFA596"
+}

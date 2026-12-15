@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"biomeswevegone:red_glowcane",
+		"biomeswevegone:red_glow_bottle"
+	],
+	"colored_light": "#FC204D"
+}

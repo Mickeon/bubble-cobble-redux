@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"minecraft:ochre_froglight",
+		"cobblemon:light_ball"
+	],
+	"colored_light": "#F7E08A"
+}

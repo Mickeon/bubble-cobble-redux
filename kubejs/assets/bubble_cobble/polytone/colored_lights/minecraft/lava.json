@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"minecraft:lava",
+		"minecraft:lava_cauldron",
+		"minecraft:magma_block",
+		"cobblemon:flame_orb"
+	],
+	"colored_light": "#F1BC95"
+}

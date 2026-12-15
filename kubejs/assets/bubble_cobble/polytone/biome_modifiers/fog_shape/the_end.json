@@ -1,0 +1,12 @@
+{
+	"targets": [
+		"minecraft:end_highlands",
+		"minecraft:small_end_islands",
+		"minecraft:end_midlands",
+		"minecraft:end_barrens",
+		"minecraft:the_end"
+	],
+	"fog_color": 8087248,
+	"fog_end": 0.95,
+	"fog_start": "max(2, 15.5 * clamp((abs(o.x) > 128) + (abs(o.z) > 128)), 0, 1) )"
+}

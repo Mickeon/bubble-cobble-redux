@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:taiga",
+		"minecraft:old_growth_pine_taiga"
+	],
+	"fog_color": 8774911,
+	"sky_color": 6735843
+}

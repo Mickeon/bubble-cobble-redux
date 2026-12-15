@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"minecraft:pearlescent_froglight",
+		"cobblemon:life_orb"
+	],
+	"colored_light": "#F0B8E8"
+}

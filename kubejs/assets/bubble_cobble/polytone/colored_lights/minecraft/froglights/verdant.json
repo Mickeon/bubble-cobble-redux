@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:verdant_froglight",
+		"cobblemon:bright_powder",
+		"cobblemon:luminous_moss"
+	],
+	"colored_light": "#B8F08A"
+}

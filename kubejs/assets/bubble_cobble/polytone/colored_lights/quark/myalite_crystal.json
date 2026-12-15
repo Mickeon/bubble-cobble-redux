@@ -1,0 +1,5 @@
+{
+	"require_mods": "quark",
+	"targets": "quark:myalite_crystal",
+	"colored_light": "#C77CFF"
+}

@@ -1,0 +1,4 @@
+{
+	"targets": "minecraft:(waxed_)?(exposed_|weathered_|oxidized_)?copper_bulb",
+	"colored_light": "#FFC98A"
+}

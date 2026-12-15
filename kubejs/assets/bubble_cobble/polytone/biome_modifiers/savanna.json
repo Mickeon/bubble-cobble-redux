@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:savanna",
+		"minecraft:savanna_plateau"
+	],
+	"fog_color": 16569735,
+	"sky_color": 9364189
+}

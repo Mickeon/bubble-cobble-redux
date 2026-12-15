@@ -1,0 +1,10 @@
+{
+	"require_mods": "vanillabackport",
+	"targets": [
+		"minecraft:copper_torch",
+		"minecraft:copper_wall_torch",
+		"minecraft:(waxed_)?(exposed_|weathered_|oxidized_)?copper_lantern",
+		"supplementaries:deepslate_lamp"
+	],
+	"colored_light": "#7CF0A4"
+}

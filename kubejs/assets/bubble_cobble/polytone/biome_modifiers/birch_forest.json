@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:birch_forest",
+		"minecraft:old_growth_birch_forest"
+	],
+	"fog_color": 7333630,
+	"sky_color": 8706559
+}

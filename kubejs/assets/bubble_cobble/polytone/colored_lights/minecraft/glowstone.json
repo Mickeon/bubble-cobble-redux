@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"minecraft:glowstone",
+		{"id": "quark:blaze_lantern", "required": false}
+	],
+	"colored_light": "#FFD79B"
+}

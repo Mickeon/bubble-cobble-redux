@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"biomeswevegone:green_glowcane",
+		"biomeswevegone:green_glow_bottle",
+		"cobblemon:thunder_stone_block"
+	],
+	"colored_light": "#B2FC8E"
+}

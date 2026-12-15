@@ -1,0 +1,5 @@
+{
+	"require_mods": "quark",
+	"targets": "quark:duskbound_lantern",
+	"colored_light": "#B08CFF"
+}

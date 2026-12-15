@@ -1,0 +1,11 @@
+{
+	"targets": [
+		"minecraft:soul_torch",
+		"minecraft:soul_wall_torch",
+		"minecraft:soul_lantern",
+		"minecraft:soul_fire",
+		{"id": "quark:blackstone_furnace", "required" : false},
+		{"id": "urban_decor:stainless_steel_soul_lantern", "required" : false}
+	],
+	"colored_light": "#82D6D6"
+}

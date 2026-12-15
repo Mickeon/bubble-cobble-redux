@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:windswept_hills",
+		"minecraft:windswept_gravelly_hills"
+	],
+	"fog_color": 12310256,
+	"sky_color": 8499943
+}

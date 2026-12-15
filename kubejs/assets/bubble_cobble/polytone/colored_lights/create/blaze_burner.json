@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"create:blaze_burner",
+		{"id": "numismatics:blaze_banker", "required" : false}
+	],
+	"colored_light": "o.blockState().contains('seething') ? 0xB4FCF7 : 0xFBE6B7"
+}

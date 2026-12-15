@@ -1,0 +1,7 @@
+{
+  "targets": [
+    "cobblemonraiddens:raid_crystal_block",
+    "cobblemon:monitor"
+  ],
+  "colored_light": "t = o.blockState();  t.contains('grass') ? 0xC6F554        : t.contains('water') ? 0x50DDF8        : t.contains('fire') ? 0xF99A1D        : t.contains('steel') ? 0xD6F7F2        : t.contains('ghost') ? 0xC182F0        : t.contains('bug') ? 0xE9FA5A        : t.contains('rock') ? 0xEECB79        : t.contains('ground') ? 0xFFD056        : t.contains('poison') ? 0xE568F3        : t.contains('flying') ? 0xD5CCF9        : t.contains('fighting') ? 0xF36A3F        : t.contains('normal') ? 0xFFFBE1        : t.contains('fairy') ? 0xF5A7B6        : t.contains('dark') ? 0x689EBE        : t.contains('dragon') ? 0x47C7F6        : t.contains('ice') ? 0x91F4F8        : t.contains('psychic') ? 0xF69DD4        : t.contains('electric') ? 0xFFF256        : 0xFFFFFF"
+}

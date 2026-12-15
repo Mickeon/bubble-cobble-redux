@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"biomeswevegone:blue_glowcane",
+		"biomeswevegone:blue_glow_bottle",
+		"cobblemon:dawn_stone_block",
+		"biomeswevegone:pale_jack_o_lantern"
+	],
+	"colored_light": "#B4FCF7"
+}

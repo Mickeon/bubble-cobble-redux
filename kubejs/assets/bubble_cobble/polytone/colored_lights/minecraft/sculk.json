@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:sculk_catalyst",
+		"minecraft:sculk_sensor",
+		"minecraft:calibrated_sculk_sensor"
+	],
+	"colored_light": "#2FC7C7"
+}

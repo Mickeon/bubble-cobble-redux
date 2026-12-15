@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"minecraft:jack_o_lantern",
+		{"id":"minecraft:creaking_heart", "required": false}
+	],
+	"colored_light": "#FFB45C"
+}

@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"cobblemon:pc",
+		"cobblemon:pasture"
+	],
+	"colored_light": "#82D6D6"
+}

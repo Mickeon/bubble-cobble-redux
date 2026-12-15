@@ -1,0 +1,24 @@
+{
+	"targets": [
+		"minecraft:torch",
+		"minecraft:wall_torch",
+		"minecraft:lantern",
+		"minecraft:fire",
+		"minecraft:vault",
+		"minecraft:campfire",
+		"cobblemon:campfire",
+
+		"minecraft:furnace",
+		"minecraft:blast_furnace",
+		"minecraft:smoker",
+		"farmersdelight:stove",
+		"mynethersdelight:nether_stove",
+		"herbalbrews:stove",
+		{"id": "quark:deepslate_furnace",  "required": false},
+
+		"mynethersdelight:bullet_pepper_crate",
+		"mynethersdelight:potted_bullet_pepper",
+		"supplementaries:fire_pit"
+	],
+	"colored_light": "#FBE6B7"
+}

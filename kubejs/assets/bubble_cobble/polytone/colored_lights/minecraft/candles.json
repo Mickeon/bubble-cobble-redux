@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"#minecraft:candles",
+		"#minecraft:candle_cakes"
+	],
+	"colored_light": "#FFE0A0"
+}

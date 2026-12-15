@@ -1,0 +1,8 @@
+{
+	"targets": [
+		"minecraft:glow_lichen",
+		{"id": "quark:glow_lichen_growth", "required": false},
+		{"id": "quark:potted_glow_lichen_growth", "required": false}
+	],
+	"colored_light": "#9FE0B0"
+}

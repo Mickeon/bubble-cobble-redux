@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"minecraft:badlands",
+		"minecraft:wooded_badlands",
+		"minecraft:eroded_badlands"
+	],
+	"fog_color": 16691041,
+	"sky_color": 11204061
+}

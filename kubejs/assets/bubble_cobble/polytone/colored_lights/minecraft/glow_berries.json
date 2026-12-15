@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"minecraft:cave_vines",
+		"minecraft:cave_vines_plant",
+		"farmersdelight:gleaming_salad_block",
+		{"id": "quark:glowberry_sack", "required": false}
+	],
+	"colored_light": "#F4DF6A"
+}

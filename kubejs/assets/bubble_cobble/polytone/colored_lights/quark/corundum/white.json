@@ -1,0 +1,8 @@
+{
+	"require_mods": "quark",
+	"targets": [
+		"quark:(waxed_)?white_corundum(_cluster)?",
+		"quark:white_crystal_lamp"
+	],
+	"colored_light": "#F4F4FF"
+}

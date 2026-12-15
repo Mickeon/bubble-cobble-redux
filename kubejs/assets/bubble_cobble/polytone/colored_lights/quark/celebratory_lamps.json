@@ -1,0 +1,8 @@
+{
+	"require_mods": "quark",
+	"targets": [
+		"quark:stone_lamp",
+		"quark:stone_brick_lamp"
+	],
+	"colored_light": "#FFE0A0"
+}

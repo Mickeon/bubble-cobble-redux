@@ -1,0 +1,7 @@
+{
+	"targets": [
+		"minecraft:beacon",
+		"minecraft:conduit"
+	],
+	"colored_light": "#BFF5FF"
+}

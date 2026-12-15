@@ -1,0 +1,20 @@
+{
+	"targets": [
+		"minecraft:swamp",
+		"minecraft:mangrove_swamp",
+		{
+			"id": "clifftree:bog",
+			"required": false
+		},
+		{
+			"id": "natures_spirit:marsh",
+			"required": false
+		},
+		{
+			"id": "natures_spirit:tropical_basin",
+			"required": false
+		}
+	],
+	"fog_end": "0.6 - clamp((g.dayTime % 24000 > 23000) + (g.dayTime % 24000 < 1000) + (g.rain * 0.3) - max(0, 11 - g.skyLight), 0, 0.3)",
+	"fog_start": "10.65 + clamp((g.dayTime % 24000 > 23000) + (g.dayTime % 24000 < 1000) + (g.rain * 0.35) - max(0, 11 - g.skyLight) * 100, -0.65, 0.35)"
+}
