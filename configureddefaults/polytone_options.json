@@ -14,9 +14,9 @@
   "polytone:texture_light_colors": false,
   "polytone:smooth_entity_lighting": "local_player",
   "rainbowsfoliage:wavy_leaves_compat": false,
-  "rainbowsfoliage:rotate_plants": true,
-  "rainbowsfoliage:particle_grass": true,
+  "rainbowsfoliage:rotate_plants": false,
+  "rainbowsfoliage:particle_grass": false,
   "rainbowsfoliage:force_enable_pbr": false,
   "rainbowsfoliage:bushiness": "bushy",
-  "rainbowsfoliage:better_snow": true
+  "rainbowsfoliage:better_snow": false
 }

@@ -1,0 +1,9 @@
+{
+	"match": {
+		"items": [
+			"quark:torch_arrow"
+		]
+	},
+	"luminance": 10,
+	"water_sensitive": true
+}

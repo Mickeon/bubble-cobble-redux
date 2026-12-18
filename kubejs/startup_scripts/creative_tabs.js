@@ -118,6 +118,8 @@ remove_and_merge_into_tab("cobblemonraiddens:raid_den_tab", "cobblemon:utility_i
 	"cobblemonraiddens:deepslate_raidite_ore",
 	"cobblemonraiddens:raidite",
 	"cobblemonraiddens:wishing_piece",
+	"cobblemonraiddens:raid_flare",
+	"cobblemonraiddens:raid_scanner",
 ])
 
 if (Platform.isLoaded("rctmod")) {

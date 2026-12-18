@@ -1,0 +1,16 @@
+{
+	"entries": [
+		{
+			"source": "amendments:water_lily_pad",
+			"target": "minecraft:lily_pad"
+		},
+		{
+			"source": "create_bic_bit:sunflower_seeds",
+			"target": "minecraft:sunflower"
+		},
+		{
+			"source": "farmersdelight:tomatoes_on_rope",
+			"target": "farmersdelight:tomatoes"
+		}
+	]
+}

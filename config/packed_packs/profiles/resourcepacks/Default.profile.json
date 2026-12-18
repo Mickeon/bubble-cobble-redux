@@ -114,6 +114,9 @@
     "vanillabackport:backported_ost": {
       "hidden": true,
       "required": true
+    },
+    "file/rainbows-foliage-polytone-edition-v2.2.zip": {
+      "required": false
     }
   },
   "packIds": [
@@ -135,6 +138,7 @@
     "file/Vervada-s-double-slabs.zip",
     "pasturefix",
     "file/coffee-gui",
+    "file/rainbows-foliage-polytone-edition-v2.2.zip",
     "vanillabackport:backported_ost",
     "supplementaries:darker_ropes",
     "mod/cobblemon:resourcepacks/gyaradosjump",

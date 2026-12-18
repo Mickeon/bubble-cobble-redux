@@ -495,7 +495,7 @@
 		"Pike Range" = 8.0
 
 	[tools.torch_arrow]
-		"Extinguish On Miss" = false
+		"Extinguish On Miss" = true
 
 	[tools.trowel]
 		#Amount of blocks placed is this value + 1.
@@ -836,7 +836,7 @@
 
 			[world.big_stone_clusters.calcite.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.calcite.biomes.tags]
@@ -865,7 +865,7 @@
 
 			[world.big_stone_clusters.limestone.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.limestone.biomes.tags]
@@ -894,7 +894,7 @@
 
 			[world.big_stone_clusters.jasper.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.jasper.biomes.tags]
@@ -923,7 +923,7 @@
 
 			[world.big_stone_clusters.shale.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.shale.biomes.tags]
@@ -974,7 +974,7 @@
 
 			[world.blossom_trees.blue.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.blossom_trees.blue.biome_config.tags]
@@ -991,7 +991,7 @@
 
 			[world.blossom_trees.lavender.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.blossom_trees.lavender.biome_config.tags]
@@ -1008,7 +1008,7 @@
 
 			[world.blossom_trees.orange.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.blossom_trees.orange.biome_config.tags]
@@ -1025,7 +1025,7 @@
 
 			[world.blossom_trees.yellow.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.blossom_trees.yellow.biome_config.tags]
@@ -1042,7 +1042,7 @@
 
 			[world.blossom_trees.red.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.blossom_trees.red.biome_config.tags]
@@ -1086,7 +1086,7 @@
 
 		[world.cherry_grove_water_petals.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 	[world.chorus_vegetation]
 		Rarity = 150
@@ -1129,7 +1129,7 @@
 
 			[world.corundum.generation_settings.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.corundum.generation_settings.biomes.tags]
@@ -1148,7 +1148,7 @@
 
 		[world.fairy_rings.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 	[world.fallen_logs]
 		#Percentage of fallen logs spawning as hollow. Requires Hollow Logs Module to be enabled
@@ -1162,7 +1162,7 @@
 
 		[world.fallen_logs.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 	[world.monster_box]
 		#The chance for the monster box generator to try and place one in a chunk. 0 is 0%, 1 is 100%
@@ -1179,7 +1179,7 @@
 
 		[world.monster_box.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 	[world.nether_obsidian_spikes]
 		#The chance for a chunk to contain spikes (1 is 100%, 0 is 0%)
@@ -1207,7 +1207,7 @@
 
 			[world.new_stone_types.limestone.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 			[world.new_stone_types.limestone.oregen_lower]
 				#Allowed values: [-64,320]
@@ -1233,7 +1233,7 @@
 
 			[world.new_stone_types.jasper.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 			[world.new_stone_types.jasper.oregen_lower]
 				#Allowed values: [-64,320]
@@ -1259,7 +1259,7 @@
 
 			[world.new_stone_types.shale.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 			[world.new_stone_types.shale.oregen_lower]
 				#Allowed values: [-64,320]
@@ -1325,7 +1325,7 @@
 
 			[world.permafrost.generation_settings.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.permafrost.generation_settings.biomes.tags]
@@ -1473,7 +1473,7 @@
 
 		[mobs.stonelings.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 		[mobs.stonelings.spawn_config]
 			#Allowed values: (0,)
@@ -1498,14 +1498,14 @@
 		#The number of ticks from mining a tortoise until feeding it could cause it to regrow.
 		"Cooldown Ticks" = 1200
 		#The items that can be fed to toretoises to make them regrow ores.
-		Foods = ["minecraft:glow_berries"]
+		Foods = ["minecraft:glow_berries", "minecraft:hanging_roots", "cobblemon:big_root", "cobblemon:energy_root", "minersdelight:cave_carrot", "minersdelight:wild_cave_carrots", "minersdelight:baked_cave_carrot"]
 		"Allow Toretoise To Regrow" = true
 		#Feeding a toretoise after cooldown will regrow them with a one-in-this-number chance. Set to 1 to always regrow, higher = lower chance.
 		"Regrow Chance" = 3
 
 		[mobs.toretoise.dimensions]
 			"Is Blacklist" = false
-			Dimensions = ["minecraft:overworld"]
+			Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 		[mobs.toretoise.spawn_config]
 			#Allowed values: (0,)
@@ -1764,7 +1764,7 @@
 
 			[experimental.vanilla_stone_clusters.granite.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[experimental.vanilla_stone_clusters.granite.biomes.tags]
@@ -1793,7 +1793,7 @@
 
 			[experimental.vanilla_stone_clusters.diorite.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[experimental.vanilla_stone_clusters.diorite.biomes.tags]
@@ -1822,7 +1822,7 @@
 
 			[experimental.vanilla_stone_clusters.andesite.dimensions]
 				"Is Blacklist" = false
-				Dimensions = ["minecraft:overworld"]
+				Dimensions = ["minecraft:overworld", "resource_world:dream_dimension"]
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[experimental.vanilla_stone_clusters.andesite.biomes.tags]

@@ -11,7 +11,17 @@
 	#Set to false to disable Zeta's item info when viewing recipe/uses for an item in JEI
 	"Enable Jei Item Info" = true
 	#For JEI info purposes, add any items here to specifically disable their JEI info from Zeta. Note that Zeta already only shows info that's relevant to which features are enabled
-	"Suppressed Info" = []
+	"Suppressed Info" = [
+		"#minecraft:crops",
+		"#minecraft:flowers",
+		"#minecraft:leaves",
+		"#quark:posts",
+		"minecraft:golden_axe",
+		"minecraft:golden_hoe",
+		"minecraft:golden_pickaxe",
+		"minecraft:golden_shovel",
+		"minecraft:golden_sword",
+	]
 	#Set to false to stop Zeta from adding mod items to multi-requirement vanilla advancements
 	"Enable Advancement Modification" = true
 	#Set to false to stop Zeta mods from adding their own advancements

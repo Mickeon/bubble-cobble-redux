@@ -1,0 +1,210 @@
+{
+	"values": [
+		{
+			"id": "bubble_cobble:amaranth",
+			"display": "biomeswevegone:amaranth",
+			"visual_variants": [
+				{"variant_id": "pink", "block": "biomeswevegone:amaranth"},
+				{"variant_id": "cyan", "block": "biomeswevegone:cyan_amaranth"},
+				{"variant_id": "magenta", "block": "biomeswevegone:magenta_amaranth"},
+				{"variant_id": "orange", "block": "biomeswevegone:orange_amaranth"},
+				{"variant_id": "purple","block": "biomeswevegone:purple_amaranth"}
+			]
+		},
+		{
+			"id": "bubble_cobble:allium",
+			"display": "minecraft:allium",
+			"visual_variants": [
+				{"variant_id": "common", "block": "minecraft:allium"},
+				{"variant_id": "pink", "block": "biomeswevegone:pink_allium"},
+				{"variant_id": "white", "block": "biomeswevegone:white_allium"}
+			]
+		},
+		{
+			"id": "bubble_cobble:allium_flower_bush",
+			"display": "biomeswevegone:allium_flower_bush",
+			"visual_variants": [
+				{"variant_id": "common", "block": "biomeswevegone:allium_flower_bush"},
+				{"variant_id": "pink", "block": "biomeswevegone:pink_allium_flower_bush"},
+				{"variant_id": "white", "block": "biomeswevegone:white_allium_flower_bush"}
+			]
+		},
+		{
+			"id": "bubble_cobble:anemone",
+			"display": "biomeswevegone:pink_anemone",
+			"visual_variants": [
+				{"variant_id": "pink", "block": "biomeswevegone:pink_anemone"},
+				{"variant_id": "white","block": "biomeswevegone:white_anemone"}
+			]
+		},
+		{
+			"id": "bubble_cobble:azalea",
+			"display": "bubble_cobble:azalea",
+			"visual_variants": [
+				{"variant_id": "common", "block": "minecraft:azalea"},
+				{"variant_id": "flowering", "block": "minecraft:flowering_azalea"}
+			]
+		},
+		{
+			"id": "bubble_cobble:cattail",
+			"display": "biomeswevegone:cattail_sprout",
+			"visual_variants": [
+				{"variant_id": "common", "block": "biomeswevegone:cattail"},
+				{"variant_id": "flourescent", "block": "biomeswevegone:fluorescent_cattail"},
+				{"variant_id": "ugly", "block": "biomesoplenty:cattail"}
+			]
+		},
+		{
+			"id": "bubble_cobble:coral",
+			"display": "minecraft:tube_coral",
+			"visual_variants": [
+				{"variant_id": "tube", "block": "minecraft:tube_coral"},
+				{"variant_id": "brain", "block": "minecraft:brain_coral"},
+				{"variant_id": "bubble", "block": "minecraft:bubble_coral"},
+				{"variant_id": "fire", "block": "minecraft:fire_coral"},
+				{"variant_id": "horn", "block": "minecraft:horn_coral"}
+			]
+		},
+		{
+			"id": "bubble_cobble:coral_fan",
+			"display": "minecraft:tube_coral_fan",
+			"visual_variants": [
+				{"variant_id": "tube", "block": "minecraft:tube_coral_fan"},
+				{"variant_id": "brain", "block": "minecraft:brain_coral_fan"},
+				{"variant_id": "bubble", "block": "minecraft:bubble_coral_fan"},
+				{"variant_id": "fire", "block": "minecraft:fire_coral_fan"},
+				{"variant_id": "horn", "block": "minecraft:horn_coral_fan"}
+			]
+		},
+		{
+			"id": "bubble_cobble:daffodil",
+			"display": "biomeswevegone:daffodil",
+			"visual_variants": [
+				{"variant_id": "normal", "block": "biomeswevegone:daffodil"},
+				{"variant_id": "pink", "block": "biomeswevegone:pink_daffodil"},
+				{"variant_id": "yellow", "block": "biomeswevegone:yellow_daffodil"}
+			]
+		},
+		{
+			"id": "bubble_cobble:eyeblossom",
+			"display": "minecraft:open_eyeblossom",
+			"visual_variants": [
+				{"variant_id": "open", "block": "minecraft:open_eyeblossom"},
+				{"variant_id": "closed", "block": "minecraft:closed_eyeblossom"}
+			]
+		},
+		{
+			"id": "bubble_cobble:jacaranda_bush",
+			"display": "biomeswevegone:jacaranda_bush",
+			"visual_variants": [
+				{"variant_id": "normal", "block": "biomeswevegone:jacaranda_bush"},
+				{"variant_id": "indigo", "block": "biomeswevegone:indigo_jacaranda_bush"},
+				{"variant_id": "flowering", "block": "biomeswevegone:flowering_jacaranda_bush"},
+				{"variant_id": "flowering_indigo", "block": "biomeswevegone:flowering_indigo_jacaranda_bush"}
+			]
+		},
+		{
+			"id": "bubble_cobble:lavender",
+			"display": "biomesoplenty:lavender",
+			"visual_variants": [
+				{"variant_id": "purple", "block": "biomesoplenty:lavender"},
+				{"variant_id": "white", "block": "biomesoplenty:white_lavender"}
+			]
+		},
+		{
+			"id": "bubble_cobble:mint",
+			"display": "cobblemon:blue_mint",
+			"visual_variants": [
+				{"variant_id": "blue", "block": "cobblemon:blue_mint"},
+				{"variant_id": "cyan", "block": "cobblemon:cyan_mint"},
+				{"variant_id": "green", "block": "cobblemon:green_mint"},
+				{"variant_id": "pink", "block": "cobblemon:pink_mint"},
+				{"variant_id": "red", "block": "cobblemon:red_mint"},
+				{"variant_id": "white", "block": "cobblemon:white_mint"}
+			]
+		},
+		{
+			"id": "bubble_cobble:polyanthous",
+			"display": "urban_decor:cherry_polyanthous",
+			"visual_variants": [
+				{"variant_id": "cherry", "block": "urban_decor:cherry_polyanthous" },
+				{"variant_id": "daffodil", "block": "urban_decor:daffodil_polyanthous"},
+				{"variant_id": "spring", "block": "urban_decor:spring_polyanthous"},
+				{"variant_id": "mint", "block": "urban_decor:mint_polyanthous"},
+				{"variant_id": "azure", "block": "urban_decor:azure_polyanthous"},
+				{"variant_id": "ruby", "block": "urban_decor:ruby_polyanthous"}
+			]
+		},
+		{
+			"id": "bubble_cobble:rose",
+			"display": "biomeswevegone:rose",
+			"visual_variants": [
+				{"variant_id": "red", "block": "biomeswevegone:rose"},
+				{"variant_id": "osiria", "block": "biomeswevegone:osiria_rose"},
+				{"variant_id": "cyan", "block": "biomeswevegone:cyan_rose"},
+				{"variant_id": "black", "block": "biomeswevegone:black_rose"},
+				{"variant_id": "winter", "block": "biomeswevegone:winter_rose"},
+				{"variant_id": "beta", "block": "biomesoplenty:rose"}
+			]
+		},
+		{
+			"id": "bubble_cobble:rose_bush",
+			"display": "minecraft:rose_bush",
+			"visual_variants": [
+				{"variant_id": "red", "block": "minecraft:rose_bush"},
+				{"variant_id": "blue", "block": "biomeswevegone:blue_rose_bush"}
+			]
+		},
+		{
+			"id": "bubble_cobble:sage",
+			"display": "biomeswevegone:blue_sage",
+			"visual_variants": [
+				{"variant_id": "blue", "block": "biomeswevegone:blue_sage"},
+				{"variant_id": "purple", "block": "biomeswevegone:purple_sage"},
+				{"variant_id": "white", "block": "biomeswevegone:white_sage"}
+			]
+		},
+		{
+			"id": "bubble_cobble:tall_allium",
+			"display": "biomeswevegone:tall_allium",
+			"visual_variants": [
+				{"variant_id": "common", "block": "biomeswevegone:tall_allium"},
+				{"variant_id": "pink", "block": "biomeswevegone:tall_pink_allium"},
+				{"variant_id": "white", "block": "biomeswevegone:tall_white_allium"}
+			]
+		},
+		{
+			"id": "bubble_cobble:tulip",
+			"display": "minecraft:red_tulip",
+			"visual_variants": [
+				{"variant_id": "red", "block": "minecraft:red_tulip"},
+				{"variant_id": "white", "block": "minecraft:white_tulip"},
+				{"variant_id": "pink", "block": "minecraft:pink_tulip"},
+				{"variant_id": "orange", "block": "minecraft:orange_tulip"},
+				{"variant_id": "yellow", "block": "biomeswevegone:yellow_tulip"},
+				{"variant_id": "purple", "block": "biomeswevegone:purple_tulip"},
+				{"variant_id": "magenta", "block": "biomeswevegone:magenta_tulip"},
+				{"variant_id": "green", "block": "biomeswevegone:green_tulip"},
+				{"variant_id": "cyan", "block": "biomeswevegone:cyan_tulip"}
+			]
+		},
+		{
+			"_comment": "Not using bubble_cobble namespace is necessary, otherwise another entry will appear with the minecraft namespace (defined by Field Guide).",
+			"id": "minecraft:pitcher_plant",
+			"display": "minecraft:pitcher_plant",
+			"visual_variants": [
+				{"variant_id": "ancient", "block": "minecraft:pitcher_plant", "components": ["minecraft:pitcher_plant", "minecraft:pitcher_crop"]},
+				{"variant_id": "cyan", "block": "biomeswevegone:cyan_pitcher_plant"},
+				{"variant_id": "magenta", "block": "biomeswevegone:magenta_pitcher_plant"}
+			]
+		},
+		{
+			"id": "biomeswevegone:pale_pumpkin",
+			"components": [
+				"biomeswevegone:pale_pumpkin",
+				"biomeswevegone:pale_pumpkin_stem",
+				"biomeswevegone:attached_pale_pumpkin_stem"
+			]
+		}
+	]
+}

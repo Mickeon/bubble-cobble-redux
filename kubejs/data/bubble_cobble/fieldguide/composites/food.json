@@ -1,0 +1,107 @@
+{
+	"values": [
+		{
+			"id": "bubble_cobble:cattail_food",
+			"display": "biomeswevegone:cattail_sprout",
+			"visual_variants": [
+				{"variant_id": "common", "item": "biomeswevegone:cattail_sprout"},
+				{"variant_id": "flourescent", "item": "biomeswevegone:fluorescent_cattail_sprout"},
+				{"variant_id": "ugly", "item": "biomesoplenty:cattail"}
+			]
+		},
+		{
+			"id": "create_bic_bit:frikandel_sandwich",
+			"display": "create_bic_bit:frikandel_sandwich",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:frikandel_sandwich"},
+				{"variant_id": "ketchup", "display_name": "Ketchup-topped", "item": "create_bic_bit:ketchup_topped_frikandel_sandwich"},
+				{"variant_id": "mayonnaise", "display_name": "Mayonnaise-topped", "item": "create_bic_bit:mayonnaise_topped_frikandel_sandwich"},
+				{"variant_id": "double", "display_name": "Double-topped", "item": "create_bic_bit:mayonnaise_ketchup_topped_frikandel_sandwich"}
+			]
+		},
+		{
+			"id": "create_bic_bit:kroket_sandwich",
+			"display": "create_bic_bit:kroket_sandwich",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:kroket_sandwich"},
+				{"variant_id": "ketchup", "display_name": "Ketchup-topped", "item": "create_bic_bit:ketchup_topped_kroket_sandwich"},
+				{"variant_id": "mayonnaise", "display_name": "Mayonnaise-topped", "item": "create_bic_bit:mayonnaise_topped_kroket_sandwich"},
+				{"variant_id": "double", "display_name": "Double-topped", "item": "create_bic_bit:mayonnaise_ketchup_topped_kroket_sandwich"}
+			]
+		},
+		{
+			"id": "create_bic_bit:wrapped_fries",
+			"display": "create_bic_bit:wrapped_fries",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:wrapped_fries"},
+				{"variant_id": "ketchup", "display_name": "Ketchup-topped", "item": "create_bic_bit:wrapped_ketchup_topped_fries"},
+				{"variant_id": "mayonnaise", "display_name": "Mayonnaise-topped", "item": "create_bic_bit:wrapped_mayonnaise_topped_fries"},
+				{"variant_id": "double", "display_name": "Double-topped", "item": "create_bic_bit:wrapped_mayonnaise_ketchup_topped_fries"}
+			]
+		},
+		{
+			"id": "create_bic_bit:churros",
+			"display": "create_bic_bit:churros",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:churros"},
+				{"variant_id": "chocolate", "display_name": "Chocolate", "item": "create_bic_bit:coated_churros"}
+			]
+		},
+		{
+			"id": "create_bic_bit:wrapped_churros",
+			"display": "create_bic_bit:wrapped_churros",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:wrapped_churros"},
+				{"variant_id": "chocolate", "display_name": "Chocolate", "item": "create_bic_bit:wrapped_coated_churros"}
+			]
+		},
+		{
+			"id": "create_bic_bit:stroopwafel",
+			"display": "create_bic_bit:stroopwafel",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:stroopwafel"},
+				{"variant_id": "chocolate", "display_name": "Chocolate", "item": "create_bic_bit:chocolate_glazed_stroopwafel"}
+			]
+		},
+		{
+			"id": "create_bic_bit:wrapped_stroopwafel",
+			"display": "create_bic_bit:wrapped_stroopwafel",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_bic_bit:wrapped_stroopwafel"},
+				{"variant_id": "chocolate", "display_name": "Chocolate", "item": "create_bic_bit:wrapped_chocolate_glazed_stroopwafel"}
+			]
+		},
+		{
+			"id": "create_deepfried:berliner",
+			"display": "create_deepfried:berliner",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_deepfried:berliner"},
+				{"variant_id": "honey", "display_name": "Honey-filled", "item": "create_deepfried:honey_filled_berliner"},
+				{"variant_id": "chocolate", "display_name": "Chocolate-filled", "item": "create_deepfried:chocolate_filled_berliner"}
+			]
+		},
+		{
+			"id": "create_deepfried:coated_berliner",
+			"display": "create_deepfried:coated_berliner",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_deepfried:coated_berliner"},
+				{"variant_id": "honey", "display_name": "Honey-filled", "item": "create_deepfried:coated_honey_berliner"},
+				{"variant_id": "chocolate", "display_name": "Chocolate-filled", "item": "create_deepfried:coated_chocolate_berliner"}
+			]
+		},
+		{
+			"id": "create_deepfried:donut",
+			"display": "create_deepfried:donut",
+			"visual_variants": [
+				{"variant_id": "normal", "display_name": "Normal", "item": "create_deepfried:donut"},
+				{"variant_id": "sugar", "display_name": "Sugar-coated", "item": "create_deepfried:coated_donut"},
+				{"variant_id": "honey", "display_name": "Honey-glazed", "item": "create_deepfried:honey_glazed_donut"},
+				{"variant_id": "chocolate", "display_name": "Chocolate-glazed", "item": "create_deepfried:chocolate_glazed_donut"},
+				{"variant_id": "honey_sweet_berry", "display_name": "Honey-glazed & Sweet Berry", "item": "create_deepfried:sweet_berry_honey_glazed_donut"},
+				{"variant_id": "chocolate_sweet_berry", "display_name": "Chocolate-glazed & Sweet Berry", "item": "create_deepfried:sweet_berry_chocolate_glazed_donut"},
+				{"variant_id": "honey_glow_berry", "display_name": "Honey-glazed & Glow Berry", "item": "create_deepfried:glow_berry_honey_glazed_donut"},
+				{"variant_id": "chocolate_glow_berry", "display_name": "Chocolate-glazed & Glow Berry", "item": "create_deepfried:glow_berry_chocolate_glazed_donut"}
+			]
+		}
+	]
+}

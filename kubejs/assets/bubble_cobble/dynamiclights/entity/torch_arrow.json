@@ -1,0 +1,12 @@
+{
+	"match": {
+		"type": [
+			"quark:torch_arrow"
+		]
+	},
+	"luminance": {
+		"type": "lambdynlights:wet_sensitive",
+		"dry": 10,
+		"wet": 4
+	}
+}

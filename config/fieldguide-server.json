@@ -3,7 +3,7 @@
   "disableLootDisplay": false,
   "disableBiomeDisplay": false,
   "disableEditingDescriptions": false,
-  "disableEditingNames": false,
+  "disableEditingNames": true,
   "disableVariants": false,
   "keepSilhouetteWhenUnlocked": false,
   "unlockAllVariants": false,

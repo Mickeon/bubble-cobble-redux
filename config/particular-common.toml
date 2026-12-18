@@ -253,7 +253,9 @@
 			#Multiplier for the number of embers
 			# Default: 1.0
 			# Range: 0.0 ~ 3.0
-			emberAmount = 1.0
+			emberAmount = 0.25
+			#Extra blocks that give off embers like a campfire. Use a block id or a #tag. Blocks with a lit state only give off embers while lit. Example: "tfc:firepit", "#mymod:forges"
+			emberBlocks = ["cobblemon:fire_stone_block", "mynethersdelight:blazier_block", "mynethersdelight:magma_cake_block", "supplementaries:fire_pit"]
 
 		[general.advancedSettings.rainbowSettings]
 			#How long a rainbow stays in the sky, in seconds

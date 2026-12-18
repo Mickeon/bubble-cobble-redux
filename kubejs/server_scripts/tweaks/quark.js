@@ -7,7 +7,9 @@ ServerEvents.tags("item", event => {
 	event.add("c:buckets", "quark:slime_in_a_bucket") // TODO: Report this.
 	event.add("c:buckets/entity_water", "quark:crab_bucket") // TODO: Report this.
 	event.add("c:eggs", /^quark:egg_parrot/)
-	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // TODO: Report this.
+	event.add("c:fruit", "quark:ancient_fruit")
+	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // Reported: https://github.com/VazkiiMods/Quark/issues/5722.
+	event.add("minecraft:fence_gates", "quark:nether_brick_fence_gate") // Reported: https://github.com/VazkiiMods/Quark/issues/5725
 	event.add("supplementaries:blackboard_green", "quark:moss_paste")
 
 	event.add("quark:counts_as_armor_for_expanded_item_interactions/head",
@@ -28,7 +30,8 @@ ServerEvents.tags("block", event => {
 	event.add("create:fan_transparent", "quark:grate")
 	event.add("create:windmill_sails", "quark:paper_wall", "quark:paper_wall_big", "quark:paper_wall_sakura")
 	event.add("create:wrench_pickup", "quark:ender_watcher", "quark:redstone_randomizer")
-	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // TODO: Report this.
+	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // Reported: https://github.com/VazkiiMods/Quark/issues/5722.
+	event.add("minecraft:fence_gates", "quark:nether_brick_fence_gate") // Reported: https://github.com/VazkiiMods/Quark/issues/5725
 	event.add("minecraft:ice", /^quark:permafrost/) // TODO: Report this(???).
 	event.add("minecraft:combination_step_sound_blocks", "quark:bamboo_mat_carpet") // TODO: Report this.
 	event.add("supplementaries:brick_breakable_recursive", /^quark:paper/)
@@ -38,6 +41,7 @@ ServerEvents.tags("block", event => {
 		"#cobblemon:machines", // No annoying accidents.
 		"#farmersdelight:feasts",
 		"cobblemon:display_case",
+		"create:blaze_burner",
 		"create:creative_crate",
 		"create:creative_fluid_tank",
 		"create:creative_motor",
@@ -49,7 +53,7 @@ ServerEvents.tags("block", event => {
 		"mega_showdown:mega_stone_crystal",
 		"mega_showdown:pedestal",
 		"mega_showdown:power_spot",
-		"numismatics:creative_vendor",
+		/^numismatics:/,
 		"quark:sturdy_stone",
 		"cobblemonraiddens:raid_crystal_block",
 		/sophisticatedstorage:(limited_)?(iron|gold|diamond|netherite)/,

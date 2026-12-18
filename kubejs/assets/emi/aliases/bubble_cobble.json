@@ -499,11 +499,19 @@
 				{"type": "item", "id": "farmersdelight:wild_tomatoes"},
 				{"type": "item", "id": "biomeswevegone:hydrangea_bush"},
 				{"type": "item", "id": "biomeswevegone:shrub"},
-				{"type": "item", "id": "biomeswevegone:firecracker_flower_bush"}
+				{"type": "item", "id": "biomeswevegone:firecracker_flower_bush"},
+				{"type": "item", "id": "biomeswevegone:jacaranda_bush"},
+				{"type": "item", "id": "biomeswevegone:indigo_jacaranda_bush"},
+				{"type": "item", "id": "biomeswevegone:flowering_jacaranda_bush"},
+				{"type": "item", "id": "biomeswevegone:flowering_indigo_jacaranda_bush"},
+				{"type": "item", "id": "biomeswevegone:hydrangea_hedge"},
+				{"type": "item", "id": "minecraft:azalea"},
+				{"type": "item", "id": "minecraft:flowering_azalea"}
 			],
 			"text": [
 				"Shrub",
-				"Bush"
+				"Bush",
+				"Hedge"
 			]
 		},
 		{
