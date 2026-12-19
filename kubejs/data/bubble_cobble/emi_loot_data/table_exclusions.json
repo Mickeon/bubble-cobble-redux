@@ -21,6 +21,9 @@
 		{
 			"regex": "supplementaries:blocks/bunting_wall"
 		},
+		"herbalbrews:blocks/herbalbrews_banner",
+		"herbalbrews:blocks/herbalbrews_wall_banner",
+		"herbalbrews:advancements/completionist",
 		"minecraft:blocks/empty",
 		"minecraft:chests/spawn_bonus_chest",
 		"mss:empty",

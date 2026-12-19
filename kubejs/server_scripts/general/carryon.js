@@ -35,9 +35,10 @@ ServerEvents.tags("block", event => {
 
 ServerEvents.tags("entity_type", event => {
 	event.add("bubble_cobble:no_fast_travel_when_carrying",
-		// "#lootr:containers", // They set up the tags wrong, this doesn't work.
-		"lootr:item_frame",
-		"lootr:lootr_minecart",
+		"#lootr:containers",
+		"minecraft:villager",
+		"minecraft:wandering_trader",
+		"supplementaries:red_merchant",
 	)
 })
 
