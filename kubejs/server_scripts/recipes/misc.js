@@ -1,6 +1,5 @@
 // requires: create
 // requires: biomesoplenty
-// requires: farmersdelight
 // requires: supplementaries
 
 // DO NOT USE the { output: } filter unless Brewin' and Chewin' recipes are filtered out, because on a dedicated server the script fails with this:
@@ -16,7 +15,6 @@ ServerEvents.tags("item", event => {
 	event.add("bubble_cobble:diamond_tools",
 		"minecraft:diamond_sword", "minecraft:diamond_shovel", "minecraft:diamond_pickaxe",
 		"minecraft:diamond_axe", "minecraft:diamond_hoe", "minecraft:diamond_spear",
-		"farmersdelight:diamond_knife",
 	)
 	event.add("bubble_cobble:diamond_armor",
 		"minecraft:diamond_helmet", "minecraft:diamond_chestplate",
@@ -109,27 +107,6 @@ ServerEvents.recipes(event => {
 		]
 	).transitionalItem(incomplete_thing).loops(1)
 
-	// Add Cutting Board stripping recipes to modded logs.
-	for (const wood_log of Ingredient.of("#minecraft:logs").and(/^((?!minecraft|stripped).)*(log|wood)/).itemIds) {
-		let stripped_wood_log = wood_log.replace(":", ":stripped_")
-		// event.recipes.farmersdelight.cutting([stripped_wood_log, "farmersdelight:tree_bark"], wood_log, { type: "farmersdelight:tool_action", action: "axe_strip" })
-		// event.recipes.farmersdelight.cutting(wood_log, "#minecraft:axes", [stripped_wood_log, "farmersdelight:tree_bark"])
-		// The above no longer exists some reason. We do it manually.
-		if (!Item.exists(stripped_wood_log)) {
-			continue
-		}
-		event.custom({
-			type: "farmersdelight:cutting",
-			ingredients: [{ item: wood_log }],
-			result: [{ item: Item.of(stripped_wood_log)}, { item: Item.of( "farmersdelight:tree_bark")}],
-			sound: { sound_id: "minecraft:item.axe.strip" },
-			tool: { type: "farmersdelight:item_ability", action: "axe_strip" },
-		}).id(`kubejs:${stripped_wood_log.replace(":", "/")}_from_cutting`)
-	}
-
-	// Make Ash easier to obtain. Note that fire does not destroy blocks in the modpack (due to Fire Spread Tweaks).
-	event.smelting("supplementaries:ash", "minecraft:rotten_flesh")
-
 	// Crush Auspicious Armor and Malicious Armor.
 	event.recipes.create.crushing([
 			CreateItem.of(Item.of( "minecraft:leather", 1)),
@@ -156,60 +133,13 @@ ServerEvents.recipes(event => {
 		[Ingredient.of("#c:foods/raw_fish")]
 	)
 
-	// Make Candle Holders less expensive.
-	event.forEachRecipe({mod: "supplementaries", id: /candle_holders/}, recipe => {
-		const recipe_id = recipe.getId()
-		if (recipe_id.endsWith("dye")) {
-			return
-		}
-		const json = JSON.parse(recipe.json)
-		json.pattern = [
-			"ACA",
-			" N "
-		],
-		json.key.A = Ingredient.of("minecraft:iron_nugget")
-
-		event.custom(json).id(recipe_id)
-	})
-
 	// Backport Lodestone recipe from 25w02a (1.21.5).
 	event.replaceInput({id: "minecraft:lodestone"}, "minecraft:netherite_ingot", "minecraft:iron_ingot")
 	// Backport Saddle recipe from 25w20a (1.21.6).
 	event.shaped("minecraft:saddle", [" L ", "LIL"], {L: "minecraft:leather", I: "minecraft:iron_ingot"})
 
-	// Allow any rope to be used for Safety Net.
-	event.replaceInput({id: "farmersdelight:safety_net"}, "farmersdelight:rope", "#c:ropes")
-
-	// Make Straw (and Canvas) considerably more accessible.
-	event.smoking("farmersdelight:straw", "supplementaries:flax")
-	event.smoking("farmersdelight:straw_bale", "supplementaries:flax_block")
-	event.shaped("farmersdelight:canvas", [
-		" S ",
-		"SWS",
-		" S "
-	], {
-		S: "minecraft:string",
-		W: "#minecraft:wool",
-	})
-
-	// Remove common Sack recipe with Flax, in favour of always needing Canvas. Also make that recipe slightly cheaper.
-	event.remove({id: "supplementaries:sack"})
-	event.shaped({id: "supplementaries:sack"}, [" S ", "C C", "CCC",], {S: "minecraft:string", C: "farmersdelight:canvas"}).id("supplementaries:sack_3")
-
-	// Use Canvas for more.
-	event.replaceInput({id: "create:crafting/appliances/clipboard"}, "minecraft:paper", "farmersdelight:canvas")
-	event.replaceInput({id: "supplementaries:lunch_basket"}, "minecraft:bamboo", "farmersdelight:canvas")
-	event.replaceInput({id: /^create:crafting\/kinetics\/.*filter$/}, "minecraft:white_wool", "farmersdelight:canvas")
-	event.replaceInput({id: /^mega_showdown:tera_pouch/}, "minecraft:leather", "farmersdelight:canvas")
-	// event.replaceInput({id: "minecraft:item_frame"}, "minecraft:leather", "farmersdelight:canvas") // Conflicts with alternative Painting recipe.
-	event.remove({id: "minecraft:painting"}) // In favour of Farmer's Delight's which requires Canvas.
-	event.remove({id: "immersive_paintings:painting"})
-	event.shaped(Item.of("immersive_paintings:painting", 2), ["SDS","DCD", "SDS"], {S: "minecraft:stick", D: "#c:dyes", C: "farmersdelight:canvas"})
-	event.shaped("minecraft:bundle", ["SS", "CC"], {S: "minecraft:string", C: "farmersdelight:canvas"})
-	change_result_count({id: "immersive_paintings:graffiti"}, 4)
-
-	// Double output for Train Tracks recipe.
-	change_result_count({id: "create:sequenced_assembly/track"}, 2)
+	change_result_count({id: "immersive_paintings:graffiti"}, 4) // Lower from 8.
+	change_result_count({id: "create:sequenced_assembly/track"}, 2) // Double output for Train Tracks recipe.
 
 	// See https://modrinth.com/mod/create-copper-zinc.
 	// TODO: Reconsider. People in the past have expressed that the recipes are not worth it.
@@ -223,12 +153,6 @@ ServerEvents.recipes(event => {
 		Item.of("minecraft:flint", 1),
 		Fluid.sizedIngredientOf("#minecraft:lava", 250)
 	])
-
-	// Allow most eggs to be fried.
-	const most_eggs = Ingredient.of("#c:eggs").except("mynethersdelight:strider_egg")
-	event.replaceInput({id: "farmersdelight:fried_egg", input: "minecraft:egg"}, "minecraft:egg", most_eggs)
-	event.replaceInput({id: "farmersdelight:fried_egg_from_smoker", input: "minecraft:egg"}, "minecraft:egg", most_eggs)
-	event.replaceInput({id: "farmersdelight:fried_egg_from_campfire_cooking", input: "minecraft:egg"}, "minecraft:egg", most_eggs)
 
 	// Make Rails considerably cheaper. See also https://modrinth.com/datapack/rail-recipe-rebalance.
 	event.replaceInput({id: "minecraft:rail" }, "minecraft:iron_ingot", "minecraft:iron_nugget")
@@ -249,18 +173,20 @@ ServerEvents.recipes(event => {
 	event.replaceInput({id: "cobblemon:binding_band"}, "minecraft:string", "#c:ropes")
 	event.replaceInput({id: "cobblemon:luminous_moss"}, "minecraft:glow_berries", "mowziesmobs:glowing_jelly")
 	event.replaceInput({id: "mega_showdown:likos_pendant"}, "minecraft:string", "#c:ropes")
-
-	// Waigee's request. Pale Oak Shelf from Jacaranda wood.
-	if (Item.exists("minecraft:pale_oak_shelf")) {
-		event.shaped(Item.of("minecraft:pale_oak_shelf", 6), ["SSS", "   ", "SSS"], {S: "biomesoplenty:stripped_jacaranda_log"})
-	}
-
 	// Recipes for Applin evolution items, leftover from when they were unobtainable.
 	event.shaped(Item.of("cobblemon:sweet_apple"), ["SSS", "SAS", "SSS"], {A: "minecraft:apple", S: "minecraft:sweet_berries"})
 	event.shaped(Item.of("cobblemon:tart_apple"), ["SSS", "SAS", "SSS"], {A: "minecraft:apple", S: "biomeswevegone:blueberries"})
 	event.shaped(Item.of("cobblemon:syrupy_apple"), ["SSS", "SAS", "SSS"], {A: "minecraft:apple", S: "minecraft:glow_berries"})
 	// FIXME: What do? This was unobtainable before, but now Cobblemon also has a recipe for it.
 	event.shaped(Item.of("cobblemon:metal_alloy"), ["ZAZ", "ANA", "ZAZ"], {Z: "create:zinc_nugget", A: "create:andesite_alloy", N: "minecraft:netherite_scrap"})
+	// Apparently a relatively innocuous Quality of Life.
+	event.shaped("mega_showdown:sparkling_stone_light", ["AAA", "ASA", "AAA"], {A: "minecraft:white_dye", S: "mega_showdown:sparkling_stone_dark"})
+	event.shaped("mega_showdown:sparkling_stone_dark", ["AAA", "ASA", "AAA"], {A: "minecraft:black_dye", S: "mega_showdown:sparkling_stone_light"})
+
+	// Waigee's request. Pale Oak Shelf from Jacaranda wood.
+	if (Item.exists("minecraft:pale_oak_shelf")) {
+		event.shaped(Item.of("minecraft:pale_oak_shelf", 6), ["SSS", "   ", "SSS"], {S: "biomesoplenty:stripped_jacaranda_log"})
+	}
 
 	// Make Lanterns craftable with Zinc Nuggets, too.
 	event.replaceInput({id: "minecraft:lantern"},  "minecraft:iron_nugget", ["minecraft:iron_nugget", "create:zinc_nugget"])
@@ -285,9 +211,7 @@ ServerEvents.recipes(event => {
 		event.shapeless("waterframes:tv_box", [Ingredient.of("minecraft:note_block").or("create:cardboard_block"), "waterframes:frame"])
 	}
 
-	event.shaped("mega_showdown:sparkling_stone_light", ["AAA", "ASA", "AAA"], {A: "minecraft:white_dye", S: "mega_showdown:sparkling_stone_dark"})
-	event.shaped("mega_showdown:sparkling_stone_dark", ["AAA", "ASA", "AAA"], {A: "minecraft:black_dye", S: "mega_showdown:sparkling_stone_light"})
-
+	// Luigi's bequest.
 	event.recipes.create.compacting("minecraft:tuff", Ingredient.of("supplementaries:ash").withCount(8)).heated()
 
 	// All any Crafting Table type to be used for recipes, not just vanilla.
@@ -327,35 +251,14 @@ ServerEvents.recipes(event => {
 		event.replaceInput({id: "urban_decor:chromite"}, "minecraft:andesite", Ingredient.of("minecraft:prismarine").or("create:veridium").or("create:asurine"))
 	}
 
-	// Require a Slingshot for Cannon, and require Cannon for Schematicannon.
-	event.remove({id: "supplementaries:cannon"})
-	event.shaped("create:schematicannon", [" I ", "LCL", "SSS"], {I: "minecraft:iron_block", L: "#minecraft:logs", S: "minecraft:smooth_stone", C: "supplementaries:cannon"}).id("create:crafting/schematics/schematicannon")
-
-	// Require Iron Ingots and Iron Ball for Cannon Balls? Makes them notably cheaper, too.
-	event.shaped(Item.of("supplementaries:cannonball", 4), [" I ", "IBI", " I "], {I: "minecraft:iron_ingot", B: "cobblemon:iron_ball"}).id("supplementaries:cannonball")
-
 	// Flourescent Cattail into Glowstone.
 	event.recipes.create.milling(CreateItem.of(Item.of("minecraft:glowstone_dust"), 0.75), Ingredient.of("biomeswevegone:fluorescent_cattail_sprout"), 10 * SEC)
 
 	// Luminous Jelly from Glowberries and and berries.
 	event.recipes.create.mixing(CreateItem.of(Item.of("mowziesmobs:glowing_jelly")), [Ingredient.of("minecraft:glow_berries"), Ingredient.of("#c:foods/berry").except("minecraft:glow_berries"), Ingredient.of("minecraft:sugar")]).heated()
 
-	// Soap also craftable from Bleachdew, which is more convenient.
-	event.shapeless(Item.of("supplementaries:soap", 6), [Ingredient.of("minecraft:water_bucket"), Ingredient.of("arts_and_crafts:bleachdew", 3)])
-	event.recipes.create.mixing(CreateItem.of(Item.of("supplementaries:soap", 6)), [Fluid.sizedIngredientOf("#c:water", 500), Ingredient.of("arts_and_crafts:bleachdew", 3)])
-
 	// TODO: This doesn't work. Likely because there's no recipe schema for deepfrying.
 	// event.replaceInput({id: "create_deepfried:deep_frying/calamari"}, "minecraft:ink_sac", "#c:foods/raw_squid")
-
-	// Allow Way Signs to be crafted by cutting Signs with a saw.
-	for (const way_sign_id of Ingredient.of("#supplementaries:way_signs").itemIds) {
-		let path = ID.path(way_sign_id)
-		let wood_type = path.split("way_sign_")[1]
-		let original_namespace = path.includes("/") ? path.split("/")[0] : "minecraft"
-		let original_sign_id = `${original_namespace}:${wood_type}_sign`
-		// console.log(`${way_sign_id} -> ${original_sign_id}`)
-		event.recipes.create.cutting(CreateItem.of(Item.of(way_sign_id, 2)), Ingredient.of(original_sign_id))
-	}
 
 	if (Platform.isLoaded("crittersandcompanions")) {
 		event.remove({id: "crittersandcompanions:grappling_hook"})
@@ -368,14 +271,18 @@ ServerEvents.recipes(event => {
 		event.shaped(Item.of("biomesoplenty:hanging_cobweb", 3), ["SS", "SS", "SS"], {S: "crittersandcompanions:silk"})
 	}
 
+	if (Platform.isLoaded("vanillabackport")) {
+		let surrounding_shape = ["AAA", "ABA", "ABA"]
+		// Soul Fruit can make Pale Mud, so let's allow for something similar.
+		event.shaped("minecraft:pale_moss_block", surrounding_shape, {A: "minecraft:moss_block", B: "biomeswevegone:soul_fruit"})
+		event.shaped("minecraft:pale_moss_carpet", surrounding_shape, {A: "minecraft:moss_carpet", B: "biomeswevegone:soul_fruit"})
+	}
+
 	// TODO: Add recipes for (this modpack's) Pale Jacaranda and Redder Wood.
 	// event.shaped("biomesoplenty:stripped_jacaranda_log", ["DAD", "ADA", "DAD"], {D: "minecraft:white_dye", A: "biomeswevegone:stripped_jacaranda_log"})
 	// event.shaped("biomesoplenty:stripped_redwood_log", ["DAD", "ADA", "DAD"], {D: "minecraft:red_dye", A: "biomeswevegone:stripped_redwood_log"})
 
 	// TODO: Add recipes for all Music Discs whose method of obtaining them is genuinely obtuse.
 	// event.shaped("minecraft:music_disc_blocks", ["DAD", "AMA", "DAD"], {M: "minecraft:music_disc_13", A: "minecraft:copper_ingot", D: "create:sturdy_sheet"})
-
-	// Cooking recipe schema test.
-	// event.recipes.farmersdelight.cooking("bubble_cobble:blue_mascot_cat", ["cobblemon:red_apricorn", "cobblemon:blue_apricorn"], "minecraft:bowl")
 })
 

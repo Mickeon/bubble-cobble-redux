@@ -2,10 +2,12 @@
   "id": "vegetables",
   "enabled": true,
   "name": {
-    "en_us": "Vegetables"
+    "en_us": "Vegetables",
+    "ru_ru": "Vegetables"
   },
   "description": {
-    "en_us": "Vegetables and plant-based food."
+    "en_us": "Vegetables and plant-based food.",
+    "ru_ru": "Vegetables and plant-based food."
   },
   "iconItem": "minecraft:carrot",
   "color": "#5EBB5B",
@@ -14,11 +16,57 @@
     "biomeswevegone:blooming_oddion",
     "biomeswevegone:cooked_oddion_bulb",
     "biomeswevegone:oddion_bulb",
-    "create_bic_bit:stamppot_bowl",
+    "brewinandchewin:bloody_mary",
+    "brewinandchewin:creamy_onion_soup",
+    "brewinandchewin:horror_lasagna",
+    "brewinandchewin:kimchi",
+    "brewinandchewin:pizza_slice",
+    "brewinandchewin:strongroot_ale",
+    "brewinandchewin:vegetable_omelet",
+    "brewinandchewin:vodka",
+    "bubble_cobble:firebomb_whiskey",
+    "cobblemon:leek_and_potato_stew",
+    "cobblemon:medicinal_leek",
+    "cobblemon:roasted_leek",
     "cobblemon:vivichoke_dip",
-    "farmersdelight:ratatouille"
+    "create_bic_bit:stamppot_bowl",
+    "create_deepfried:blooming_onion",
+    "create_deepfried:onion_rings",
+    "create_deepfried:raw_onion_rings",
+    "farmersdelight:cabbage_rolls",
+    "farmersdelight:chicken_soup",
+    "farmersdelight:dumplings",
+    "farmersdelight:kelp_roll_slice",
+    "farmersdelight:kelp_roll",
+    "farmersdelight:onion_soup",
+    "farmersdelight:ratatouille",
+    "farmersdelight:roast_chicken",
+    "farmersdelight:stuffed_pumpkin",
+    "farmersdelight:tomato_sauce",
+    "farmersdelight:vegetable_noodles",
+    "farmersdelight:vegetable_soup",
+    "minersdelight:chicken_soup_cup",
+    "minersdelight:copper_carrot",
+    "minersdelight:onion_soup_cup",
+    "minersdelight:pasta_with_veggieballs",
+    "minersdelight:spicy_hoglin_stew_cup",
+    "minersdelight:vegetable_soup_cup",
+    "mynethersdelight:ghast_salad",
+    "mynethersdelight:hot_cream_cone",
+    "mynethersdelight:hot_cream",
+    "mynethersdelight:hot_wings_bucket",
+    "mynethersdelight:hot_wings",
+    "mynethersdelight:hotdog_with_mixed_salad",
+    "mynethersdelight:sausage_and_potatoes",
+    "mynethersdelight:spicy_cotton",
+    "mynethersdelight:spicy_curry",
+    "mynethersdelight:spicy_hoglin_stew",
+    "mynethersdelight:spicy_skewer",
+    "mynethersdelight:stuffed_pepper",
+    "brewinandchewin:scarlet_pierogi"
   ],
   "tags": [
     "#c:foods/vegetable"
-  ]
+  ],
+  "matchRules": []
 }

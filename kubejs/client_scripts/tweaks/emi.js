@@ -24,6 +24,7 @@ const ITEM_TAG_DISPLAY_INFO = [
 	{tag: "brewinandchewin:cheese_wheels/ripe", textures: ["brewinandchewin:item/flaxen_cheese_wheel", "brewinandchewin:item/scarlet_cheese_wheel"]},
 	{tag: "brewinandchewin:cheese_wheels/unripe", textures: ["brewinandchewin:item/unripe_flaxen_cheese_wheel", "brewinandchewin:item/unripe_scarlet_cheese_wheel"]},
 	{tag: "bubble_cobble:cattails", name: "Cattails", textures: ["biomeswevegone:item/cattails", "biomesoplenty:item/cattail"]},
+	{tag: "bubble_cobble:enchantable/soulbound", name: "Enchantable with Soulbound"},
 	{tag: "bubble_cobble:researchable", name: "Researchable"},
 	{tag: "bubble_cobble:sellable", name: "Sellable"},
 	{tag: "c:chains", textures: ["minecraft:item/chain", "minecraft:item/copper_chain"]}, // Copper Chain only exists because of Vanilla Backport.
@@ -111,7 +112,6 @@ const ITEM_TAG_DISPLAY_INFO = [
 	{tag: "sophisticatedbackpacks:upgrade", name: "Backpack Upgrades"},
 	{tag: "sophisticatedstorage:all_storage", name: "All Storage"},
 	{tag: "sophisticatedstorage:base_tier_wooden_storage", name: "Base Tier Wooden Storage"},
-	{tag: "bubble_cobble:enchantable/soulbound", name: "Enchantable with Soulbound"},
 
 	{tag: "urban_decor:polyanthous", name: "Any Polyanthous Flower", model_type: "split", textures: ["urban_decor:item/daffodil_polyanthous", "urban_decor:item/spring_polyanthous", "urban_decor:item/mint_polyanthous"]},
 	{tag: "urban_decor:porcelain", name: "Any Porcelain", model_type: "split", textures: ["urban_decor:item/porcelain", "urban_decor:item/dark_porcelain"]},

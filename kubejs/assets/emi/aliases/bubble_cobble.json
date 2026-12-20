@@ -462,6 +462,14 @@
 		},
 		{
 			"stacks": [
+				"#item:c:foods/soup"
+			],
+			"text": [
+				"Stew"
+			]
+		},
+		{
+			"stacks": [
 				{"type": "item", "id": "cobblemon:blank_tm"},
 				{"type": "item", "id": "cobblemon:technical_machine"},
 				{"type": "item", "id": "cobblemon:tm_machine"}

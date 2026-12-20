@@ -2,25 +2,39 @@
   "id": "fish",
   "enabled": true,
   "name": {
-    "en_us": "Fish Food"
+    "en_us": "Fish Food",
+    "ru_ru": "Fish Food"
   },
   "description": {
-    "en_us": "Fish and seafood meals."
+    "en_us": "Fish and seafood meals.",
+    "ru_ru": "Fish and seafood meals."
   },
   "iconItem": "minecraft:cooked_cod",
   "color": "#5AAFC8",
   "items": [
-    "minersdelight:squid_sandwich",
+    "brewinandchewin:salty_folly",
+    "brewinandchewin:kippers",
+    "create_deepfried:fish_and_chips",
+    "farmersdelight:baked_cod_stew",
+    "farmersdelight:cod_roll",
+    "farmersdelight:fish_stew",
+    "farmersdelight:squid_ink_pasta",
+    "minersdelight:baked_cod_stew_cup",
     "minersdelight:bowl_of_stuffed_squid",
+    "minersdelight:fish_stew_cup",
+    "minersdelight:glow_ink_pasta",
+    "minersdelight:squid_sandwich",
+    "minersdelight:takoyaki",
     "minersdelight:tentacles_on_a_stick",
-    "minersdelight:baked_tentacles",
-    "farmersdelight:kelp_roll",
-    "farmersdelight:kelp_roll_slice"
+    "quark:cooked_crab_leg"
   ],
   "tags": [
     "#c:foods/fish",
     "#c:foods/cooked_fish",
     "#c:foods/raw_squid",
-    "#c:foods/cooked_squid"
-  ]
+    "#c:foods/cooked_squid",
+    "#c:foods/tentacles",
+    "#c:foods/safe_raw_fish"
+  ],
+  "matchRules": []
 }

@@ -2,14 +2,30 @@
   "id": "baked",
   "enabled": true,
   "name": {
-    "en_us": "Baked Food"
+    "en_us": "Baked Food",
+    "ru_ru": "Baked Food"
   },
   "description": {
-    "en_us": "Bread, pies and baked meals."
+    "en_us": "Bread, pies and baked meals.",
+    "ru_ru": "Bread, pies and baked meals."
   },
   "iconItem": "minecraft:pumpkin_pie",
   "color": "#C98F53",
+  "items": [
+    "create_bic_bit:speculaas",
+    "create_bic_bit:sweet_dough",
+    "create_deepfried:berliner",
+    "create_deepfried:chocolate_filled_berliner",
+    "create_deepfried:coated_berliner",
+    "create_deepfried:coated_chocolate_berliner",
+    "create_deepfried:coated_honey_berliner",
+    "create_deepfried:honey_filled_berliner",
+    "minecraft:cookie",
+    "snowyspirit:gingerbread_cookie"
+  ],
   "tags": [
-    "#c:foods/bread"
-  ]
+    "#c:foods/bread",
+    "#c:foods/pie"
+  ],
+  "matchRules": []
 }

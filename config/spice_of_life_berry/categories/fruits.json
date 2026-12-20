@@ -2,17 +2,51 @@
   "id": "fruits",
   "enabled": true,
   "name": {
-    "en_us": "Fruits"
+    "en_us": "Fruits",
+    "ru_ru": "Fruits"
   },
   "description": {
-    "en_us": "Fruit and fruit-based food."
+    "en_us": "Fruit and fruit-based food.",
+    "ru_ru": "Fruit and fruit-based food."
   },
   "iconItem": "minecraft:apple",
   "color": "#E66A7A",
-  "item": [
-    "farmersdelight:gleaming_salad"
+  "items": [
+    "biomeswevegone:blueberry_pie",
+    "biomeswevegone:cooked_yucca_fruit",
+    "biomeswevegone:green_apple_pie",
+    "brewinandchewin:glittering_grenadine",
+    "brewinandchewin:glow_berry_marmalade",
+    "brewinandchewin:mead",
+    "brewinandchewin:pickled_pickles",
+    "brewinandchewin:saccharine_rum",
+    "brewinandchewin:sweet_berry_jam",
+    "bubble_cobble:berry_juice_soda",
+    "bubble_cobble:firebomb_whiskey",
+    "bubble_cobble:honey_liqueur",
+    "bubble_cobble:sparkling_rose",
+    "bubble_cobble:spumante",
+    "bubble_cobble:sweet_berry_wine",
+    "cobblemon:big_malasada",
+    "cobblemon:candied_apple",
+    "cobblemon:lumiose_galette",
+    "cobblemon:whipped_dream",
+    "create_deepfried:apple_slices",
+    "create_deepfried:glow_berry_chocolate_glazed_donut",
+    "create_deepfried:glow_berry_honey_glazed_donut",
+    "create_deepfried:sweet_berry_chocolate_glazed_donut",
+    "create_deepfried:sweet_berry_honey_glazed_donut",
+    "farmersdelight:apple_pie_slice",
+    "farmersdelight:fruit_salad",
+    "farmersdelight:gleaming_salad",
+    "farmersdelight:glow_berry_custard",
+    "farmersdelight:melon_popsicle",
+    "farmersdelight:sweet_berry_cheesecake_slice",
+    "farmersdelight:sweet_berry_cookie"
   ],
   "tags": [
-    "#c:foods/fruits"
-  ]
+    "#c:foods/fruit",
+    "#c:foods/berry"
+  ],
+  "matchRules": []
 }

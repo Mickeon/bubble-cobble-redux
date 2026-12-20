@@ -2,14 +2,46 @@
   "id": "dairy",
   "enabled": true,
   "name": {
-    "en_us": "Dairy Food"
+    "en_us": "Dairy Food",
+    "ru_ru": "Dairy Food"
   },
   "description": {
-    "en_us": "Milk, cheese and other dairy-style foods."
+    "en_us": "Milk, cheese and other dairy-style foods.",
+    "ru_ru": "Milk, cheese and other dairy-style foods."
   },
   "iconItem": "minecraft:milk_bucket",
   "color": "#E8E2C0",
+  "items": [
+    "brewinandchewin:cheesy_pasta",
+    "brewinandchewin:creamy_onion_soup",
+    "brewinandchewin:dread_nog",
+    "brewinandchewin:egg_grog",
+    "brewinandchewin:ham_and_cheese_sandwich",
+    "brewinandchewin:horror_lasagna",
+    "brewinandchewin:pizza_slice",
+    "brewinandchewin:quiche_slice",
+    "brewinandchewin:scarlet_pierogi",
+    "brewinandchewin:vegetable_omelet",
+    "cobblemon:big_malasada",
+    "cobblemon:casteliacone",
+    "cobblemon:lumiose_galette",
+    "cobblemon:rage_candy_bar",
+    "cobblemon:vivichoke_dip",
+    "cobblemon:whipped_dream",
+    "create_bic_bit:cheese_souffle",
+    "create_bic_bit:raw_cheese_souffle",
+    "create_deepfried:cheese_curd",
+    "farmersdelight:glow_berry_custard",
+    "farmersdelight:hot_cocoa",
+    "farmersdelight:shepherds_pie",
+    "farmersdelight:sweet_berry_cheesecake_slice",
+    "herbalbrews:milk_coffee",
+    "mynethersdelight:dried_ghast_with_milk",
+    "mynethersdelight:sizzling_pudding"
+  ],
   "tags": [
-    "#c:foods/dairy"
-  ]
+    "#c:cheese",
+    "#c:drinks/eggnog"
+  ],
+  "matchRules": []
 }

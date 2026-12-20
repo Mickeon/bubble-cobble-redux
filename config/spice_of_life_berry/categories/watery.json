@@ -2,23 +2,47 @@
   "id": "watery",
   "enabled": true,
   "name": {
-    "en_us": "Watery Food"
+    "en_us": "Watery Food",
+    "ru_ru": "Watery Food"
   },
   "description": {
-    "en_us": "Soups, drinks and other watery meals."
+    "en_us": "Soups, drinks and other watery meals.",
+    "ru_ru": "Soups, drinks and other watery meals."
   },
   "iconItem": "minecraft:water_bucket",
   "color": "#5FA8E8",
-  "eatTimeMultiplier": 1.10,
+  "eatTimeMultiplier": 1.1,
   "items": [
     "minecraft:mushroom_stew",
     "minecraft:rabbit_stew",
     "minecraft:beetroot_soup",
-    "minecraft:suspicious_stew"
+    "minecraft:suspicious_stew",
+    "minecraft:melon_slice",
+    "brewinandchewin:apple_jelly",
+    "mynethersdelight:tear_popsicle",
+    "cobblemon:casteliacone",
+    "farmersdelight:glow_berry_custard",
+    "farmersdelight:melon_popsicle",
+    "create_deepfried:sweet_berry_honey_glazed_donut",
+    "create_deepfried:sweet_berry_chocolate_glazed_donut",
+    "create_deepfried:glow_berry_chocolate_glazed_donut",
+    "create_deepfried:glow_berry_honey_glazed_donut",
+    "create_deepfried:honey_filled_berliner",
+    "brewinandchewin:glow_berry_marmalade",
+    "cobblemon:sweet_apple",
+    "cobblemon:syrupy_apple",
+    "cobblemon:tart_apple",
+    "mowziesmobs:glowing_jelly",
+    "create_bic_bit:mayonnaise_ketchup_topped_frikandel_sandwich",
+    "create_bic_bit:mayonnaise_ketchup_topped_kroket_sandwich",
+    "create_bic_bit:mayonnaise_topped_frikandel_sandwich",
+    "create_bic_bit:mayonnaise_topped_kroket_sandwich",
+    "quark:ancient_fruit",
+    "cobblemon:candied_apple"
   ],
   "tags": [
     "#c:foods/soup",
-    "#c:foods/drink"
+    "#c:drinks"
   ],
   "matchRules": [
     {
@@ -27,7 +51,8 @@
       "type": "use_animation",
       "value": "DRINK",
       "description": {
-        "en_us": "Automatically includes edible items that use the drink animation."
+        "en_us": "Automatically includes edible items that use the drink animation.",
+        "ru_ru": "Automatically includes edible items that use the drink animation."
       }
     },
     {
@@ -36,7 +61,8 @@
       "type": "returns_item",
       "item": "minecraft:glass_bottle",
       "description": {
-        "en_us": "Automatically includes edible items that leave a glass bottle after use."
+        "en_us": "Automatically includes edible items that leave a glass bottle after use.",
+        "ru_ru": "Automatically includes edible items that leave a glass bottle after use."
       }
     }
   ]

@@ -2,19 +2,64 @@
   "id": "mushroom",
   "enabled": true,
   "name": {
-    "en_us": "Mushroom Food"
+    "en_us": "Mushroom Food",
+    "ru_ru": "Mushroom Food"
   },
   "description": {
-    "en_us": "Mushroom-based meals."
+    "en_us": "Mushroom-based meals.",
+    "ru_ru": "Mushroom-based meals."
   },
-  "iconItem": "minecraft:mushroom_stew",
+  "iconItem": "farmersdelight:mushroom_rice",
   "color": "#9B7A58",
-  "item": [
+  "items": [
     "biomeswevegone:cooked_white_puffball_cap",
     "biomeswevegone:white_puffball_cap",
-    "biomeswevegone:white_puffball_stew"
+    "biomeswevegone:white_puffball_stew",
+    "brewinandchewin:beer",
+    "brewinandchewin:dread_nog",
+    "brewinandchewin:pale_jane",
+    "brewinandchewin:quiche_slice",
+    "brewinandchewin:red_rum",
+    "brewinandchewin:rice_wine",
+    "brewinandchewin:scarlet_cheese_wedge",
+    "brewinandchewin:scarlet_pierogi",
+    "brewinandchewin:steel_toe_stout",
+    "brewinandchewin:strongroot_ale",
+    "brewinandchewin:withering_dross",
+    "farmersdelight:bone_broth",
+    "farmersdelight:mushroom_rice",
+    "farmersdelight:nether_salad",
+    "farmersdelight:stuffed_pumpkin",
+    "farmersdelight:vegetable_noodles",
+    "minecraft:mushroom_stew",
+    "minecraft:rabbit_stew",
+    "minecraft:rabbit_stew",
+    "minecraft:suspicious_stew",
+    "minersdelight:bone_broth_cup",
+    "minersdelight:cave_hamburger",
+    "minersdelight:cave_soup_cup",
+    "minersdelight:cave_soup",
+    "minersdelight:improvised_barbecue_stick",
+    "minersdelight:mushroom_stew_cup",
+    "minersdelight:rabbit_stew_cup",
+    "minersdelight:strider_stew_cup",
+    "mynethersdelight:blue_tenderloin_steak",
+    "mynethersdelight:breakfast_sampler",
+    "mynethersdelight:crimson_stroganoff",
+    "mynethersdelight:deviled_egg",
+    "mynethersdelight:ghast_salad",
+    "mynethersdelight:nether_burger",
+    "mynethersdelight:plate_of_stuffed_hoglin_ham",
+    "mynethersdelight:plate_of_stuffed_hoglin_snout",
+    "mynethersdelight:plate_of_stuffed_hoglin",
+    "mynethersdelight:red_loin_on_a_stick",
+    "mynethersdelight:strider_stew",
+    "mynethersdelight:strider_with_grilled_fungus",
+    "mynethersdelight:stuffed_pepper",
+    "mynethersdelight:twisted_ghasta"
   ],
   "tags": [
     "#c:foods/mushroom"
-  ]
+  ],
+  "matchRules": []
 }

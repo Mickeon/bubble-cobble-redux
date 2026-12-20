@@ -114,14 +114,19 @@ ServerEvents.recipes(event => {
 		event.custom(json).id(recipe.getId())
 	})
 
-	// Use Canvas as base for Backpack Upgrade Templates, as well as Zinc.
-	event.replaceInput({id: /^sophisticated.*upgrade_base/}, "minecraft:leather", "farmersdelight:canvas")
+	// Use Canvas as base for Backpack Upgrade Templates, Storage to Backpack conversion. Zinc too.
+	event.replaceInput({id: /^sophisticated.*upgrade_(base|from_storage)/}, "minecraft:leather", "farmersdelight:canvas")
 	event.replaceInput({id: /^sophisticated.*upgrade_base/}, "minecraft:iron_ingot", "create:zinc_ingot")
-	// Use Create's List Filter for Filter Upgrades.
-	event.replaceInput({id: /^sophisticated.*filter_upgrade/}, "minecraft:string", "create:filter")
+	event.replaceInput({id: /^sophisticated.*filter_upgrade/}, "minecraft:string", "create:filter") // Use Create's List Filter for Filter Upgrades.
 	// Use Cobblemon's Magnet for Magnet Upgrades.
-	// Too expensive. Needs more complex replacement.
-	// event.replaceInput({id: /^sophisticated.*magnet_upgrade$/}, "minecraft:iron_ingot", "cobblemon:magnet")
+	for (let prefix of ["", "advanced_"]) {
+		for (let namespace of ["sophisticatedbackpacks", "sophisticatedstorage"]) {
+			let pickup_upgrade = `${namespace}:${prefix}pickup_upgrade`
+			let magnet_upgrade = `${namespace}:${prefix}magnet_upgrade`
+			event.shaped(magnet_upgrade, ["EME", " P "], {E: "minecraft:ender_pearl", M: "cobblemon:magnet", P: pickup_upgrade})
+		}
+	}
+
 
 	// Change recipe of Paintbrush (use Brush as a base)
 	event.shapeless("sophisticatedstorage:paintbrush",

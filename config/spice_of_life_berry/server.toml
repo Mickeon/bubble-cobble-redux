@@ -3,7 +3,7 @@
 
 [food_detection]
 	foodDetectionTags = ["c:foods", "c:foods/soup", "c:drinks", "brewinandchewin:fermented_drinks", "bubble_cobble:wines"]
-	forcedFoodItems = ["minecraft:golden_carrot", "minecraft:golden_apple"]
+	forcedFoodItems = ["minecraft:golden_carrot", "minecraft:golden_apple", "brewinandchewin:beer", "brewinandchewin:bloody_mary", "brewinandchewin:dread_nog", "brewinandchewin:egg_grog", "brewinandchewin:glittering_grenadine", "brewinandchewin:kombucha", "brewinandchewin:mead", "brewinandchewin:pale_jane", "brewinandchewin:red_rum", "brewinandchewin:rice_wine", "brewinandchewin:saccharine_rum", "brewinandchewin:salty_folly", "brewinandchewin:steel_toe_stout", "brewinandchewin:strongroot_ale", "brewinandchewin:vodka", "brewinandchewin:withering_dross"]
 	manualFoodItemsCanBeEaten = true
 	foodNutritionOverrides = []
 
@@ -314,7 +314,7 @@
 	cravingDifficultyProfile = "balanced"
 	configuredFoodPool = ["minecraft:apple", "minecraft:bread", "minecraft:baked_potato"]
 	foodPoolWhitelist = []
-	foodPoolBlacklist = []
+	foodPoolBlacklist = ["herbalbrews:rooibos_leaf", "herbalbrews:yerba_mate_leaf", "herbalbrews:tea_blossom", "minecraft:ominous_bottle", "artifacts:everlasting_beef", "artifacts:eternal_steak", "cobblemon:tasty_tail", "biomeswevegone:cattail_sprout", "biomeswevegone:fluorescent_cattail_sprout", "create_bic_bit:aged_cheese_wedge", "mowziesmobs:glowing_jelly", "herbalbrews:dried_green_tea", "herbalbrews:dried_black_tea", "herbalbrews:coffee_beans", "herbalbrews:dried_oolong_tea", "farmersdelight:pie_crust", "create_deepfried:raw_corn_dog", "biomesoplenty:cattail", "create_bic_bit:raw_cheese_souffle", "create_bic_bit:raw_bitterballen", "create_bic_bit:raw_eggball", "create_bic_bit:raw_frikandel", "create_bic_bit:raw_kroket", "create_deepfried:raw_arancini", "create_deepfried:raw_chicken_nuggets", "create_deepfried:raw_donut", "create_deepfried:raw_onion_rings", "create_deepfried:raw_panzerotto", "create_deepfried:raw_springroll", "create_deepfried:raw_tempura", "supplementaries:soap", "create:rose_quartz", "create:polished_rose_quartz", "chalk:chalk", "bubble_cobble:super_ghostbusters", "cobblemon:ice_stone", "minersdelight:bat_wing", "supplementaries:lumisene_bottle"]
 	defaultCategoryId = ""
 	netherForceCategory = true
 	netherForcedCategoryId = "watery"

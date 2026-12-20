@@ -4,15 +4,10 @@ ServerEvents.tags("item", event => {
 	// Accidental omissions from the mod creators.
 	// Some of these mods add them in the block tags, but not the item tags.
 	event.add("minecraft:rails", "create:controller_rail") // Reported: https://github.com/Creators-of-Create/Create/pull/9685
-	event.add("minecraft:fences", "farmersdelight:rope_fence") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412
-	event.add("minecraft:fence_gates", "farmersdelight:rope_fence_gate") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412,
-	event.add("c:foods/raw_fish", "minersdelight:squid", "minersdelight:glow_squid", "minersdelight:tentacles") // We only really use this ourselves (+ Bitterballen) for haunting Zinc. Perhaps these definitions should be removed.
-	event.add("c:foods/food_poisoning", "minersdelight:copper_carrot", "minersdelight:bat_wing", "minersdelight:arthropod", "minersdelight:squid", "mynethersdelight:ghasta", "mynethersdelight:ghast_dough")
 	event.add("c:buckets",
 		"biomesoplenty:blood_bucket", "biomesoplenty:liquid_null_bucket", // Reported: https://github.com/Glitchfiend/BiomesOPlenty/issues/2440.
 		"sophisticatedcore:xp_bucket", // Reported: http://github.com/P3pp3rF1y/SophisticatedCore/issues/449.
 	)
-	event.add("c:buckets/water", "minersdelight:water_cup") // TODO: Report this???
 	event.add("c:drinks/juice", "biomeswevegone:aloe_vera_juice")
 	event.add("supplementaries:statue_swords", "#minecraft:swords", "#minecraft:spears")
 	event.add("cobblemon:water_stone_ores", "mega_showdown:mega_meteorid_water_ore") // Reported: https://github.com/yajatkaul/CobblemonMegaShowdown/issues/144
@@ -31,10 +26,9 @@ ServerEvents.tags("item", event => {
 	event.add("c:ores_in_ground/stone", "cobblemonraiddens:raidite_ore") // TODO: Report this. Also missing in block tag.
 	event.add("c:ores_in_ground/deepslate", "cobblemonraiddens:deepslate_raidite_ore") // TODO: Report this. Also missing in block tag.
 	event.add("c:loom_patterns", "sleep_tight:moon_banner_pattern") // https://github.com/MehVahdJukaar/sleep_tight/issues/156
+	event.add("c:foods/fruit", "yungscavebiomes:prickly_peach") // TODO: Report this.
 
 	// More compatibility.
-	event.add("brewinandchewin:raw_meats", "#c:foods/raw_meat")
-	event.add("c:cheese", "#brewinandchewin:foods/cheese_wedge") // Required because we disabled Bitterballen's cheese, but this tag is used in recipes.
 	event.add("c:tool/knives", "mowziesmobs:naga_fang_dagger")
 	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple")
 	event.add("cobblemon:held/visibility/hat", "farmersdelight:skillet", "#supplementaries:flags")
@@ -80,10 +74,6 @@ ServerEvents.tags("item", event => {
 
 	// Allow more tools to ride Chain Conveyors, as not everyone has a Wrench in hand.
 	event.add("create:chain_rideable", "#minecraft:pickaxes", "#minecraft:hoes")
-
-	// Allow some swords to harvest Straw.
-	// Currently can't do, as no durability is removed from non-knife tools.
-	// event.add("farmersdelight:straw_harvesters", "minecraft:stone_sword", "minecraft:copper_sword", "mowziesmobs:naga_fang_dagger")
 
 	// Note that these also require specific definitions in the `seasonings` data folder.
 	event.add("cobblemon:recipe_filters/tea_seasoning",
@@ -163,14 +153,12 @@ ServerEvents.tags("item", event => {
 ServerEvents.tags("block", event => {
 	// Accidental omissions from the mod creators.
 	// event.add("create:single_block_inventories", "supplementaries:sack", "supplementaries:safe", "supplementaries:pulley_block") // Doesn't seem to be useful for us?
-	event.add("farmersdelight:mineable/knife", "#c:ropes") // Also includes Supplementaries's rope. Reported: https://github.com/vectorwing/FarmersDelight/discussions/1413
 	event.add("minecraft:combination_step_sound_blocks",
 		"#bubble_cobble:coinstacks",
 		"#snowyspirit:gumdrops",
 		"yungscavebiomes:ice_sheet"
 	)
 	event.add("create:brittle", // Allows these blocks to be assembled/unassembled in contraptions without destroying themselves.
-		"#brewinandchewin:cheese_wheels/unripe", "#brewinandchewin:cheese_wheels/ripe", "brewinandchewin:coaster", "brewinandchewin:pizza", "brewinandchewin:quiche", // Reported: https://discord.com/channels/1176287189752102973/1548344948003442828/1566769004784259193
 		"cobblemon:cleanse_tag", "cobblemon:spell_tag", "cobblemon:weakness_policy", "cobblemon:blunder_policy",
 	)
 
@@ -181,15 +169,10 @@ ServerEvents.tags("block", event => {
 	event.add("create:fan_processing_catalysts/splashing", "cobblemon:water_stone_block")
 	event.add("create:fan_processing_catalysts/smoking", "cobblemon:campfire")
 	event.add("create:fan_processing_catalysts/blasting", "mynethersdelight:magma_cake_block", "cobblemon:fire_stone_block")
-	event.add("supplementaries:water_holder", "minersdelight:sticky_basket") // TODO: Report this? Supplementaries can't account for everyone, can it?
-	event.add("minecraft:mineable/shear", "farmersdelight:rope")
 	event.add("amendments:stairs_carpets", "#bubble_cobble:coinstacks", "cobblemon:tatami_mat", "minecraft:snow", "supplementaries:ash")
 	event.add("amendments:bubble_column_passable", "#create:fan_transparent")
 
 	event.add("c:relocation_not_supported",	"immersive_furniture:furniture_proxy", "immersive_furniture:furniture_entity")
-
-	// Weird, and bugged.
-	event.add("supplementaries:un_rotatable", "#c:relocation_not_supported", "#lootr:containers")
 
 	event.add("farmersdelight:heat_sources", "#toughasnails:heating_blocks") // Biomes o' Plenty fills this tag up.
 	event.add("bubble_cobble:very_hot", "#farmersdelight:heat_sources")
@@ -448,7 +431,6 @@ ServerEvents.tags("fluid", event => {
 ServerEvents.tags("entity_type", event => {
 	event.add("artifacts:creepers", "undergroundworlds:icy_creeper")
 	event.add("create:ignore_seat", "minecraft:bee")
-	event.add("farmersdelight:dog_food_users", "cobblemon:pokemon")
 	event.add("passablefoliage:no_slowness", "biomeswevegone:oddion", "cobblemon:pokemon", "minecraft:allay", "minecraft:bee", "minecraft:cat", "minecraft:fox", "minecraft:creeper", "minecraft:ocelot", "minecraft:parrot", "minecraft:rabbit", "minecraft:silverfish", "minecraft:warden", "mowziesmobs:lantern", "sleep_tight:bedbug",  "undergroundworlds:icy_creeper", "undergroundworlds:jungle_bee")
 
 	if (Platform.isLoaded("offgrid")) {

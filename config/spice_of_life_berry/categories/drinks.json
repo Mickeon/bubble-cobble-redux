@@ -2,15 +2,20 @@
   "id": "drinks",
   "enabled": true,
   "name": {
-    "en_us": "Drinks"
+    "en_us": "Drinks",
+    "ru_ru": "Drinks"
   },
   "description": {
-    "en_us": "Drinkable foods and bottle-based meals."
+    "en_us": "Drinkable foods and bottle-based meals.",
+    "ru_ru": "Drinkable foods and bottle-based meals."
   },
   "iconItem": "minecraft:honey_bottle",
   "color": "#7EC8D4",
+  "items": [],
   "tags": [
-    "#c:foods/drink",
-    "#c:foods/drinks"
-  ]
+    "#c:drinks",
+    "#brewinandchewin:fermented_drinks",
+    "#bubble_cobble:wines"
+  ],
+  "matchRules": []
 }

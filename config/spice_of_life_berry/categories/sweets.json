@@ -11,13 +11,14 @@
   "color": "#E49AD6",
   "items": [
     "brewinandchewin:cocoa_fudge",
-    "cobblemon:whipped_dream",
     "cobblemon:casteliacone",
     "cobblemon:jubilife_muffin",
+    "cobblemon:whipped_dream",
     "create_bic_bit:speculaas"
   ],
   "tags": [
     "#c:foods/sweets",
+    "#c:foods/cookie",
     "#c:foods/candy",
     "#cobblemon:apples"
   ]

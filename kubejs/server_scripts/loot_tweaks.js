@@ -16,62 +16,6 @@ ServerEvents.tags("item", event => {
 })
 
 LootJS.lootTables(event => {
-	if (Item.exists("supplementaries:urn")) {
-		event.modifyLootTables(["supplementaries:loot/urn_loot/common", "supplementaries:loot/urn_loot/uncommon", "supplementaries:loot/urn_loot/rare"])
-			.removeItem("supplementaries:flax_seeds")
-			.removeItem("minecraft:emerald")
-
-		event.getLootTable("supplementaries:loot/urn_loot/common").firstPool()
-			.addEntry(LootEntry.of("farmersdelight:straw").withWeight(20).setCount([1, 2]))
-			.addEntry(LootEntry.of("farmersdelight:canvas").withWeight(15).setCount([1, 2]))
-			.addEntry(LootEntry.of("minersdelight:bat_wing").withWeight(10).setCount([1, 2]))
-			.addEntry(LootEntry.of("supplementaries:rope").withWeight(10).setCount([2, 4]))
-			.addEntry(LootEntry.of("cobblemon:slate_ball").withWeight(7).setCount([2, 4]))
-			.addEntry(LootEntry.of("cobblemon:potion").withWeight(2).setCount([1, 4]))
-
-		event.getLootTable("supplementaries:loot/urn_loot/uncommon").firstPool()
-			.addEntry(LootEntry.of("create:zinc_nugget").withWeight(10).setCount([8, 32]))
-			.addEntry(LootEntry.of(Item.exists("minecraft:copper_nugget") ? "minecraft:copper_nugget" : "create:copper_nugget").withWeight(10).setCount([8, 32]))
-			.addEntry(LootEntry.of("supplementaries:rope").withWeight(10).setCount([3, 6]))
-			.addEntry(LootEntry.of("farmersdelight:canvas").withWeight(10).setCount([2, 4]))
-			.addEntry(LootEntry.of("farmersdelight:straw").withWeight(10).setCount([2, 4]))
-			.addEntry(LootEntry.of("cobblemon:ancient_slate_ball").withWeight(8).setCount([2, 5]))
-			.addEntry(LootEntry.of("cobblemon:ancient_heavy_ball").withWeight(8).setCount([3, 5]))
-			.addEntry(LootEntry.of("cobblemon:ancient_leaden_ball").withWeight(5).setCount([3, 5]))
-			.addEntry(LootEntry.of("cobblemon:dusk_ball").withWeight(5).setCount([1, 2]))
-			.addEntry(LootEntry.of("cobblemon:super_potion").withWeight(5).setCount([1, 4]))
-			.addEntry(LootEntry.of("cobblemon:revive").withWeight(5))
-			.addEntry(LootEntry.of("minersdelight:cave_carrot").withWeight(8).setCount([1, 5]))
-			.addEntry(LootEntry.of("minersdelight:smoked_bat_wing").withWeight(5).setCount([1, 4]))
-			.addEntry(LootEntry.of("minersdelight:baked_cave_carrot").withWeight(5).setCount([1, 4]))
-			.addEntry(LootEntry.of("minersdelight:silverfish_eggs").withWeight(2).setCount([1, 3]))
-			.addEntry(LootEntry.of("brewinandchewin:flaxen_cheese_wedge").withWeight(2).setCount([2, 4]))
-
-		event.getLootTable("supplementaries:loot/urn_loot/rare").firstPool()
-			.addEntry(LootEntry.of("minersdelight:bat_cookie").withWeight(15).setCount([2, 6]))
-			.addEntry(LootEntry.of("minersdelight:bat_soup_cup").withWeight(15).setCount([1, 2]))
-			.addEntry(LootEntry.of("minersdelight:rabbit_stew_cup").withWeight(10).setCount([1, 2]))
-			.addEntry(LootEntry.of("minersdelight:cave_soup_cup").withWeight(10).setCount([1, 2]))
-			.addEntry(LootEntry.of("minersdelight:bat_rolls").withWeight(10).setCount([1, 2]))
-			.addEntry(LootEntry.of("create:raw_zinc").withWeight(10).setCount([3, 8]))
-			.addEntry(LootEntry.of("gag:escape_rope").withWeight(10).setCount([1, 2]))
-			.addEntry(LootEntry.of("cobblemon:ancient_gigaton_ball").withWeight(7).setCount([3, 4]))
-			// TODO: This should be one of a random "rare" ground-type TM. This is a placeholder.
-			.addEntry(LootEntry.of("cobblemon:technical_machine")
-				.jsonFunction({function: "minecraft:set_components", components: {"cobblemon:tm_move": {move: "dig"}}})
-				.withWeight(5))
-			.addEntry(LootEntry.of("cobblemon:blank_tm").withWeight(2))
-			.addEntry(LootEntry.of("bubble_cobble:doublemint_gum").withWeight(1).setCount([1, 2]))
-
-		event.getLootTable("supplementaries:loot/urn_loot/epic").firstPool()
-			.addEntry(LootEntry.of("minersdelight:nutritional_bar").withWeight(10).setCount([2, 6]))
-			// TODO: This should be one of a random "epic" ground-type TM. This is a placeholder.
-			.addEntry(LootEntry.of("cobblemon:technical_machine")
-				.jsonFunction({function: "minecraft:set_components", components: {"cobblemon:tm_move": {move: "earthquake"}}})
-				.withWeight(10))
-			.addEntry(LootEntry.of("cobblemon:ability_patch").withWeight(2))
-	}
-
 	// Make Sniffers more accessible in a multiplayer setting.
 	for (let table_id of ["minecraft:chests/underwater_ruin_small", "minecraft:chests/underwater_ruin_big"]) {
 		event.getLootTable(table_id).firstPool()
@@ -307,9 +251,9 @@ LootJS.lootTables(event => {
 	// TODO: Re-implemented Critters n' Crawlers' Headhunter enchantment.
 
 	// Make these flowers accessible in existing worlds (although right now this is merely a workaround).
-	if (Platform.isLoaded("urban_decor")) {
-		event.getLootTable("minecraft:gameplay/sniffer_digging").firstPool().addEntry(LootEntry.tag("urban_decor:polyanthous", true))
-	}
+	// if (Platform.isLoaded("urban_decor")) {
+	// 	event.getLootTable("minecraft:gameplay/sniffer_digging").firstPool().addEntry(LootEntry.tag("urban_decor:polyanthous", true))
+	// }
 
 	// let log = (table) => {
 	// 	if (table.lootType == LootType.CHEST) {
@@ -352,156 +296,6 @@ LootJS.modifiers(event => {
 		// 	)
 		// )
 })
-
-// The crap we have to go through to show Farmer's Delight's loot modifiers.
-// TODO: Can it even be an ounce of automatable? I currently have to do a lot of copy-pasting and manual work here.
-// Perhaps if I play my cards right, that won't be necessary.
-ServerEvents.generateData("last", event => {
-	let time_start = Utils.getSystemTime()
-
-	function straw_harvesting(block, properties, chance) {
-		const conditions = [
-			{
-				condition: "minecraft:match_tool",
-				predicate: {
-					items: "#farmersdelight:straw_harvesters"
-				}
-			}
-		]
-		if (properties) {
-			conditions.push({
-				condition: "minecraft:block_state_property",
-				block: block,
-				properties: properties
-			})
-		}
-		if (chance) {
-			conditions.push({
-				condition: "minecraft:random_chance",
-				chance: chance
-			})
-		}
-
-		event.json(`${ID.namespace(block)}:direct_drops/blocks/${ID.path(block)}`, {
-			type: "minecraft:block",
-			pools: [{
-				rolls: 1,
-				conditions: conditions,
-				entries: [{
-					type: "minecraft:item",
-					name: "farmersdelight:straw"
-				}],
-			}]
-		})
-	}
-
-	straw_harvesting("minecraft:short_grass", null, 0.2)
-	straw_harvesting("minecraft:tall_grass", null, 0.2)
-	straw_harvesting("farmersdelight:sandy_shrub", null, 0.3)
-	straw_harvesting("farmersdelight:rice_panicles", {age: "3"})
-	straw_harvesting("minecraft:wheat", {age: "7"})
-
-	function pastry_slicing(block, item, count) {
-		event.json(`${ID.namespace(block)}:direct_drops/blocks/${ID.path(block)}`, {
-			type: "minecraft:block",
-			pools: [{
-				rolls: 1,
-				conditions: [{
-					condition: "minecraft:match_tool",
-					predicate: {
-						items: "#c:tools/knives"
-					}
-				}],
-				entries: [{
-					type: "minecraft:item",
-					name: item,
-					functions: [{
-						function: "minecraft:set_count",
-						count: count,
-					}],
-				}],
-			}]
-		})
-	}
-
-	// TODO: For each type of Candle Cake. See RegEx stuff in https://github.com/fzzyhmstrs/EMI_loot/wiki/Direct-Drops.
-	pastry_slicing("minecraft:cake", "farmersdelight:cake_slice", 7)
-	pastry_slicing("minecraft:candle_cake", "farmersdelight:cake_slice", 7)
-	pastry_slicing("farmersdelight:chocolate_pie", "farmersdelight:chocolate_pie_slice", 4)
-	pastry_slicing("farmersdelight:apple_pie", "farmersdelight:apple_pie_slice", 4)
-	pastry_slicing("farmersdelight:sweet_berry_cheesecake", "farmersdelight:sweet_berry_cheesecake_slice", 4)
-
-	function scavenging_meat(entity, item, chance_based) {
-		const conditions = [{
-			condition: "minecraft:match_tool",
-			predicate: {
-				items: "#c:tools/knives"
-			}
-		}]
-		if (chance_based) {
-			conditions = {
-				condition: "minecraft:random_chance_with_enchanted_bonus",
-				enchantment: "minecraft:looting",
-				unenchanted_chance: 0.5,
-				enchanted_chance: {
-					type: "minecraft:linear",
-					base: 0.6,
-					per_level_above_first: 0.1
-				}
-			}
-		}
-
-		event.json(`${ID.namespace(entity)}:direct_drops/entities/${ID.path(entity)}`, {
-			type: "minecraft:entity",
-			pools: [{
-				rolls: 1,
-				conditions: conditions,
-				entries: [{
-					type: "minecraft:item",
-					name: item,
-					functions: [{
-						conditions: [{
-							condition: "minecraft:entity_properties",
-							entity: "this",
-							predicate: {
-								flags: {
-									is_on_fire: true
-								}
-							}
-						}],
-						function: "minecraft:furnace_smelt"
-					}]
-				}],
-			}]
-		})
-	}
-
-	// Rather rudimentary.
-	scavenging_meat("minecraft:pig", "farmersdelight:ham", true)
-	scavenging_meat("minecraft:hoglin", "farmersdelight:ham")
-	scavenging_meat("minecraft:ghast", "mynethersdelight:ghasta") // Technically incorrect, knife is not needed.
-	scavenging_meat("minecraft:strider", "mynethersdelight:strider_slice") // Technically incorrect, knife is not needed, the numbers are wrong.
-	scavenging_meat("minecraft:strider", "mynethersdelight:strider_rock") // Technically incorrect, the numbers are wrong.
-	scavenging_meat("minecraft:hoglin", "mynethersdelight:hoglin_hide") // Technically incorrect, the numbers are wrong.
-
-	// Bonus: Document Bleachdew:
-	event.json(`arts_and_crafts:direct_drops/blocks/lotus_flower`, {
-		type: "minecraft:block",
-		pools: [{
-			rolls: 1.0,
-			entries: [{
-				type: "minecraft:item",
-				name: "arts_and_crafts:bleachdew",
-				functions: [{
-					function: "minecraft:set_count",
-					count: 2
-				}]
-			}],
-		}]
-	})
-	console.log(`Generated extra EMI loot data in ${((Utils.getSystemTime() - time_start) / 1000).toFixed(3)} s`)
-})
-
 
 // Debugging where Relics generate. Regexes taken from their respective yaml files.
 // This is actually quite the rough approximation.

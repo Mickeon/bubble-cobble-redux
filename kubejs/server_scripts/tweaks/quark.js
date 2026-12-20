@@ -7,7 +7,7 @@ ServerEvents.tags("item", event => {
 	event.add("c:buckets", "quark:slime_in_a_bucket") // TODO: Report this.
 	event.add("c:buckets/entity_water", "quark:crab_bucket") // TODO: Report this.
 	event.add("c:eggs", /^quark:egg_parrot/)
-	event.add("c:fruit", "quark:ancient_fruit")
+	event.add("c:foods/fruit", "quark:ancient_fruit") // TODO: Report this.
 	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // Reported: https://github.com/VazkiiMods/Quark/issues/5722.
 	event.add("minecraft:fence_gates", "quark:nether_brick_fence_gate") // Reported: https://github.com/VazkiiMods/Quark/issues/5725
 	event.add("supplementaries:blackboard_green", "quark:moss_paste")
