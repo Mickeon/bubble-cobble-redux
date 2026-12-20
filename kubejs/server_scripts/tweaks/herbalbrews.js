@@ -3,8 +3,7 @@
 // requires: lootjs
 
 ServerEvents.tags("item", event => {
-	// event.add("bubble_cobble:hibiscuses", "herbalbrews:hibiscus", "biomesoplenty:pink_hibiscus")
-	event.add("c:drinks", "#c:drinks/tea") // Weird that it's not implicit by itself but okay.
+	event.add("c:drinks", "#c:drinks/tea", "herbalbrews:coffee", "herbalbrews:milk_coffee") // Weird that it's not implicit by itself but okay.
 	event.add("c:drinks/tea", "herbalbrews:green_tea", "herbalbrews:black_tea", "herbalbrews:hibiscus_tea", "herbalbrews:lavender_tea", "herbalbrews:rooibos_tea", "herbalbrews:oolong_tea", "herbalbrews:yerba_mate_tea") // TODO: Report this.
 	event.add("herbalbrews:heat_items", "biomesoplenty:burning_blossom", "cobblemon:fire_gem", "mynethersdelight:pepper_powder")
 	event.add("herbalbrews:is_milk", "#c:drinks/milk")
@@ -48,13 +47,103 @@ ServerEvents.recipes(event => {
 })
 
 LootJS.lootTables(event => {
-	console.log("Fuck")
 	function knife_cut(id, result) {
 		event.getBlockTable(id).firstPool(p => {
 			p.entries.add(0, LootEntry.ofItem(result).matchTool({items: "#farmersdelight:straw_harvesters"}))
 		})
 	}
-	let flower_ids = Block.getTaggedIds("minecraft:small_flowers")
+	// let flower_ids = Block.getTaggedIds("minecraft:small_flowers") // Doesn't work. You know what to do.
+	let flower_ids = [
+		"biomesoplenty:burning_blossom",
+		"biomesoplenty:endbloom",
+		"biomesoplenty:glowflower",
+		"biomesoplenty:lavender",
+		"biomesoplenty:orange_cosmos",
+		"biomesoplenty:pink_daffodil",
+		"biomesoplenty:pink_hibiscus",
+		"biomesoplenty:rose",
+		"biomesoplenty:violet",
+		"biomesoplenty:waterlily",
+		"biomesoplenty:white_lavender",
+		"biomesoplenty:wilted_lily",
+		"biomeswevegone:alpine_bellflower",
+		"biomeswevegone:amaranth",
+		"biomeswevegone:angelica",
+		"biomeswevegone:begonia",
+		"biomeswevegone:bistort",
+		"biomeswevegone:black_rose",
+		"biomeswevegone:blue_sage",
+		"biomeswevegone:california_poppy",
+		"biomeswevegone:crocus",
+		"biomeswevegone:cyan_amaranth",
+		"biomeswevegone:cyan_rose",
+		"biomeswevegone:cyan_tulip",
+		"biomeswevegone:daffodil",
+		"biomeswevegone:fairy_slipper",
+		"biomeswevegone:green_tulip",
+		"biomeswevegone:guzmania",
+		"biomeswevegone:incan_lily",
+		"biomeswevegone:iris",
+		"biomeswevegone:kovan_flower",
+		"biomeswevegone:lazarus_bellflower",
+		"biomeswevegone:lollipop_flower",
+		"biomeswevegone:magenta_amaranth",
+		"biomeswevegone:magenta_tulip",
+		"biomeswevegone:orange_amaranth",
+		"biomeswevegone:orange_daisy",
+		"biomeswevegone:osiria_rose",
+		"biomeswevegone:peach_leather_flower",
+		"biomeswevegone:pink_allium",
+		"biomeswevegone:pink_anemone",
+		"biomeswevegone:pink_daffodil",
+		"biomeswevegone:protea_flower",
+		"biomeswevegone:purple_amaranth",
+		"biomeswevegone:purple_sage",
+		"biomeswevegone:purple_tulip",
+		"biomeswevegone:richea",
+		"biomeswevegone:rose",
+		"biomeswevegone:silver_vase_flower",
+		"biomeswevegone:snowdrops",
+		"biomeswevegone:violet_leather_flower",
+		"biomeswevegone:white_allium",
+		"biomeswevegone:white_anemone",
+		"biomeswevegone:white_sage",
+		"biomeswevegone:winter_cyclamen",
+		"biomeswevegone:winter_rose",
+		"biomeswevegone:winter_scilla",
+		"biomeswevegone:yellow_daffodil",
+		"biomeswevegone:yellow_tulip",
+		"cobblemon:pep_up_flower",
+		"cobblemon:pomohana",
+		// "farmersdelight:wild_beetroots",
+		// "farmersdelight:wild_cabbages",
+		// "farmersdelight:wild_carrots",
+		// "farmersdelight:wild_onions",
+		// "farmersdelight:wild_potatoes",
+		// "farmersdelight:wild_tomatoes",
+		"herbalbrews:hibiscus",
+		"herbalbrews:lavender",
+		"minecraft:allium",
+		"minecraft:azure_bluet",
+		"minecraft:blue_orchid",
+		"minecraft:closed_eyeblossom",
+		"minecraft:cornflower",
+		"minecraft:dandelion",
+		"minecraft:lily_of_the_valley",
+		"minecraft:open_eyeblossom",
+		"minecraft:orange_tulip",
+		"minecraft:oxeye_daisy",
+		"minecraft:pink_tulip",
+		"minecraft:poppy",
+		"minecraft:red_tulip",
+		"minecraft:torchflower",
+		"minecraft:white_tulip",
+		"minecraft:wither_rose",
+		// "minersdelight:wild_cave_carrots",
+		// "mynethersdelight:bullet_pepper",
+		"ribbits:swamp_daisy",
+		// "supplementaries:wild_flax",
+	]
 	for (let id of flower_ids) {
 		// console.log(id)
 		knife_cut(id, "herbalbrews:tea_blossom")

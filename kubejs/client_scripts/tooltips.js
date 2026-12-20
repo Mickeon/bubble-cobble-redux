@@ -135,6 +135,23 @@ ItemEvents.modifyTooltips(event => {
 			event.add(["minecraft:resin_clump"], PLACEABLE_TOOLTIP)
 	}
 
+	add_shift_info(event, "cobblemonraiddens:raid_scanner", [
+		"Right-click to scan your world for nearby raid crystals.",
+	])
+	add_shift_info(event, "cobblemonraiddens:raid_flare", [
+		"Right-click the ground while in a raid",
+		"battle to summon an NPC support.",
+		"NPCs will take up a player slot,",
+		"and only have one life.",
+		"NPCs will only participate in a",
+		"single wave in a raid adventure.",
+	])
+
+	event.modify(Ingredient.of("@herbalbrews").and("#c:drinks").or("herbalbrews:jug").or("herbalbrews:tea_kettle").or("herbalbrews:copper_tea_kettle").or("herbalbrews:cauldron"), text => {
+		text.removeText(Text.translate("tooltip.herbalbrews.canbeplaced"))
+		text.insert(1, PLACEABLE_TOOLTIP)
+	})
+
 	//#region These mostly existed as tests, but they're relatively innocuous.
 	event.modify("minecraft:skeleton_skull", text => {
 		text.dynamic("skeleton_skull")

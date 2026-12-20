@@ -144,8 +144,41 @@ ServerEvents.tags("item", event => {
 	if (Platform.isLoaded("numismatics")) {
 		event.add("more_sounds:plates", "#numismatics:cards", "#numismatics:id_cards", "#numismatics:authorized_cards", "numismatics:banking_guide")
 	}
+	event.add("more_sounds:leather_things",
+		"#arts_and_crafts:paintbrushes",
+		"#handcrafted:sheets",
+		"cobblemon:black_belt",
+		"cobblemon:choice_band",
+		"cobblemon:choice_scarf",
+		"cobblemon:covert_cloak",
+		"cobblemon:destiny_knot",
+		"cobblemon:expert_belt",
+		"cobblemon:focus_band",
+		"cobblemon:focus_sash",
+		"cobblemon:muscle_band",
+		"cobblemon:room_service",
+		"cobblemon:sachet",
+		"cobblemon:silk_scarf",
+		"herbalbrews:top_hat",
+		"herbalbrews:witch_hat",
+		"mega_showdown:ash_cap",
+		"mowziesmobs:geomancer_beads",
+		"mowziesmobs:geomancer_robe",
+		"mowziesmobs:geomancer_belt",
+		"mowziesmobs:geomancer_sandals",
+		"sophisticatedstorage:paintbrush",
+		"supplementaries:quiver",
+		"undergroundworlds:spider_helmet",
+		"undergroundworlds:spider_chestplate",
+		"undergroundworlds:spider_leggings",
+		"undergroundworlds:spider_boots",
+		"undergroundworlds:winter_helmet",
+		"undergroundworlds:winter_chestplate",
+		"undergroundworlds:winter_leggings",
+		"undergroundworlds:winter_boots"
+	)
 
-	// For the Sounds mod, using a single tag is currently considerably more performance-efficient, especially for so many individual item entries.
+	// For the Sounds mod, using a single tag is considerably more performant, especially for so many individual item entries.
 	event.add("bubble_cobble:sounds/sticky_sturdy",
 		"#brewinandchewin:foods/cheese_wedge",
 		"#cobblemon:regional_delicacies",
@@ -282,6 +315,7 @@ ServerEvents.tags("item", event => {
 		"herbalbrews:dried_black_tea",
 		"herbalbrews:dried_green_tea",
 		"herbalbrews:dried_oolong_tea",
+		"herbalbrews:lavender_blossom",  // Better than nothing...
 		"minecraft:baked_potato",
 		"minecraft:dried_kelp",
 		"minecraft:feather", // Better than nothing...

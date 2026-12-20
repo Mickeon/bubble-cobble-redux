@@ -12,7 +12,7 @@ ServerEvents.tags("item", event => {
 		"biomesoplenty:blood_bucket", "biomesoplenty:liquid_null_bucket", // Reported: https://github.com/Glitchfiend/BiomesOPlenty/issues/2440.
 		"sophisticatedcore:xp_bucket", // Reported: http://github.com/P3pp3rF1y/SophisticatedCore/issues/449.
 	)
-	event.add("c:buckets/water", "minersdelight:water_cup")
+	event.add("c:buckets/water", "minersdelight:water_cup") // TODO: Report this???
 	event.add("c:drinks/juice", "biomeswevegone:aloe_vera_juice")
 	event.add("supplementaries:statue_swords", "#minecraft:swords", "#minecraft:spears")
 	event.add("cobblemon:water_stone_ores", "mega_showdown:mega_meteorid_water_ore") // Reported: https://github.com/yajatkaul/CobblemonMegaShowdown/issues/144
@@ -144,6 +144,19 @@ ServerEvents.tags("item", event => {
 		if (Platform.isLoaded("crittersandcompanions")) {
 			event.add("minecraft:nautilus_bucket_food",  "crittersandcompanions:koi_fish_bucket", "crittersandcompanions:sea_bunny_bucket", "crittersandcompanions:dumbo_octopus_bucket")
 		}
+	}
+	if (Platform.isLoaded("fieldguide")) {
+		event.add("fieldguide:blacklisted",
+			"create_bic_bit:raw_bitterballen", "create_bic_bit:raw_cheese_souffle", "create_bic_bit:raw_churros", "create_bic_bit:raw_eggball", "create_bic_bit:raw_fries", "create_bic_bit:raw_frikandel", "create_bic_bit:raw_herring", "create_bic_bit:raw_kroket",
+			"create_deepfried:raw_arancini", "create_deepfried:raw_chicken_nuggets", "create_deepfried:raw_corn_dog", "create_deepfried:raw_donut", "create_deepfried:raw_onion_rings", "create_deepfried:raw_panzerotto", "create_deepfried:raw_springroll", "create_deepfried:raw_tempura",
+			"farmersdelight:bacon", "farmersdelight:cabbage_leaf", "farmersdelight:chicken_cuts", "farmersdelight:cod_slice", "farmersdelight:minced_beef", "farmersdelight:mutton_chops", "farmersdelight:pie_crust", "farmersdelight:raw_pasta", "farmersdelight:salmon_slice", "farmersdelight:wheat_dough",
+			"herbalbrews:coffee_beans", "herbalbrews:dried_black_tea", "herbalbrews:dried_green_tea", "herbalbrews:dried_oolong_tea", "herbalbrews:rooibos_leaf", "herbalbrews:tea_blossom", "herbalbrews:yerba_mate_leaf",
+			"minecraft:beef", "minecraft:chicken", "minecraft:cod", "minecraft:mutton", "minecraft:porkchop", "minecraft:rabbit", "minecraft:salmon",
+			"minersdelight:arthropod", "minersdelight:bat_wing", "minersdelight:tentacles",
+			"mynethersdelight:ghast_dough", "mynethersdelight:ghast_sourdough", "mynethersdelight:ghasta", "mynethersdelight:hoglin_loin", "mynethersdelight:hoglin_sausage",
+			"quark:crab_leg",
+			"relics:raw_meatball",
+		)
 	}
 })
 

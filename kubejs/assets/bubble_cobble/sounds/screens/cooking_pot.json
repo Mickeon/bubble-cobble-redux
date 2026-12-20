@@ -1,11 +1,11 @@
 {
-  "__comment": "minecraft:cooking_pot is actually Cobblemon's Campfire Pot",
+  "__comment": "minecraft:cooking_pot is actually Cobblemon's Campfire Pot.",
   "keys": [
     "farmersdelight:cooking_pot",
     "minersdelight:copper_pot",
     "minecraft:cooking_pot_menu"
   ],
-  "soundEvent": "cobblemon:block.campfire_pot.retrieve",
+  "soundEvent": "bubble_cobble:ui.open.cooking_pot",
   "volume": 0.75,
-  "pitch": 0.75
+  "pitch": 1.0
 }

@@ -2,7 +2,7 @@
   "keys": [
     "herbalbrews:tea_kettle_gui_handler"
   ],
-  "soundEvent": "farmersdelight:item.skillet.attack.weak",
+  "soundEvent": "minecraft:block.copper_bulb.place",
   "volume": 0.5,
-  "pitch": 0.9
+  "pitch": 1.25
 }

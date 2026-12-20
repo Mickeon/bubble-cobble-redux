@@ -1,0 +1,73 @@
+{
+  "selectedFont": "retro_default",
+  "indicatorsToShow": 2,
+  "maxNumberOfIndicators": 20,
+  "criticalEnabled": 1,
+  "showSelfDamage": false,
+  "showSelfHealing": false,
+  "baseTransparency": 100,
+  "healingEnabled": true,
+  "criticalHealsEnabled": false,
+  "indicatorsMaxSpawnDistance": 20,
+  "numberSeparation": -3,
+  "numberScale": 1.5,
+  "numberDuration": 14,
+  "colorStyle": 1,
+  "damageThresholds": [
+    5,
+    10,
+    15
+  ],
+  "damageColors": [
+    13303798,
+    15728541,
+    16558336,
+    9961472,
+    16777215
+  ],
+  "healingThresholds": [
+    3,
+    10
+  ],
+  "healingColors": [
+    -12080525,
+    -15546354,
+    -9175114,
+    16777215,
+    16777215
+  ],
+  "scaleBasedOnDamage": true,
+  "animationShake": true,
+  "shakeIntensity": 10.0,
+  "shakeDuration": 9,
+  "animationPopIn": true,
+  "PopInDuration": 3,
+  "animationFadeOut": true,
+  "fadeoutDuration": 12,
+  "flickerDuration": 15,
+  "flickerFrequency": 0.8,
+  "flickerIntensity": 0.7,
+  "animationScalePulse": true,
+  "scalePulseDuration": 6,
+  "scalePulseFactor": 0.09649123,
+  "scaleByDistance": false,
+  "scaleByDistanceFactor": 0.5,
+  "scaleByDistanceThreshold": 8,
+  "opacityByDistance": true,
+  "opacityByDistanceLimit": 32,
+  "opacityByDistanceThreshold": 8,
+  "inGameConfigEnabled": false,
+  "minDamageThresholdSlider": 0,
+  "maxDamageThresholdSlider": 50,
+  "minHealingThresholdSlider": 0,
+  "maxHealingThresholdSlider": 20,
+  "maxDurationSlider": 100,
+  "minScaleSlider": 0.5,
+  "maxScaleSlider": 2.0,
+  "enableShowingSmallHealAmounts": false,
+  "debugMode": false,
+  "enableBlacklist": true,
+  "blacklistedEntities": [
+    "cobblemon:pokemon"
+  ]
+}

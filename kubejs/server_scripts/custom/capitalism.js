@@ -12,6 +12,7 @@ ServerEvents.tags("block", event => {
 	// FIXME: This makes Flowering Azalea and Azalea Leaves non-renewable.
 	event.add("bubble_cobble:cannot_bonemeal",
 		"#cobblemon:plants",
+		"#farmersdelight:wild_crops",
 		"#minecraft:crops",
 		"#minecraft:saplings",
 		"#mynethersdelight:powdery_cane",
