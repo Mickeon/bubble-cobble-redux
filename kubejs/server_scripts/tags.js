@@ -515,18 +515,7 @@ ServerEvents.tags("worldgen/biome", event => {
 	event.add("nova_structures:collections/taiga", "#minecraft:is_taiga")
 	event.add("nova_structures:collections/snowy_plains", "#c:is_snowy_plains") // TODO: Report this? Accidentally includes non-existent "c:snowy_plains". Doesn't change anything for us.
 
-	// TODO: Fill Awesome Dungeon's tags. They're really brief and don't encompass anything.
 	// Inferring by where else they're usually in.
-	event.add("awesomedungeon:has_structure/abandoned_oak_palace_biomes", "biomesoplenty:prairie", "biomesoplenty:grassland", "biomeswevegone:prairie")
-	event.add("awesomedungeon:has_structure/better_default_jungle_temple_biomes", "biomesoplenty:fungal_jungle")
-	event.add("awesomedungeon:has_structure/jungle_giant_tree_biomes", "biomesoplenty:fungal_jungle", "biomeswevegone:fragment_jungle")
-	event.add("awesomedungeon:has_structure/swamp_big_temple_biomes", "#c:is_swamp")
-	event.add("awesomedungeon:has_structure/the_ztower_biomes", "#c:is_spooky")
-	event.add("awesomedungeon:has_structure/witch_castle_biomes", "#c:is_spooky", "biomeswevegone:maple_taiga")
-
-	event.add("awesomedungeonocean:has_structure/frigate_large_biomes", "biomeswevegone:dead_sea", "biomeswevegone:lush_stacks") // They're hot like Warm Ocean.
-	event.add("awesomedungeonocean:has_structure/ocean_warn_temple_biomes", "biomeswevegone:dead_sea", "biomeswevegone:lush_stacks") // They're is hot like Warm Ocean.
-
 	event.add("supplementaries:has_basalt_ash", "biomesoplenty:volcanic_plains", "biomesoplenty:volcano")
 
 	// Potentially worth reporting some of these?
@@ -568,12 +557,11 @@ ServerEvents.tags("worldgen/structure", event => {
 	// For advancement.
 	event.add("bubble_cobble:ships",
 		"supplementaries:galleon",
-		"awesomedungeonocean:frigate_medium",
-		"awesomedungeonocean:frigate_large",
+		"mvs:small_ship",
 	)
 
 	// More integration. The usual.
-	event.add("amendments:add_potion_cauldron", "#nova_structures:witch_villa", "awesomedungeon:witch_castle")
+	event.add("amendments:add_potion_cauldron", "#nova_structures:witch_villa")
 	event.add("supplementaries:road_sign_destinations",
 		"#biomeswevegone:prairie_houses",
 		"ribbits:ribbit_village",

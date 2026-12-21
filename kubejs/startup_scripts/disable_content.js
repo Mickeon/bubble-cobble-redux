@@ -8,7 +8,6 @@ let $BuildCreativeModeTabContentsEvent = Java.loadClass("net.neoforged.neoforge.
 /** @type {Array<RegistryTypes.Item>} */
 const DISABLED_ITEMS = [
 	// Unused.
-	/^libraryferret/,
 	"urban_decor:sewing_needle",
 
 	// In favour of Brewin' and Chewin's cheese.
