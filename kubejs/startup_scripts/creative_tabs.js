@@ -333,7 +333,7 @@ StartupEvents.modifyCreativeTab("minecraft:building_blocks", event => {
 }
 
 if (Platform.isLoaded("idas")) {
-remove_and_merge_into_tab("idas:idas_tab", "minecraft:tools_and_utilities", [
+remove_and_merge_into_tab("idas:main", "minecraft:tools_and_utilities", [
 	"idas:disc_fragment_slither",
 	"idas:music_disc_slither",
 	"idas:music_disc_calidum",

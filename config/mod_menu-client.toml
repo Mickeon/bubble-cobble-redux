@@ -162,6 +162,7 @@ mod_parents = [
 	"chalk=chalk_chars",
 	"!dummmmmmy=moonlight",
 	"!quark=biolith, quark_ponders, zeta",
+	"!idas=integrated_api",
 ]
 
 [main]

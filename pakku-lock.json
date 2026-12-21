@@ -84,6 +84,43 @@
             ]
         },
         {
+            "pakku_id": "FaCG4U0l9oal8iAO",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "idas"
+            },
+            "name": {
+                "modrinth": " Integrated Dungeons and Structures"
+            },
+            "id": {
+                "modrinth": "Z8OZShAU"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "idas-1.14.0+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Z8OZShAU/versions/AIc4TkZo/idas-1.14.0+1.21.1-neoforge.jar",
+                    "id": "AIc4TkZo",
+                    "parent_id": "Z8OZShAU",
+                    "hashes": {
+                        "sha512": "140b1050b08938a2edf6fdd47d592b457cd9acce26ee2b2f69ee84bfb316caeab696f85c504e414f5187d42bed6e506e9e9253dc27c17df052c4e6730163def6",
+                        "sha1": "381a8d568a7b0fe9567c8be0c7aac5ce3be21d3a"
+                    },
+                    "required_dependencies": [],
+                    "size": 14506561,
+                    "date_published": "2026-11-25T03:01:05.971681Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "HBkHqNiGVX3LOrEY",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",
@@ -5325,6 +5362,43 @@
                     ],
                     "size": 5562421,
                     "date_published": "2026-12-04T20:48:31.297999Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "J8zFVS43bSFN7B8g",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "integrated-api"
+            },
+            "name": {
+                "modrinth": "Integrated API"
+            },
+            "id": {
+                "modrinth": "V6fKbpBN"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/V6fKbpBN/versions/wXucvJM3/integrated_api-neoforge-1.21.1-1.10.1.jar",
+                    "id": "wXucvJM3",
+                    "parent_id": "V6fKbpBN",
+                    "hashes": {
+                        "sha512": "12592aa6048ca00dad61fe5869e6c1ca8e73df90cc4682f9dadf73b63bdda12c1d4fb804065f5af952b0457c95b755fdd8963f20c0e489f835b7076f07cc50d4",
+                        "sha1": "01880bf21699d2286ca83543e743a899116af132"
+                    },
+                    "required_dependencies": [],
+                    "size": 504189,
+                    "date_published": "2026-12-05T00:27:26.822331Z"
                 }
             ]
         },
