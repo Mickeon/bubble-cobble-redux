@@ -28,6 +28,7 @@ ServerEvents.tags("block", event => {
 		"minecraft:bamboo_sapling",
 		"minecraft:cocoa",
 		"minecraft:sweet_berry_bush",
+		"supplementaries:wild_flax",
 		"undergroundworlds:jungle_vines",
 		"undergroundworlds:jungle_vines_plant",
 	)
@@ -95,16 +96,34 @@ BlockEvents.blockEntityTick("bubble_cobble:shipping_bin", event => {
 	play_sound_globally(event.level, event.block.pos.center, "bubble_cobble:block.shipping_bin.sell", "blocks")
 })
 
-//#region Anhilate Bone Meal's functionality for the most part.
+//#region Anhilate Bone Meal's functionality for the most part, but allow manually duplicating small flowers.
 const $DispenserBlock = Java.loadClass("net.minecraft.world.level.block.DispenserBlock");
 $DispenserBlock.registerBehavior(Items.BONE_MEAL, new Java.loadClass("net.minecraft.core.dispenser.DefaultDispenseItemBehavior")());
 
 BlockEvents.rightClicked(event => {
-	if (event.item.item != Items.BONE_MEAL || !event.block.hasTag("bubble_cobble:cannot_bonemeal") || event.player.isCreative()) {
+	if (event.item.item != Items.BONE_MEAL) {
 		return
 	}
-	event.player.playNotifySound("bubble_cobble:ui.buzz", "players", 0.5, 1.0)
-	event.cancel()
+	if (event.block.hasTag("bubble_cobble:cannot_bonemeal") && !event.player.isCreative()) {
+		event.player.playNotifySound("bubble_cobble:ui.buzz", "players", 0.5, 1.0)
+		event.cancel()
+		return
+	}
+	// FIXME: Some flowers are doubly doubled because they already have an interaction with Bone Meal:
+	// "ribbits:swamp_daisy",
+	if (event.block.hasTag("minecraft:small_flowers")) {
+		event.item.consume(1, event.player)
+		event.block.popItemFromFace(event.block.item, "up")
+		event.player.swing(event.hand, true)
+		event.level.levelEvent(1505, event.block, 15) // PARTICLES_AND_SOUND_PLANT_GROWTH
+	}
 })
+
+// BlockEvents.randomTick("farmersdelight:rich_soil", event => {
+// 	let level_block_above = event.block.getUp()
+// 	if (level_block_above.hasTag("minecraft:small_flowers")) {
+// 		event.block.popItemFromFace(level_block_above.item, "up")
+// 	}
+// })
 
 //#endregion
