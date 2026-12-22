@@ -7,9 +7,19 @@
   },
   "frequency": {
     "universal_multiplier": 1.0,
-    "per_mod": {},
-    "per_structure": {}
+    "per_mod": {
+      "mvs": 0.64
+    },
+    "per_structure": {
+      "mvs:cathedral": 0.25,
+      "mvs:duck": 2.0,
+      "mvs:wheat_grain_bin": 0.6,
+      "mvs:wooden_wheat_farm": 0.6
+    }
   },
   "disabled_structures": [],
-  "hidden_buttons": []
+  "hidden_buttons": [
+    "discord",
+    "kofi"
+  ]
 }

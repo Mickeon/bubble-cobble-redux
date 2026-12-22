@@ -88,6 +88,8 @@
   },
   "server_structures_set": {
     "mods": [
+      "idas",
+      "integrated_api",
       "mr_dungeons_andtaverns",
       "mr_dungeons_andtavernsjungletemplereplacement",
       "mr_dungeons_andtavernsoceanmonumentreplacement",

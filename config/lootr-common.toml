@@ -15,7 +15,7 @@
 	#lootr will automatically log all unresolved tables (i.e., for containers that have a loot table associated with them but, for whatever reason, the lookup for this table returns empty). setting this option to true additionally informs players when they open containers.
 	report_unresolved_tables = false
 	#disregard chests and chunks that are outside of the world border; enable this option if you are using a world border and are suffering consistent TPS issues; if you change the world border, you will need to restart your client
-	check_world_border = false
+	check_world_border = true
 	#checks structure pieces as well as structure starts when determining if a structure contains a position, more accurate but may cause lag (default true)
 	perform_piecewise_check = true
 	#whether or not to output a warning to the log when a suitable block entity has no loot table and is skipped during conversion
@@ -42,14 +42,14 @@
 	dimension_blacklist = []
 	#list of dimensions by modid that loot chests should not be replaced in (default: blank, allowing all modids, format e.g., ["minecraft
 	#othermod"])
-	modid_dimension_blacklist = []
+	modid_dimension_blacklist = ["cobblemonraiddens", "resource_world"]
 	#list of dimensions by modid that loot chest should be replaced in (default: blank, allowing all modids, format e.g., ["minecraft
 	#othermod"])
-	modid_dimension_whitelist = ["resource_world"]
+	modid_dimension_whitelist = []
 	#list of loot tables which shouldn't be converted (in the format of ["modid:loot_table", "othermodid:other_loot_table"])
 	loot_table_blacklist = []
 	#list of modids whose loot tables shouldn't be converted (in the format of ["modid", "other_modid"])
-	loot_modid_blacklist = []
+	loot_modid_blacklist = ["ribbits", "artifacts", "undergroundworlds"]
 	#list of loot tables which will forcefully be converted even if they are included in the loot table blacklist or the problematic loot tables (format: see loot_table_blacklist)
 	loot_table_forced_whitelist = []
 
@@ -91,11 +91,11 @@
 	#how long (in ticks) a decaying loot containers should take to decay (default 5 minutes = 5 * 60 * 20)
 	# Default: 6000
 	# Range: > 0
-	decay_value = 6000
+	decay_value = 72000
 	#list of loot tables which will decay (default blank, meaning no chests decay, in the format of (in the format of ["modid:loot_table", "othermodid:other_loot_table"])
 	decay_loot_tables = []
 	#list of mod IDs whose loot tables will decay (default blank, meaning no chests decay, in the format ["modid", "othermodid"])
-	decay_modids = []
+	decay_modids = ["mns", "mvs", "mss", "repurposed_structure", "snowyspirit", "nova_structures", "biomeswevegone"]
 	#list of dimensions where loot chests should automatically decay (default: blank, e.g., ["minecraft:the_nether", "minecraft:the_end"])
 	decay_dimensions = []
 	#when true, decayed containers will be replaced with their equivalent vanilla block instead of being removed
@@ -128,6 +128,6 @@
 
 [team]
 	#if true, instead of providing individual loot per player, loot will be assigned based on teams. by default, the entity's scoreboard team will be used. if the player is not in a team, their own uuid will be used instead. [default: false]
-	team_loot = false
+	team_loot = true
 	#the team resolver to use. by default, this is the standard minecraft scoreboard system. anyone not assigned to a scoreboard team will instead be considered in a team of just themselves. this value only needs to be set when using multiple team-based add-ons that provide teams with the same priority and you wish to specify which one you want to use. if blank or empty or the team resolver cannot be found, it will default to 'lootr:default' [default: blank]
 	pinned_team_resolver = ""

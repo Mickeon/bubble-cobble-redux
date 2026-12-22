@@ -53,24 +53,56 @@
       "factor": 0.25
     },
     {
+      "structure": "minecraft:mineshafts",
+      "factor": 1.0
+    },
+    {
       "structure": "mega_showdown:megaroid",
       "factor": 0.5
     },
     {
-      "structure": "mowziesmobs:umvuthana_grove",
+      "structure": "mowziesmobs:umvuthana_groves",
       "factor": 1
     },
     {
-      "structure": "mowziesmobs:frostmaw_spawn",
+      "structure": "mowziesmobs:monasteries",
+      "factor": 1
+    },
+    {
+      "structure": "mowziesmobs:frostmaw_spawns",
+      "factor": 1
+    },
+    {
+      "structure": "mowziesmobs:wrought_chambers",
       "factor": 1
     },
     {
       "structure": "repurposed_structures:mansions_overworld",
-      "factor": 0.75
+      "factor": 1.0
     },
     {
       "structure": "repurposed_structures:mansions_mangrove",
-      "factor": 0.75
+      "factor": 1.0
+    },
+    {
+      "structure": "nova_structures:taverns",
+      "factor": 3
+    },
+    {
+      "structure": "nova_structures:villages_birch",
+      "factor": 3
+    },
+    {
+      "structure": "nova_structures:villages_jungle",
+      "factor": 3
+    },
+    {
+      "structure": "nova_structures:villages_swamp",
+      "factor": 2
+    },
+    {
+      "structure": "nova_structures:underground_house",
+      "factor": 2
     }
   ]
 }

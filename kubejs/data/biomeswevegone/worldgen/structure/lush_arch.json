@@ -1,0 +1,318 @@
+{
+	"__comment": "Make them generate with Shale (Quark), Veridium, Pietraforte, Biomes We've Gone's own Mossy Stone. Made them overall much less thick. Rarely generate ores on the sides.",
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "quark"
+		}
+	],
+	"type": "biomeswevegone:arch",
+	"biomes": "#biomeswevegone:lush_arch",
+	"config": {
+		"arch_generator": {
+			"blending_function_picker": [
+				{
+					"data": {
+						"type": "corgilib:ease_out_cubic"
+					},
+					"weight": 1
+				},
+				{
+					"data": {
+						"type": "corgilib:ease_in_circ",
+						"exponent": 2.0
+					},
+					"weight": 1
+				},
+				{
+					"data": {
+						"type": "corgilib:ease_out_quint"
+					},
+					"weight": 1
+				},
+				{
+					"data": {
+						"type": "corgilib:ease_out_elastic",
+						"intensity": 10.0
+					},
+					"weight": 1
+				},
+				{
+					"data": {
+						"type": "corgilib:ease_out_bounce"
+					},
+					"weight": 1
+				}
+			],
+			"generation_configs": [
+				{
+					"data": {
+						"noise_frequency": {
+							"type": "minecraft:uniform",
+							"max_exclusive": 0.075,
+							"min_inclusive": 0.05
+						},
+						"thickness": {
+							"type": "minecraft:uniform",
+							"max_inclusive": 22,
+							"min_inclusive": 10
+						}
+					},
+					"weight": 1
+				}
+			],
+			"xyz_step_distance": 8,
+			"xz_step_distance": 8
+		},
+		"block_placement": [
+			{
+				"blockStateProvider": {
+					"type": "minecraft:noise_threshold_provider",
+					"seed": 12345,
+					"noise": {
+						"firstOctave": -8,
+						"amplitudes": [
+							1,
+							1,
+							1,
+							1
+						]
+					},
+					"scale": 3.5,
+					"threshold": 0.32,
+					"high_chance": 0.9,
+					"default_state": {
+						"Name": "create:asurine"
+					},
+					"low_states": [
+						{
+							"Name": "minecraft:stone"
+						}
+					],
+					"high_states": [
+						{
+							"Name": "quark:shale"
+						}
+					]
+				},
+				"check": {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+						"minecraft:air",
+						"minecraft:water"
+					]
+				}
+			},
+			{
+				"blockStateProvider": {
+					"type": "minecraft:weighted_state_provider",
+					"entries": [
+						{
+							"data": {
+								"Name": "minecraft:moss_block"
+							},
+							"weight": 10
+						},
+						{
+							"data": {
+								"Name": "minecraft:mossy_cobblestone"
+							},
+							"weight": 5
+						},
+						{
+							"data": {
+								"Name": "biomeswevegone:mossy_stone"
+							},
+							"weight": 5
+						},
+						{
+							"data": {
+								"Name": "arts_and_crafts:verdant_pietraforte"
+							},
+							"weight": 5
+						},
+						{
+							"data": {
+								"Name": "create:zinc_ore"
+							},
+							"weight": 1
+						}
+					]
+				},
+				"check": {
+					"type": "minecraft:all_of",
+					"predicates": [
+						{
+							"type": "biomeswevegone:random_chance",
+							"chance": 0.4
+						},
+						{
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+								"minecraft:stone"
+							]
+						},
+						{
+							"type": "minecraft:any_of",
+							"predicates": [
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										-1,
+										0
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										1,
+										0
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										0,
+										-1
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										0,
+										1
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										-1,
+										0,
+										0
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										1,
+										0,
+										0
+									]
+								}
+							]
+						}
+					]
+				}
+			},
+			{
+				"blockStateProvider": {
+					"type": "minecraft:weighted_state_provider",
+					"entries": [
+						{
+							"data": {
+								"Name": "minecraft:emerald_ore"
+							},
+							"weight": 1
+						},
+						{
+							"data": {
+								"Name": "cobblemon:leaf_stone_ore"
+							},
+							"weight": 1
+						},
+						{
+							"data": {
+								"Name": "cobblemon:shiny_stone_ore"
+							},
+							"weight": 1
+						}
+					]
+				},
+				"check": {
+					"type": "minecraft:all_of",
+					"predicates": [
+						{
+							"type": "biomeswevegone:random_chance",
+							"chance": 0.0025
+						},
+						{
+							"type": "minecraft:not",
+							"predicate": {
+								"type": "minecraft:matching_blocks",
+								"blocks": "#minecraft:air",
+								"offset": [
+									0,
+									1,
+									0
+								]
+							}
+						},
+						{
+							"type": "minecraft:any_of",
+							"predicates": [
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										0,
+										-1
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										0,
+										0,
+										1
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										-1,
+										0,
+										0
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": "#minecraft:air",
+									"offset": [
+										1,
+										0,
+										0
+									]
+								}
+							]
+						}
+					]
+				}
+			}
+		],
+		"height": {
+			"type": "minecraft:uniform",
+			"max_inclusive": 150,
+			"min_inclusive": 50
+		},
+		"length": {
+			"type": "minecraft:uniform",
+			"max_inclusive": 200,
+			"min_inclusive": 64
+		}
+	},
+	"spawn_overrides": {},
+	"step": "raw_generation"
+}

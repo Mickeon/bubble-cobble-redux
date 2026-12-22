@@ -771,7 +771,7 @@
 	#(Ashen Trees)
 	"Ancient Wood" = true
 	"Azalea Wood" = true
-	"Big Stone Clusters" = false
+	"Big Stone Clusters" = true
 	#(Trumpet Trees)
 	"Blossom Trees" = true
 	"Cherry Grove Water Petals" = true
@@ -820,7 +820,7 @@
 		"Generate Hints" = true
 
 		[world.big_stone_clusters.calcite]
-			Enabled = true
+			Enabled = false
 			#Allowed values: [0,)
 			Rarity = 4
 			"Min Y Level" = 20
@@ -849,7 +849,7 @@
 					"Is Blacklist" = true
 
 		[world.big_stone_clusters.limestone]
-			Enabled = true
+			Enabled = false
 			#Allowed values: [0,)
 			Rarity = 4
 			"Min Y Level" = 20
@@ -880,13 +880,13 @@
 		[world.big_stone_clusters.jasper]
 			Enabled = true
 			#Allowed values: [0,)
-			Rarity = 4
-			"Min Y Level" = 20
-			"Max Y Level" = 80
+			Rarity = 3
+			"Min Y Level" = 128
+			"Max Y Level" = 312
 			#Allowed values: [0,)
-			"Horizontal Size" = 14
+			"Horizontal Size" = 12
 			#Allowed values: [0,)
-			"Vertical Size" = 14
+			"Vertical Size" = 12
 			#Allowed values: [0,)
 			"Horizontal Variation" = 9
 			#Allowed values: [0,)
@@ -898,7 +898,7 @@
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.jasper.biomes.tags]
-					"Biome Tags" = ["minecraft:is_badlands", "c:is_sandy"]
+					"Biome Tags" = ["minecraft:is_badlands", "c:is_sandy", "biomeswevegone:dripstone_arch"]
 					"Is Blacklist" = false
 
 				#Biome names this should spawn in. Must match both this and 'types' to spawn.
@@ -909,13 +909,13 @@
 		[world.big_stone_clusters.shale]
 			Enabled = true
 			#Allowed values: [0,)
-			Rarity = 4
-			"Min Y Level" = 20
-			"Max Y Level" = 80
+			Rarity = 3
+			"Min Y Level" = 128
+			"Max Y Level" = 312
 			#Allowed values: [0,)
-			"Horizontal Size" = 14
+			"Horizontal Size" = 12
 			#Allowed values: [0,)
-			"Vertical Size" = 14
+			"Vertical Size" = 12
 			#Allowed values: [0,)
 			"Horizontal Variation" = 9
 			#Allowed values: [0,)
@@ -927,7 +927,7 @@
 
 				#Biome tags for which this should spawn in. Must match both this and 'biomes' to spawn.
 				[world.big_stone_clusters.shale.biomes.tags]
-					"Biome Tags" = ["c:is_snowy", "c:is_cold/overworld"]
+					"Biome Tags" = ["c:is_snowy", "c:is_cold/overworld", "biomeswevegone:lush_arch"]
 					"Is Blacklist" = false
 
 				#Biome names this should spawn in. Must match both this and 'types' to spawn.
@@ -1101,11 +1101,11 @@
 
 	[world.corundum]
 		#Allowed values: [0,1]
-		"Crystal Chance" = 0.16
+		"Crystal Chance" = 0.08
 		#Allowed values: [0,1]
-		"Crystal Cluster Chance" = 0.2
+		"Crystal Cluster Chance" = 0.1
 		#Allowed values: [0,1]
-		"Crystal Cluster On Sides Chance" = 0.6
+		"Crystal Cluster On Sides Chance" = 0.3
 		#Allowed values: [0,1]
 		"Double Crystal Chance" = 0.2
 		#The chance that a crystal can grow, this is on average 1 in X world ticks, set to a higher value to make them grow slower. Minimum is 1, for every tick. Set to 0 to disable growth.
@@ -1115,7 +1115,7 @@
 
 		[world.corundum.generation_settings]
 			#Allowed values: [0,)
-			Rarity = 400
+			Rarity = 200
 			"Min Y Level" = 0
 			"Max Y Level" = 64
 			#Allowed values: [0,)
@@ -1200,8 +1200,8 @@
 
 	[world.new_stone_types]
 		"Enable Limestone" = false
-		"Enable Jasper" = false
-		"Enable Shale" = false
+		"Enable Jasper" = true
+		"Enable Shale" = true
 		"Enable Myalite" = true
 		"Add New Stones To Mason Trades" = true
 
@@ -1244,7 +1244,7 @@
 				"Cluster Size" = 64
 				#Can be a positive integer or a fractional value betweeen 0 and 1. If integer, it spawns that many clusters. If fractional, it has that chance to spawn a single cluster. Set exactly zero to not spawn at all.
 				#Allowed values: [0,)
-				"Cluster Count" = 2.0
+				"Cluster Count" = 0.0
 
 			[world.new_stone_types.jasper.oregen_upper]
 				#Allowed values: [-64,320]
@@ -1255,7 +1255,7 @@
 				"Cluster Size" = 64
 				#Can be a positive integer or a fractional value betweeen 0 and 1. If integer, it spawns that many clusters. If fractional, it has that chance to spawn a single cluster. Set exactly zero to not spawn at all.
 				#Allowed values: [0,)
-				"Cluster Count" = 0.1666666
+				"Cluster Count" = 0.0
 
 			[world.new_stone_types.shale.dimensions]
 				"Is Blacklist" = false
@@ -1270,7 +1270,7 @@
 				"Cluster Size" = 64
 				#Can be a positive integer or a fractional value betweeen 0 and 1. If integer, it spawns that many clusters. If fractional, it has that chance to spawn a single cluster. Set exactly zero to not spawn at all.
 				#Allowed values: [0,)
-				"Cluster Count" = 2.0
+				"Cluster Count" = 0.0
 
 			[world.new_stone_types.shale.oregen_upper]
 				#Allowed values: [-64,320]
@@ -1281,7 +1281,7 @@
 				"Cluster Size" = 64
 				#Can be a positive integer or a fractional value betweeen 0 and 1. If integer, it spawns that many clusters. If fractional, it has that chance to spawn a single cluster. Set exactly zero to not spawn at all.
 				#Allowed values: [0,)
-				"Cluster Count" = 0.1666666
+				"Cluster Count" = 0.0
 
 			[world.new_stone_types.myalite.dimensions]
 				"Is Blacklist" = false
@@ -1334,7 +1334,7 @@
 
 				#Biome names this should spawn in. Must match both this and 'types' to spawn.
 				[world.permafrost.generation_settings.biomes.biomes]
-					Biomes = ["minecraft:frozen_peaks"]
+					Biomes = ["minecraft:frozen_peaks", "biomeswevegone:howling_peaks"]
 					"Is Blacklist" = false
 
 	[world.spiral_spires]

@@ -83,3 +83,27 @@ ServerEvents.tags("worldgen/biome", event => {
 		event.add("quark:has_lower_fallen_tree_density", "#minecraft:spawns_fallen_spruce_trees_rarely")
 	}
 })
+
+ServerEvents.tags("worldgen/structure", event => {
+	event.add("quark:acacia_chest_structures", "mss:desert_pyramid", "mvs:beach_bar")
+	event.add("quark:ancient_chest_structures", "mvs:deepslate_house", "mvs:diorite_and_deepslate_house", "mvs:large_floating_island")
+	event.add("quark:azalea_chest_structures", "mvs:azelea_house", "mvs:flower_hole", "mvs:lamp_chest")
+	event.add("quark:birch_chest_structures", "mss:birch_river")
+	event.add("quark:crimson_chest_structures", /^mns/, "mss:nether_portal", "mss:volcano")
+	event.add("quark:dark_oak_chest_structures", "mvs:small_pillager_tower", "mvs:tall_house")
+	event.add("quark:jungle_chest_structures", "mss:jungle", "mss:palm_island")
+	event.add("quark:mangrove_chest_structures", "mss:mangrove")
+	event.add("quark:nether_brick_chest_structures", /^mns/)
+	event.add("quark:oak_chest_structures",
+		"#biomeswevegone:prairie_houses",
+		"mss:castle_tower", "mss:castle_ruin", "mss:diorite_house", "mss:small_oak_house", "mss:small_tower", "mss:white_house", "mss:small_deepslate_house",
+		"mvs:cartographer_tower", "mvs:house", "mvs:shed",
+		"ribbits:ribbit_village"
+	)
+	event.add("quark:prismarine_chest_structures", "mvs:ocean_tower", "mvs:prismarine_house_1", "mvs:prismarine_house_2")
+	event.add("quark:spruce_chest_structures",
+		"mss:calcite_house", "mss:frozen_pond", "mss:spruce_huts", "mss:taiga", "mvs:campsite",
+		"mvs:large_cart_1", "mvs:large_cart_2", "mvs:medium_igloo_1", "mvs:medium_igloo_2", "mvs:pile", "mvs:small_ruin"
+	)
+	event.add("quark:warped_chest_structures", /^mns/, "mvs:large_warped_tower", "mvs:warped_house")
+})

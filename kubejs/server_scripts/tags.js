@@ -485,18 +485,20 @@ ServerEvents.tags("worldgen/biome", event => {
 // 	event.add("kubejs:is_regular_forest", "minecraft:forest", "biomesoplenty:cherry_blossom_grove", "biomesoplenty:orchard", "biomesoplenty:seasonal_forest", "biomesoplenty:woodland", "old_growth_woodland") // Akin to "#repurposed_structures:collections/regular_forests".
 
 	// Reported: https://gitlab.com/cable-mc/cobblemon/-/issues/1790
-	event.add("cobblemon:is_forest", "biomesoplenty:jacaranda_glade", "biomesoplenty:aspen_glade")
-	event.add("cobblemon:is_floral", "biomesoplenty:jacaranda_glade")
 	event.add("cobblemon:is_cold", "biomesoplenty:aspen_glade")
-	event.add("cobblemon:is_plains", "biomesoplenty:overgrown_greens")
+	event.add("cobblemon:is_floral", "biomesoplenty:jacaranda_glade")
+	event.add("cobblemon:is_forest", "biomesoplenty:jacaranda_glade", "biomesoplenty:aspen_glade")
+	event.add("cobblemon:is_lush", "biomeswevegone:lush_stacks") // Not in the common tag because it's still an ocean, I don't want funny structures generation.
 	event.add("cobblemon:is_magical", "biomesoplenty:aspen_glade")
+	event.add("cobblemon:is_plains", "biomesoplenty:overgrown_greens")
 
 	event.add("cobblemon:is_cherry_blossom", "biomesoplenty:snowblossom_grove")
 	event.add("cobblemon:nether/is_forest", "#c:is_nether_forest")
+	event.add("cobblemon:has_block/flowering_azalea_leaves", "biomeswevegone:lush_stacks")
 
+	event.add("c:is_dead", "biomeswevegone:pale_bog")
 	event.add("c:is_floral", "biomesoplenty:lavender_field", "biomesoplenty:orchard", "biomesoplenty:lush_savanna")
 	event.add("c:is_spooky", "biomeswevegone:pale_bog")
-	event.add("c:is_dead", "biomeswevegone:pale_bog")
 
 	event.add("mss:has_structure/cherry_biomes", "biomesoplenty:snowblossom_grove")
 	event.add("mvs:primary_wood_type/cherry", "biomesoplenty:snowblossom_grove")
@@ -508,19 +510,31 @@ ServerEvents.tags("worldgen/biome", event => {
 	event.add("repurposed_structures:collections/caves", "#c:is_cave") // TODO: Report this. Possible typo. The tag contains #c:is_caves on its own.
 	event.add("repurposed_structures:collections/taigas", "#biomeswevegone:taiga") // Maybe not using minecraft:is_taiga is intentional, as it's too encompassing?
 
-	event.add("nova_structures:collections/cherry_forests", "biomesoplenty:snowblossom_grove")
+	// There's got to be a bunch of biomes to fill here...
+	event.add("nova_structures:collections/birch_forests", "#c:is_birch_forest")
 	event.add("nova_structures:collections/caves", "#c:is_cave") // TODO: Report this?
+	event.add("nova_structures:collections/cherry_forests", "biomesoplenty:snowblossom_grove")
 	event.add("nova_structures:collections/floral", "#c:is_floral") // TODO: Report this?
+	event.add("nova_structures:collections/giant_taigas", "biomeswevegone:redwood_thicket")
+	event.add("nova_structures:collections/giant_trees", "biomeswevegone:cika_woods", "biomeswevegone:coniferous_forest", "biomeswevegone:frosted_coniferous_forest", "biomeswevegone:ebony_woods", "biomeswevegone:orchard", "biomeswevegone:redwood_thicket", "biomeswevegone:tropical_rainforest")
+	event.add("nova_structures:collections/mountains", "#c:is_mountain")
+	event.add("nova_structures:collections/regular_forests", "biomeswevegone:orchard", "biomeswevegone:sakura_grove")
+	event.add("nova_structures:collections/spooky_forests", "biomeswevegone:ebony_woods")
+	event.add("nova_structures:collections/snowy_forests", "biomesoplenty:snowblossom_grove", "biomesoplenty:auroral_garden", "biomeswevegone:frosted_coniferous_forest", "biomeswevegone:frosted_taiga")
 	event.add("nova_structures:collections/snowy_structures", "biomesoplenty:snowblossom_grove")
-	event.add("nova_structures:collections/taiga", "#minecraft:is_taiga")
 	event.add("nova_structures:collections/snowy_plains", "#c:is_snowy_plains") // TODO: Report this? Accidentally includes non-existent "c:snowy_plains". Doesn't change anything for us.
+	event.add("nova_structures:collections/taiga", "#minecraft:is_taiga")
+	// event.add("nova_structures:collections/rocky_mountains", "")
 
 	// Inferring by where else they're usually in.
 	event.add("supplementaries:has_basalt_ash", "biomesoplenty:volcanic_plains", "biomesoplenty:volcano")
 
 	// Potentially worth reporting some of these?
 	event.add("arts_and_crafts:gypsum_can_generate_in", "#c:is_desert")
+	event.add("arts_and_crafts:marlot_pietraforte_patch", "#minecraft:is_jungle", "#minecraft:is_badlands")
 	event.add("arts_and_crafts:ochre_pietraforte_patch", "#c:is_desert", "#minecraft:is_beach")
+	event.add("arts_and_crafts:shore_chalk_patch", "biomeswevegone:dacite_shore")
+	event.add("arts_and_crafts:soapstone_can_generate_in", "#c:is_lush")
 	event.add("arts_and_crafts:verdant_pietraforte_patch", "#minecraft:is_jungle", "#minecraft:is_forest")
 
 	event.add("mowziesmobs:is_magical", "#c:is_magical")
@@ -530,18 +544,7 @@ ServerEvents.tags("worldgen/biome", event => {
 
 	// This usually only spawns in the Mystic Grove, otherwise.
 	event.add("biomesoplenty:has_wolf_variant/spectral", "biomesoplenty:ominous_woods", "biomeswevegone:pale_bog")
-
-	// There's got to be a bunch of biomes to fill here...
-	// event.add("nova_structures:collections/giant_trees", "")
-	// event.add("nova_structures:collections/meadows", "")
-	// event.add("nova_structures:collections/regular_forests", "")
-	// event.add("nova_structures:collections/rocky_mountains", "")
-
-	// 	event.add("idas:collections/idasblack_deserts", "biomesoplenty:volcanic_plains", "biomesoplenty:volcano")
-	// 	event.add("idas:collections/idasfloral", "#forge:floral")
-	// 	event.add("idas:collections/idasflower_forests", "#forge:floral", "biomesoplenty:lavender_forest", "biomesoplenty:mystic_grove")
-	// 	event.add("idas:collections/idasplains", "#forge:is_plains")
-	// 	event.add("idas:collections/snowy_plains", "#kubejs:is_snowy_forest")
+	event.add("biomeswevegone:has_structure/prairie_house", "biomesoplenty:prairie")
 
 	if (Platform.isLoaded("urban_decor")) {
 		event.add("urban_decor:azure_polyanthous_generates_in", "#minecraft:is_jungle", "#c:is_snowy", "#c:is_flower_forest")
@@ -550,6 +553,47 @@ ServerEvents.tags("worldgen/biome", event => {
 		event.add("urban_decor:mint_polyanthous_generates_in", "#minecraft:is_taiga", "#c:is_old_growth", "#c:is_mountain/peak", "#c:is_flower_forest")
 		event.add("urban_decor:ruby_polyanthous_generates_in", "biomesoplenty:snowblossom_grove", "#c:is_flower_forest")
 		event.add("urban_decor:spring_polyanthous_generates_in", "#c:is_dark_forest", "#c:is_flower_forest")
+	}
+	if (Platform.isLoaded("idas")) {
+		let floral_except_lush_stacks = event.get("c:is_floral").getObjectIds()
+		floral_except_lush_stacks.remove(ID.mc("biomeswevegone:lush_stacks")) // Monasteries in the freaking ocean.
+		// Ooookay... Both differ in tags slightly. I'm just merging the two for the most part.
+		// Notably, these and Nova Structures are eerily similar, almost identical.
+		event.add("integrated_api:collections/birch_forests", "#c:is_birch_forest")
+		event.add("integrated_api:collections/floral", floral_except_lush_stacks)
+		event.add("integrated_api:collections/flower_forests", "#c:is_floral", "biomesoplenty:jacaranda_glade", "biomesoplenty:mystic_grove")
+		event.add("integrated_api:collections/plains", "#c:is_plains")
+		event.add("integrated_api:collections/giant_taigas", "biomeswevegone:redwood_thicket")
+		event.add("integrated_api:collections/giant_trees", "biomeswevegone:cika_woods", "biomeswevegone:coniferous_forest", "biomeswevegone:frosted_coniferous_forest", "biomeswevegone:ebony_woods", "biomeswevegone:orchard", "biomeswevegone:redwood_thicket", "biomeswevegone:tropical_rainforest")
+		event.add("integrated_api:collections/mountains", "#c:is_mountain")
+		event.add("integrated_api:collections/regular_forests", "biomeswevegone:orchard", "biomeswevegone:sakura_grove") // Odd Sakura Grove but why not.
+		event.add("integrated_api:collections/snowy_forests", "biomesoplenty:snowblossom_grove", "biomesoplenty:auroral_garden", "biomeswevegone:frosted_coniferous_forest", "biomeswevegone:frosted_taiga")
+		event.add("integrated_api:collections/snowy_plains", "#c:is_snowy_plains") // TODO: Report this? Accidentally includes non-existent "c:snowy_plains". Doesn't change anything for us.
+		event.add("integrated_api:collections/spooky_forests", "biomeswevegone:ebony_woods")
+		event.add("integrated_api:collections/taigas", "#minecraft:is_taiga")
+		event.add("integrated_api:collections/windswept_deserts", "biomeswevegone:windswept_desert")
+
+		event.add("idas:collections/idasfloral", "#integrated_api:collections/floral")
+		event.add("idas:collections/idasflower_forests", "#integrated_api:collections/flower_forests")
+		event.add("idas:collections/idasplains", "#integrated_api:collections/plains")
+		event.add("idas:collections/idasgiant_taigas", "#integrated_api:collections/giant_taigas")
+		event.add("idas:collections/idasgiant_trees", "#integrated_api:collections/giant_trees")
+		event.add("idas:collections/idasmountains", "#integrated_api:collections/mountains")
+		event.add("idas:collections/idasregular_forests", "#integrated_api:collections/regular_forests")
+		event.add("idas:collections/idassnowy_plains", "#integrated_api:collections/snowy_plains")
+		event.add("idas:collections/idasspooky_forests", "#integrated_api:collections/spooky_forests")
+		event.add("idas:collections/idastaigas", "#integrated_api:collections/taigas")
+		event.add("idas:collections/idaswindswept_deserts", "#integrated_api:collections/windswept_deserts")
+		// event.add("idas:collections/idasblack_deserts", "biomesoplenty:volcanic_plains", "biomesoplenty:volcano") // Doesn't appear to be used.
+
+		if (Platform.isLoaded("integrated_stronghold")) {
+			event.add("lootr:convert/item_frames", "#minecraft:buttons") // There's a room that puts these on top of smokers.
+			event.add("integrated_stronghold:has_structure/integrated_stronghold", "#minecraft:is_savanna")
+		}
+
+		// if (Platform.isLoaded("integrated_mowzies_mobs")) {
+		// 	event.remove("mowziesmobs:has_structure/monastery_biomes", "biomeswevegone:lush_stacks") // Monasteries in the freaking ocean.
+		// }
 	}
 })
 
@@ -561,11 +605,32 @@ ServerEvents.tags("worldgen/structure", event => {
 	)
 
 	// More integration. The usual.
-	event.add("amendments:add_potion_cauldron", "#nova_structures:witch_villa")
+	event.add("amendments:add_potion_cauldron", "#nova_structures:witch_villa", "snowyspirit:gingerbread_house") // TODO: Report this.
+
+	event.add("cobblemon:spawns/is_civilization", "#biomeswevegone:prairie_houses", "ribbits:ribbit_village")
+	event.add("cobblemon:spawns/is_desert_monument", "mss:desert_pyramid", "undergroundworlds:desert_pyramid")
+	event.add("cobblemon:spawns/is_graveyard", "mns:grave_yard")
+	event.add("cobblemon:spawns/is_igloo", "mvs:small_igloo", "mvs:medium_igloo_1", "mvs:medium_igloo_2")
+	event.add("cobblemon:spawns/is_illager_outpost", "#repurposed_structures:collections/outposts", "mvs:small_pillager_tower")
+	event.add("cobblemon:spawns/is_illager_structure", "#repurposed_structures:collections/mansions")
+	event.add("cobblemon:spawns/is_jungle_monument", "undergroundworlds:jungle_temple")
+	event.add("cobblemon:spawns/is_nether_structure", /^mns/)
+	event.add("cobblemon:spawns/is_ocean_ruins", "idas:ruins_of_the_deep") // Double-check what this even is.
+	event.add("cobblemon:spawns/is_piglin_structure", "repurposed_structures:bastion_underground") // Double-check what this even is.
+	event.add("cobblemon:spawns/is_shipwreck", "#repurposed_structures:collection/shipwrecks")
+	event.add("cobblemon:spawns/is_witch_structure", "snowyspirit:gingerbread_house")
+
 	event.add("supplementaries:road_sign_destinations",
-		"#biomeswevegone:prairie_houses",
+		"#biomeswevegone:prairie_houses", "#biomeswevegone:village",
 		"ribbits:ribbit_village",
 		"mss:white_house", "mss:calcite_house", "mss:diorite_house", "mss:spruce_huts",
-		"mvs:cartographer_tower", "mvs:house", "mvs:tall_house", "mvs:azelea_house", "mvs:warped_house", "mvs:deepslate_house",
+		"mvs:cartographer_tower", "mvs:house", "mvs:tall_house", "mvs:azelea_house", "mvs:warped_house", "mvs:deepslate_house", "mvs:prismarine_house_1",
 	)
+
+	if (Platform.isLoaded("idas")) {
+		event.add("cobblemon:spawns/is_desert_monument", "idas:desert_pyramid")
+		event.add("cobblemon:spawns/is_graveyard", "idas:frozen_crypt")
+		event.add("cobblemon:spawns/is_illager_outpost", "idas:pillager_camp")
+		event.add("cobblemon:spawns/is_illager_structure", "idas:pillager_fortress")
+	}
 })
