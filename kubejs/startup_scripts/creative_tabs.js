@@ -339,6 +339,13 @@ remove_and_merge_into_tab("idas:main", "minecraft:tools_and_utilities", [
 	"idas:music_disc_calidum",
 ])
 }
+if (Platform.isLoaded("integrated_stronghold")) {
+remove_and_merge_into_tab("integrated_stronghold:main", "minecraft:tools_and_utilities", [
+	"integrated_stronghold:disc_fragment_sight",
+	"integrated_stronghold:music_disc_sight",
+	"integrated_stronghold:music_disc_forlorn",
+])
+}
 
 // Remove all non-max level Enchanted Books from searches, which is more than whatever mod is doing this already.
 // Commenting out for now, as it fails on startup for some reason.

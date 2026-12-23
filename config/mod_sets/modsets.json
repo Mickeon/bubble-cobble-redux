@@ -90,6 +90,9 @@
     "mods": [
       "idas",
       "integrated_api",
+      "integrated_mowzies_mobs",
+      "integrated_stronghold",
+      "integratedpatches",
       "mr_dungeons_andtaverns",
       "mr_dungeons_andtavernsjungletemplereplacement",
       "mr_dungeons_andtavernsoceanmonumentreplacement",

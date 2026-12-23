@@ -5319,6 +5319,137 @@
             ]
         },
         {
+            "pakku_id": "Fvs65OXizA5Dxdhh",
+            "pakku_links": [
+                "MsKgO7UjKH6qu2Mv",
+                "J8zFVS43bSFN7B8g",
+                "yRuVSoH5v1Hk7zaX",
+                "LfLwXmkTOydZpNkR",
+                "VefCn3T567VW0GJy",
+                "8wNAyl95D8hGeejx"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "integrated-mowzies-mobs"
+            },
+            "name": {
+                "modrinth": "Integrated Mowzie's Mobs"
+            },
+            "id": {
+                "modrinth": "D0BAyuxZ"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "IMM v1.3.2-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/D0BAyuxZ/versions/i00pqRHn/IMM v1.3.2-1.21.1.jar",
+                    "id": "i00pqRHn",
+                    "parent_id": "D0BAyuxZ",
+                    "hashes": {
+                        "sha512": "02270263654b03ce4506d0774f11a4e0c7b6b25298835dd6e2b9dc558c8729573582c72326d2c34fe0ec977058327a7d24d72024b735d752debddf00ed1b646c",
+                        "sha1": "9057a29a89eb1ed2ec81309e6266dc63a7ce9b8c"
+                    },
+                    "required_dependencies": [
+                        "Yysh5NsL",
+                        "V6fKbpBN",
+                        "fFEIiSDQ",
+                        "6iTJugQR",
+                        "BFbX9xcm",
+                        "qnQsVE2z"
+                    ],
+                    "size": 945787,
+                    "date_published": "2026-09-24T04:08:10.213920Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "MsKgO7UjKH6qu2Mv",
+            "pakku_links": [
+                "J8zFVS43bSFN7B8g"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "integrated-patches"
+            },
+            "name": {
+                "modrinth": "Integrated Patches"
+            },
+            "id": {
+                "modrinth": "Yysh5NsL"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "integrated_patches v1.3.0-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Yysh5NsL/versions/vz1717Cz/integrated_patches v1.3.0-1.21.1.jar",
+                    "id": "vz1717Cz",
+                    "parent_id": "Yysh5NsL",
+                    "hashes": {
+                        "sha512": "f3c37de8fe93abd6511349e90ec3065155a842c0d40abc79ab13f465eb99a7b4d388049b932c6cc99d70c4e523b740e04efe52a5133a7dd04e03bf2588108144",
+                        "sha1": "d778e15a7becb45ccc4c2ca088c15ec0ddb33b81"
+                    },
+                    "required_dependencies": [
+                        "V6fKbpBN"
+                    ],
+                    "size": 82965,
+                    "date_published": "2026-11-27T14:52:04.242786Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Ow9eOWrQg1fTsGTc",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "integrated-stronghold"
+            },
+            "name": {
+                "modrinth": "Integrated Stronghold"
+            },
+            "id": {
+                "modrinth": "KUJdfPQz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "integrated_stronghold-1.2.0+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/KUJdfPQz/versions/DGgZTbjy/integrated_stronghold-1.2.0+1.21.1-neoforge.jar",
+                    "id": "DGgZTbjy",
+                    "parent_id": "KUJdfPQz",
+                    "hashes": {
+                        "sha512": "5444905dbe630ec34271d4eb8bccf9012ab0b892aafae7d5d6ccbc3a44980135a49e7e33b939efce1f8fffab4ea4ed09797e894a33c8e51bb886dbe7f0d31957",
+                        "sha1": "0a25c3c12fca9eb58ee5be5412dc487e11c226dc"
+                    },
+                    "required_dependencies": [],
+                    "size": 5121349,
+                    "date_published": "2026-11-25T03:01:40.784211Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "0PPUfXFBplydUe2l",
             "type": "MOD",
             "side": "CLIENT",

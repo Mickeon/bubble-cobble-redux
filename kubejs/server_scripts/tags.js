@@ -591,9 +591,11 @@ ServerEvents.tags("worldgen/biome", event => {
 			event.add("integrated_stronghold:has_structure/integrated_stronghold", "#minecraft:is_savanna")
 		}
 
-		// if (Platform.isLoaded("integrated_mowzies_mobs")) {
-		// 	event.remove("mowziesmobs:has_structure/monastery_biomes", "biomeswevegone:lush_stacks") // Monasteries in the freaking ocean.
-		// }
+		if (Platform.isLoaded("integrated_mowzies_mobs")) {
+			// event.remove("mowziesmobs:has_structure/monastery_biomes", "biomeswevegone:lush_stacks") // Monasteries in the freaking ocean.
+			event.remove("mowziesmobs:has_structure/monastery_biomes", "#c:is_mountain", "#c:is_snowy") // Monasteries in the freaking ocean.
+			event.remove("mowziesmobs:has_structure/frostmaw_arena_biomes", "#c:is_mountain", "#c:is_snowy", "#c:is_icy", "#c:is_aquatic_icy") // Monasteries in the freaking ocean.
+		}
 	}
 })
 

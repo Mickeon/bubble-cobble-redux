@@ -161,7 +161,8 @@ mod_parents = [
 	"chalk=chalk_chars",
 	"!dummmmmmy=moonlight",
 	"!quark=biolith, quark_ponders, zeta",
-	"!idas=integrated_api",
+	"!idas=integrated_api, integrated_mowzies_mobs, integrated_stronghold",
+	"!integrated_mowzies_mobs=integratedpatches",
 ]
 
 [main]
