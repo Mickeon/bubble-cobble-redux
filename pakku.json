@@ -95,6 +95,9 @@
         "!config/shepard_sound_streaks-client.toml",
         "!config/resource_remover*",
         "!config/nerb/*",
+        "!config/reliable_replacer*",
+        "!config/chunkeditor*",
+        "!config/tooltipoverhaul*",
         "!*lightspeed*",
         "!*locomotionmap.json"
     ],

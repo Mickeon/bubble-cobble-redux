@@ -10,7 +10,7 @@
 
 ["Spring to Life"]
 	#enable falling leaves particles
-	falling_leaves = false
+	falling_leaves = true
 	#chance for falling leaf particles to appear
 	# Default: 0.01
 	# Range: 0.0 ~ 1.0

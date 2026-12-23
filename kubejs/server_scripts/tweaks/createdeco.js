@@ -12,9 +12,6 @@ const COINSTACK_TO_NUGGET = {
 }
 
 ServerEvents.tags("item", event => {
-	event.add("c:glass_panes", "createdeco:iron_window_pane", "createdeco:zinc_window_pane", "createdeco:brass_window_pane", "createdeco:copper_window_pane", "createdeco:andesite_window_pane", "createdeco:industrial_iron_window_pane") // Reported: https://github.com/talrey/CreateDeco/issues/302
-	event.add("c:storage_blocks", "#c:storage_blocks/industrial_iron") // Reported: https://github.com/talrey/CreateDeco/issues/303
-
 	// Shared in a bunch of places.
 	event.add("bubble_cobble:coinstacks", Object.keys(COINSTACK_TO_NUGGET))
 })
@@ -27,8 +24,8 @@ ServerEvents.tags("block", event => {
 ServerEvents.recipes(event => {
 	// Make Create Deco's industrial Iron compatible with Create: Dreams & Desires's.
 	// We don't even have the mod anymore, but this is innocuous.
-	event.replaceInput({mod: "createdeco"}, "createdeco:industrial_iron_nugget", "#c:nuggets/industrial_iron")
-	event.replaceInput({mod: "createdeco"}, "createdeco:industrial_iron_ingot", "#c:ingots/industrial_iron")
+	// event.replaceInput({mod: "createdeco"}, "createdeco:industrial_iron_nugget", "#c:nuggets/industrial_iron")
+	// event.replaceInput({mod: "createdeco"}, "createdeco:industrial_iron_ingot", "#c:ingots/industrial_iron")
 
 	// All of the other types require differently colored torches, because Copper Torches didn't exist.
 	if (Item.exists("minecraft:copper_torch")) {

@@ -6,7 +6,7 @@
 		# Debug log: Many, many errors due to unneeded heart textures missing.
 		"Colorful Hearts",
 		# Yes, we know what mods are on.
-		"loading.moddiscovery.ModDiscoverer/SCAN"
+		"loading.moddiscovery.ModDiscoverer/SCAN",
 	]
 	# Messages containing the specified substrings will be filtered out and not logged.
 	strings = [
@@ -21,11 +21,21 @@
 		"copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin",
 		# The modpack's aliases are not localized and that's okay.
 		"[EMI] Untranslated alias",
+		# Caused by Reliable EMI and TooManyRecipeViewers. Acknowledged.
+		"[EMI] The following EMI classes have mixins applied to them, which could fundamentally alter behavior and cause issues.",
+		"is tainted by",
 		# Relics missed some frames of animation, which causes GeckoLib to complain.
 		# Not only that, they're not resolving the path of Artifact's borders properly.
+		# I believe this is going to be fixed when Relics is updated.
 		"relics:textures/gui/tooltip",
 		# Appears every pause and it's frankly unneded.
-		"Saving chunks for level"
+		"Saving chunks for level",
+		# Unavoidable parsing errors for Integrated Structures.
+		"Integrated API Error",
+		# I have no idea what datapack does this but they need cease.
+		"Non [a-z0-9_.-] character in namespace Permissions - Imgur",
+		# Both quark:stoneling and quark:toretoise do this. It's okay.
+		"that was registered with CREATURE mob category but was added under MONSTER"
 	]
 	# Messages that match the specified regexes will be filtered out and not logged.
 	regexes = []

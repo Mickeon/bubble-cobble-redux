@@ -3,6 +3,7 @@
     "codes.atomys.advr.screens.AdvancementReloadedScreen": true,
     "com.afterburner.client.gui.SettingsScreen": true,
     "com.blamejared.controlling.client.NewKeyBindsScreen": true,
+    "com.bobmowzie.mowziesmobs.client.gui.GuiSculptorTrade": true,
     "com.chaosthedude.explorerscompass.gui.ExplorersCompassScreen": true,
     "com.chaosthedude.naturescompass.gui.NaturesCompassScreen": true,
     "com.cobblemon.mod.common.client.gui.battle.BattleGUI": true,

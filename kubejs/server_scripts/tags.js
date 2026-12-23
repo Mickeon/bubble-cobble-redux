@@ -9,6 +9,7 @@ ServerEvents.tags("item", event => {
 		"sophisticatedcore:xp_bucket", // Reported: http://github.com/P3pp3rF1y/SophisticatedCore/issues/449.
 	)
 	event.add("c:drinks/juice", "biomeswevegone:aloe_vera_juice")
+	event.add("c:ice", "#biomeswevegone:black_ice", "#biomeswevegone:borealis_ice") // TODO: Report this?
 	event.add("supplementaries:statue_swords", "#minecraft:swords", "#minecraft:spears")
 	event.add("cobblemon:water_stone_ores", "mega_showdown:mega_meteorid_water_ore") // Reported: https://github.com/yajatkaul/CobblemonMegaShowdown/issues/144
 	event.add("cobblemon:dawn_stone_ores", "mega_showdown:mega_meteorid_dawn_ore")
@@ -580,11 +581,21 @@ ServerEvents.tags("worldgen/biome", event => {
 		event.add("idas:collections/idasgiant_trees", "#integrated_api:collections/giant_trees")
 		event.add("idas:collections/idasmountains", "#integrated_api:collections/mountains")
 		event.add("idas:collections/idasregular_forests", "#integrated_api:collections/regular_forests")
+		event.add("idas:collections/idassnowy_forests", "#integrated_api:collections/snowy_forests")
 		event.add("idas:collections/idassnowy_plains", "#integrated_api:collections/snowy_plains")
 		event.add("idas:collections/idasspooky_forests", "#integrated_api:collections/spooky_forests")
 		event.add("idas:collections/idastaigas", "#integrated_api:collections/taigas")
 		event.add("idas:collections/idaswindswept_deserts", "#integrated_api:collections/windswept_deserts")
 		// event.add("idas:collections/idasblack_deserts", "biomesoplenty:volcanic_plains", "biomesoplenty:volcano") // Doesn't appear to be used.
+
+		event.add("idas:has_structure/hunters_cabin_biomes", "biomeswevegone:pumpkin_valley", "biomesoplenty:pumpkin_patch") // For Punpkin Cafe.
+		event.add("idas:has_structure/bazaar_biomes", "biomeswevegone:windswept_desert") // The sand color has to match roughly.
+
+		event.add("idas:has_structure/acacia_biomes", "#cobblemon:has_block/acacia_log")
+		event.add("idas:has_structure/birch_biomes", "#cobblemon:has_block/birch_log")
+		event.add("idas:has_structure/dark_oak_biomes", "#cobblemon:has_block/dark_oak_log")
+		event.add("idas:has_structure/oak_biomes", "#cobblemon:has_block/oak_log")
+		event.add("idas:has_structure/spruce_biomes", "#cobblemon:has_block/spruce_log")
 
 		if (Platform.isLoaded("integrated_stronghold")) {
 			event.add("lootr:convert/item_frames", "#minecraft:buttons") // There's a room that puts these on top of smokers.

@@ -26,6 +26,11 @@ ServerEvents.recipes(event => {
 		"herbalbrews:wild_coffee_plant": "herbalbrews:coffee_beans",
 		"herbalbrews:wild_rooibos_plant": "herbalbrews:rooibos_leaf",
 		"herbalbrews:wild_yerba_mate_plant": "herbalbrews:yerba_mate_leaf",
+		"herbalbrews:lavender": "herbalbrews:lavender_blossom",
+		"biomesoplenty:lavender": "herbalbrews:lavender_blossom",
+		"biomesoplenty:tall_lavender": "herbalbrews:lavender_blossom",
+		"biomesoplenty:white_lavender": "herbalbrews:lavender_blossom",
+		"biomesoplenty:tall_white_lavender": "herbalbrews:lavender_blossom",
 	}
 	for (let plant in plant_to_leaves) {
 		let leaves = plant_to_leaves[plant]
@@ -156,5 +161,5 @@ LootJS.lootTables(event => {
 
 RecipeViewerEvents.addInformation("item", event => {
 	event.add("herbalbrews:tea_blossom", Text.of(`Obtained by cutting most small flowers with a Knife. Can be grown on Farmland.`))
-	event.add("herbalbrews:lavender", Text.of(`Obtained by cutting Lavender with a Knife.`))
+	event.add("herbalbrews:lavender_blossom", Text.of(`Obtained by cutting Lavender with a Knife.`))
 })

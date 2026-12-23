@@ -9,6 +9,7 @@
 
 ServerEvents.tags("item", event => {
 	event.add("brewinandchewin:raw_meats", "#c:foods/raw_meat")
+	event.add("bubble_cobble:diamond_tools", "farmersdelight:diamond_knife")
 	event.add("c:buckets/water", "minersdelight:water_cup") // TODO: Report this???
 	event.add("c:cheese", "#brewinandchewin:foods/cheese_wedge") // Required because we disabled Bitterballen's cheese, but this tag is used in recipes.
 	event.add("c:foods/food_poisoning", "minersdelight:copper_carrot", "minersdelight:bat_wing", "minersdelight:arthropod", "minersdelight:squid", "mynethersdelight:ghasta", "mynethersdelight:ghast_dough")
@@ -25,7 +26,6 @@ ServerEvents.tags("item", event => {
 })
 
 ServerEvents.tags("block", event => {
-	event.add("bubble_cobble:diamond_tools", "farmersdelight:diamond_knife")
 	event.add("create:brittle",
 		"#brewinandchewin:cheese_wheels/unripe", "#brewinandchewin:cheese_wheels/ripe", "brewinandchewin:coaster", "brewinandchewin:pizza", "brewinandchewin:quiche", // Reported: https://discord.com/channels/1176287189752102973/1548344948003442828/1566769004784259193
 	)

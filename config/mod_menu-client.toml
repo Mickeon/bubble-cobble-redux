@@ -146,7 +146,7 @@ mod_parents = [
 	"_visuals_and_sound=advancementplaques, arrowtrails, beb, beautiful_potions, chunksfadein, cirrus, colorfulhearts, emojis, enchdesc, guitween, highly_customizable_damage_numbers, item_interactions_mod, lambdynlights, more_sounds, notenoughanimations, particlerain, particular, polytone, reliable_recount, seasonalambiance, shadowdrop, simplefog, smoothskies, sound_physics_remastered, sounds, stylisheffects, tipsmod, watut",
 	"_world_generation=biomesoplenty, mr_dungeons_andtaverns, mns, mvs, mss, biomeswevegone, idas, repurposed_structures, sparsestructures, temperaturebands, the_bumblezone, undergroundworlds, bettercaves, yungscavebiomes, yungsextras",
 	"!waterframes=watermedia, watermedia_binaries, waterui",
-	"enhancedcelestials2core=enhancedcelestials2defaultlunarevents, enhancedcelestials2shaders",
+	"enhancedcelestials2core=enhancedcelestials2defaultlunarevents",
 	"ribbits=yungsapi, geckolib",
 	"mod_menu=placeholder_api",
 	"controlling=searchables",
@@ -211,7 +211,7 @@ mod_parents = [
 
 [hide]
 	#Shows mods with library badge
-	show_libraries = false
+	show_libraries = true
 	#Hides links of the mod
 	hide_mod_links = false
 	#Hides mod's license

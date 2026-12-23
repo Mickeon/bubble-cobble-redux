@@ -42,7 +42,7 @@
     },
     {
       "structure": "minecraft:villages",
-      "factor": 3
+      "factor": 4
     },
     {
       "structure": "minecraft:ocean_ruin",
@@ -83,6 +83,18 @@
     {
       "structure": "repurposed_structures:mansions_mangrove",
       "factor": 1.0
+    },
+    {
+      "structure": "repurposed_structures:villages_mushroom",
+      "factor": 3
+    },
+    {
+      "structure": "repurposed_structures:villages_overworld",
+      "factor": 3
+    },
+    {
+      "structure": "biomeswevegone:villages",
+      "factor": 1.5
     },
     {
       "structure": "nova_structures:taverns",

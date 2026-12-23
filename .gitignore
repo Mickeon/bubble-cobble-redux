@@ -62,7 +62,6 @@
 /config/sodium-fingerprint.json
 /config/waterframes-client.toml
 /cobblemon
-/cobblemoncreatified
 /cobblenav
 /local
 /saves
@@ -138,5 +137,8 @@
 /config/shepard_sound_streaks-client.toml
 /config/resource_remover*
 /config/nerb/*
+/config/reliable_replacer*
+/config/chunkeditor*
+/config/tooltipoverhaul*
 *lightspeed*
 *locomotionmap.json

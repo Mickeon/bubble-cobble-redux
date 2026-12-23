@@ -292,10 +292,10 @@ NativeEvents.onEvent("highest", $RenderTooltipEvent$Color, event => {
 			let rarity = item_stack.getRarity()
 			if (rarity == "epic") {
 				graphics.renderFakeItem("cobblemon:master_ball", event.x, event.y - 10)
-				event.setBorderStart(Color.rgba(184, 26, 176, 1).getArgb())
+				event.setBorderStart(Color.LIGHT_PURPLE.getArgb())
 			} else if (rarity == "rare") {
 				graphics.renderFakeItem("cobblemon:beast_ball", event.x, event.y - 10)
-				event.setBorderStart(Color.rgba(60, 148, 170, 1).getArgb())
+				event.setBorderStart(Color.AQUA.getArgb())
 			} else {
 				graphics.renderFakeItem("cobblemon:poke_ball", event.x, event.y - 10)
 				event.setBorderStart(Color.rgba(151, 36, 28, 1).getArgb())

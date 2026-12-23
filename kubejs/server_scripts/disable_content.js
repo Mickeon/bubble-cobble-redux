@@ -70,6 +70,7 @@ ServerEvents.generateData("after_mods", event => {
 		"constructionstick:advancement/recipes/misc/template_destruction",
 		"constructionstick:advancement/recipes/misc/template_replacement",
 		"constructionstick:advancement/recipes/misc/template_unbreakable",
+		"create_bic_bit:advancement/cheese",
 		"mss:advancement/clout_nine",
 		"mvs:advancement/cartographer_tower",
 		"mvs:advancement/cathedral",

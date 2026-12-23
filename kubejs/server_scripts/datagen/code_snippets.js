@@ -113,6 +113,9 @@ global.datagen.functions.code_snippets = function() {
 						&& !/gui\.(xaero)/.test(s)
 						&& !/\.(cpm|config|configuration|command(s?))\./.test(s)
 					))
+			// let language_dump_path = "logs/language_keys.json"
+			// console.log(`There are ${language.storage.size()} language keys. Dumped them in ${language_dump_path}`)
+			// JsonIO.write(language_dump_path, language.storage)
 		}
 	}
 

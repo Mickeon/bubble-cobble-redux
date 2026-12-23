@@ -1,0 +1,7 @@
+{
+	"_comment": "The fire overlay and Fire normally use the same texture. This changes Fire's model to use another texture, so we can lower the fire separately.",
+	"parent": "minecraft:block/template_fire_floor",
+	"textures": {
+		"fire": "bubble_cobble:block/fire_normal"
+	}
+}
