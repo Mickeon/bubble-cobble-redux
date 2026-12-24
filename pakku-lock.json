@@ -7314,6 +7314,43 @@
             ]
         },
         {
+            "pakku_id": "MQQ2eHCtBx7xp3PD",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "packs-editor"
+            },
+            "name": {
+                "modrinth": "Nautilus Studio - Packs Editor IDE"
+            },
+            "id": {
+                "modrinth": "zRIA8Bvc"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "nautilus-studio-1.21.1-1.17.0-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/zRIA8Bvc/versions/4VrOx6HZ/nautilus-studio-1.21.1-1.17.0-neoforge.jar",
+                    "id": "4VrOx6HZ",
+                    "parent_id": "zRIA8Bvc",
+                    "hashes": {
+                        "sha512": "3ea815cd218d1a39fd8789cc6e09bfb12a11fcf834aa30682c04befdde3c7f95d9f3d07b9f6c7abdf1b9d79320c1e5ea857c878f028c17e398b21f3b12d869d4",
+                        "sha1": "2da11aedeb9fc7b6fbc388ecd5b32f31c829d3d1"
+                    },
+                    "required_dependencies": [],
+                    "size": 4935385,
+                    "date_published": "2026-12-13T19:37:28.864403Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "J6B4JRij2Mx5dpjy",
             "type": "MOD",
             "side": "SERVER",

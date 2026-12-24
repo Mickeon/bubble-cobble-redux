@@ -57,6 +57,7 @@
 /config/voicechat/username-cache.json
 /config/aiutd-enduser.json5
 /config/cadeditor-vault.dat
+/config/nautilus_studio.json
 /config/one-click-join
 /config/sidekick.ini
 /config/sodium-fingerprint.json
@@ -125,7 +126,6 @@
 /config/exposure*
 /config/sophisticatedgui*
 /config/resourcepackpruner.json
-/config/nautilus_studio.json
 /config/packforge.json
 /config/grassiergrass-client.toml
 /config/schrumbohud.json
