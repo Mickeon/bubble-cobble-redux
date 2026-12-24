@@ -8727,6 +8727,45 @@
             ]
         },
         {
+            "pakku_id": "UQtInk245SFxxdzu",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "quarkponders"
+            },
+            "name": {
+                "modrinth": "QuarkPonders"
+            },
+            "id": {
+                "modrinth": "JY7his81"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "QuarkPonders-1.5.1_NeoForge-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/JY7his81/versions/9ptDs4Is/QuarkPonders-1.5.1_NeoForge-1.21.1.jar",
+                    "id": "9ptDs4Is",
+                    "parent_id": "JY7his81",
+                    "hashes": {
+                        "sha512": "51d01eb8d2a90ad5e2ae27c4f348ceeab979e5af9dd5e399780ae109db6b231e8f2336c2f1a187fe7417eaf0cd1542eb69146400b022d18dad57b447fab86061",
+                        "sha1": "ce45905d3b1036265f6a4e7b1a40bb63043b8055"
+                    },
+                    "required_dependencies": [
+                        "qnQsVE2z"
+                    ],
+                    "size": 1706473,
+                    "date_published": "2026-04-11T18:42:55.209549Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "eAeyEG2TxHQdiUXA",
             "pakku_links": [
                 "JmAzvOjApIsGfIPs",
