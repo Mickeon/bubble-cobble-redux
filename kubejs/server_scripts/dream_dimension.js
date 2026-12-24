@@ -334,8 +334,10 @@ const DreamDimension = {
 				player.addEffect(MobEffectUtil.of("minecraft:luck", effect_duration, effect_strength, true, true, true))
 				player.addEffect(MobEffectUtil.of("brewinandchewin:raging", effect_duration, effect_strength, true, true, true))
 				player.addEffect(MobEffectUtil.of("brewinandchewin:intoxication", effect_duration, 0, true, true, true))
-				player.addEffect(MobEffectUtil.of("xaerominimap:no_minimap_harmful", effect_duration, 0, true, true, true))
-				player.addEffect(MobEffectUtil.of("xaeroworldmap:no_world_map_harmful", effect_duration, 0, true, true, true))
+				if (Platform.isLoaded("xaerominimap") && Platform.isLoaded("xaeroworldmap")) {
+					player.addEffect(MobEffectUtil.of("xaerominimap:no_minimap_harmful", effect_duration, 0, true, true, true))
+					player.addEffect(MobEffectUtil.of("xaeroworldmap:no_world_map_harmful", effect_duration, 0, true, true, true))
+				}
 
 				if (player.onGround()) {
 					let block_state_on = player.getBlockStateOn()

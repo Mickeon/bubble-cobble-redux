@@ -140,5 +140,6 @@
 /config/reliable_replacer*
 /config/chunkeditor*
 /config/tooltipoverhaul*
+*map_atlases*
 *lightspeed*
 *locomotionmap.json

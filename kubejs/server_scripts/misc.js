@@ -1,10 +1,11 @@
 // priority: 10
 // requires: cobblemonraiddens
 // requires: create
-// requires: xaerominimap
-// requires: xaeroworldmap
 
-const RAID_DIMENSION_EFFECTS = ["xaerominimap:no_minimap", "xaeroworldmap:no_world_map", "xaerominimap:no_waypoints"]
+const RAID_DIMENSION_EFFECTS = []
+if (Platform.isLoaded("xaerominimap") && Platform.isLoaded("xaeroworldmap")) {
+	RAID_DIMENSION_EFFECTS.push("xaerominimap:no_minimap", "xaeroworldmap:no_world_map", "xaerominimap:no_waypoints")
+}
 
 // Safer End, and Raid Dimension stuff.
 EntityEvents.spawned("minecraft:player", event => {

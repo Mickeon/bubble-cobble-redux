@@ -102,15 +102,18 @@ global.HIDDEN_MOB_EFFECTS = exports.HIDDEN_MOB_EFFECTS = [
 	// Unused.
 	/^runiclib/, // Many neat effects are a byproduct of this library.
 	"gag:repelling",
-
-	// Only keeping the "Harmful" version of these effects on display.
-	"xaerominimap:no_cave_maps",
-	"xaerominimap:no_entity_radar",
-	"xaerominimap:no_minimap",
-	"xaerominimap:no_waypoints",
-	"xaeroworldmap:no_cave_maps",
-	"xaeroworldmap:no_world_map",
 ]
+if (Platform.isLoaded("xaerominimap") && Platform.isLoaded("xaeroworldmap")) {
+	// Only keeping the "Harmful" version of these effects on display.
+	global.HIDDEN_MOB_EFFECTS.push(
+		"xaerominimap:no_cave_maps",
+		"xaerominimap:no_entity_radar",
+		"xaerominimap:no_minimap",
+		"xaerominimap:no_waypoints",
+		"xaeroworldmap:no_cave_maps",
+		"xaeroworldmap:no_world_map"
+	)
+}
 
 NativeEvents.onEvent("lowest", $BuildCreativeModeTabContentsEvent, event => {
 	let evaluated_items = get_disabled_ingredient().stackArray
