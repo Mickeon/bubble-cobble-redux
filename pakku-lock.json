@@ -1031,6 +1031,43 @@
             ]
         },
         {
+            "pakku_id": "oPd5jmYtgQJ8RQFx",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "better-biome-blend"
+            },
+            "name": {
+                "modrinth": "Better Biome Blend"
+            },
+            "id": {
+                "modrinth": "Rs6c7WyL"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "betterbiomeblend-neoforge-1.21.1-1.4.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/QYOBJs3e/betterbiomeblend-neoforge-1.21.1-1.4.2.jar",
+                    "id": "QYOBJs3e",
+                    "parent_id": "Rs6c7WyL",
+                    "hashes": {
+                        "sha512": "7170dfe242edc486415b6a098f1370ddf2d3afd510948894544332a0c8f632ecf6bc3c5f198433946b60bfc6afe7bd914123b7ad6ac567160885347a96d0e5ed",
+                        "sha1": "52fd43e1ad43f146d015d98e3a44578e80534f13"
+                    },
+                    "required_dependencies": [],
+                    "size": 241887,
+                    "date_published": "2026-12-21T12:02:26.605942Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "hQnPRlCbnfB6P0tx",
             "type": "MOD",
             "side": "BOTH",

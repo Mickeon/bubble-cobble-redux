@@ -1,4 +1,5 @@
 version:3955
+betterBiomeBlendRadius:5
 toggleCrawl:false
 ao:true
 biomeBlendRadius:2
