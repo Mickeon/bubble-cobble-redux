@@ -1,7 +1,9 @@
 {
   "rain": {
-    "density": 0.5,
-    "opacity": 0.5
+    "density": 0.497,
+    "opacity": 0.5,
+    "tintType": "CUSTOM",
+    "customTint": "#A0A4BA"
   },
   "vertical_fog_after_rain": {
     "density": 0.2,
@@ -31,7 +33,9 @@
   "snow": {},
   "heavy_rain": {
     "density": 0.5,
-    "opacity": 0.5
+    "opacity": 0.5,
+    "tintType": "CUSTOM",
+    "customTint": "#80849A"
   },
   "dust": {},
   "dust_haze": {},

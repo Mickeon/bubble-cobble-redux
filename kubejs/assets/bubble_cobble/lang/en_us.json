@@ -23,6 +23,8 @@
 	"modmenu.nameTranslation._world_generation": " World Generation",
 	"modmenu.nameTranslation._optimization": " Optimization",
 	"modmenu.nameTranslation._management": " Management",
+	"config.bubble_cobble.custom_lightmap": "Use Custom Sky Light",
+	"config.bubble_cobble.custom_lightmap.tooltip": "Enables §3custom sky light§r in the Overworld.\nDays are warmer, shadows are colder, at the cost of Lunar Events not affecting sky light.",
 
 	"category.bubble_cobble.fieldguide.researches": "Researches",
 	"category.bubble_cobble.fieldguide.food": "Food",

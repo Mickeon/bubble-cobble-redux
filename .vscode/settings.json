@@ -5,6 +5,18 @@
     "json.schemas": [
         {
             "fileMatch": [
+                "/enchantment/**/*.json"
+            ],
+            "url": "./.vscode/schemas/extracted/enchantment.json"
+        },
+        {
+            "fileMatch": [
+                "/blockstates/**/*.json"
+            ],
+            "url": "./.vscode/schemas/extracted/blockstates.json"
+        },
+        {
+            "fileMatch": [
                 "/recipe_schema/*.json"
             ],
             "url": "./.vscode/schemas/recipe.json"

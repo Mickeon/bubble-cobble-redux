@@ -161,6 +161,17 @@
         }
       },
       {
+        "id": "cmd_1a2a8b15002",
+        "title": "Polytone",
+        "icon": "arts_and_crafts:red_paintbrush",
+        "action": {
+          "type": "COMMAND",
+          "command": "/moonlight config polytone",
+          "delayTicks": 0,
+          "cycleCommands": false
+        }
+      },
+      {
         "id": "Advanced...",
         "title": "Advanced...",
         "icon": "biomesoplenty:rose_quartz_chunk",

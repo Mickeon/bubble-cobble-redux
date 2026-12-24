@@ -1,5 +1,5 @@
 {
-  "devMode": false,
+  "devMode": true,
   "showActionBar": true,
   "hideIncompatible": false,
   "sort": "VANILLA",

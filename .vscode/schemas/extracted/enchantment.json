@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pattern.json",
+  "type": "object",
+  "properties": {
+    "description": {},
+    "supported_items": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^#([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:item",
+          "title": "tag"
+        },
+        {
+          "type": "string",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:item",
+          "title": "single"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+            "x-registry": "minecraft:item"
+          },
+          "title": "list"
+        }
+      ]
+    },
+    "primary_items": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^#([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:item",
+          "title": "tag"
+        },
+        {
+          "type": "string",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:item",
+          "title": "single"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+            "x-registry": "minecraft:item"
+          },
+          "title": "list"
+        }
+      ]
+    },
+    "weight": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1024
+    },
+    "max_level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 255
+    },
+    "min_cost": {
+      "$ref": "#/$defs/Object"
+    },
+    "max_cost": {
+      "$ref": "#/$defs/Object"
+    },
+    "anvil_cost": {
+      "type": "integer"
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "any",
+          "mainhand",
+          "offhand",
+          "hand",
+          "feet",
+          "legs",
+          "chest",
+          "head",
+          "armor",
+          "body"
+        ]
+      }
+    },
+    "exclusive_set": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^#([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:enchantment",
+          "title": "tag"
+        },
+        {
+          "type": "string",
+          "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "x-registry": "minecraft:enchantment",
+          "title": "single"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+            "x-registry": "minecraft:enchantment"
+          },
+          "title": "list"
+        }
+      ]
+    },
+    "effects": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^([a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+        "x-registry": "minecraft:enchantment_effect_component_type"
+      },
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "description",
+    "supported_items",
+    "weight",
+    "max_level",
+    "min_cost",
+    "max_cost",
+    "anvil_cost",
+    "slots"
+  ],
+  "$defs": {
+    "Object": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "type": "integer"
+        },
+        "per_level_above_first": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "base",
+        "per_level_above_first"
+      ]
+    }
+  }
+}

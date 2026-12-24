@@ -1,0 +1,15 @@
+{
+	"default_value": true,
+	"tooltip_images": {
+		"false": {
+			"texture": "bubble_cobble:textures/config/custom_lightmap.png",
+			"width": 128,
+			"height": 128
+		},
+		"true": {
+			"texture": "bubble_cobble:textures/config/custom_lightmap.png",
+			"width": 128,
+			"height": 128
+		}
+	}
+}
