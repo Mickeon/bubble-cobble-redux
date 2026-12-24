@@ -11323,6 +11323,46 @@
             ]
         },
         {
+            "pakku_id": "HbaeZArQxW2XCy59",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "vb-compat"
+            },
+            "name": {
+                "modrinth": "Vanilla Backport Compat"
+            },
+            "id": {
+                "modrinth": "jcYHXHwz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "vb-compat-2.4-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/jcYHXHwz/versions/ctCEguuC/vb-compat-2.4-1.21.1.jar",
+                    "id": "ctCEguuC",
+                    "parent_id": "jcYHXHwz",
+                    "hashes": {
+                        "sha512": "dde1c04c9928bd487acff67af60232d71d68315d76e896c833c432940651ab37b24c792cf15104afa21b0aa7eaf102c62bc1177bfae8845d00bf6cfbdecc6e03",
+                        "sha1": "e4f65f924b623c7b3fddb89a81351acdb7686372"
+                    },
+                    "required_dependencies": [
+                        "6xwxDTgf"
+                    ],
+                    "size": 66141,
+                    "date_published": "2026-11-28T13:10:27.981188Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "rGUACFvgK7qAFyfK",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",

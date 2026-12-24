@@ -30,6 +30,8 @@
 		"relics:textures/gui/tooltip",
 		# Appears every pause and it's frankly unneded.
 		"Saving chunks for level",
+		# From Vanilla Backport compat. We don't have those mods, we don't need their leaf colors.
+		"Failed to parse leaf color minecraft",
 		# Unavoidable parsing errors for Integrated Structures.
 		"Integrated API Error",
 		# I have no idea what datapack does this but they need cease.
