@@ -163,6 +163,7 @@ mod_parents = [
 	"!quark=biolith, quark_ponders, zeta",
 	"!idas=integrated_api, integrated_mowzies_mobs, integrated_stronghold",
 	"!integrated_mowzies_mobs=integratedpatches",
+	"!yo_hooks=yo_telemetry",
 ]
 
 [main]
@@ -211,7 +212,7 @@ mod_parents = [
 
 [hide]
 	#Shows mods with library badge
-	show_libraries = true
+	show_libraries = false
 	#Hides links of the mod
 	hide_mod_links = false
 	#Hides mod's license

@@ -8,6 +8,7 @@
   "pokefinderOverlayAnchor": "AUTO",
   "pokefinderOverlayLayout": "HORIZONTAL",
   "enableDisplayOfNamesOnRadar": false,
+  "enablePokemonModelsOnRadar": false,
   "trackArrowYOffset": 80,
   "maxCloudNumber": 8,
   "maxCloudVelocity": 6,

@@ -68,6 +68,7 @@
 /saves
 /schematics
 /screenshots
+/spark-modernfix/
 /xaero
 /Xaero*
 /command_history.txt
@@ -140,6 +141,13 @@
 /config/reliable_replacer*
 /config/chunkeditor*
 /config/tooltipoverhaul*
+/config/progresspeek.toml
+/config/furniture*
+/config/foundation*
+/config/kritter*
+/config/estrogen*
+/config/createestrogen*
+.cache/cynosure
 *map_atlases*
 *lightspeed*
 *locomotionmap.json

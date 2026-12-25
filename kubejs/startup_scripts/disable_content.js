@@ -62,18 +62,20 @@ if (Platform.isLoaded("chalk")) {
 	DISABLED_ITEMS.push(/^chalk:.+_chalk/)
 }
 if (Platform.isLoaded("copperoverthrow")) {
-	// In favour of Vanilla Backport's own Copper stuff (and Create's Copper Scaffolding).
-	DISABLED_ITEMS.push(/^copperoverthrow:.*copper_(lantern|chain|nugget|scaffolding)/)
-	// Genuinely useless due to Cutting Board.
-	DISABLED_ITEMS.push(/^copperoverthrow:.*log_stripper/)
-	DISABLED_ITEMS.push("copperoverthrow:copper_handsaw")
-	// Overpowered.
-	DISABLED_ITEMS.push("copperoverthrow:copper_double_pickaxes")
-	// In favour of Just Hammers.
-	DISABLED_ITEMS.push("copperoverthrow:copper_hammer")
-	// Useless.
-	DISABLED_ITEMS.push("copperoverthrow:copper_crowbar")
-	DISABLED_ITEMS.push("copperoverthrow:bee_catcher")
+	DISABLED_ITEMS.push(
+		// In favour of Vanilla Backport's own Copper stuff (and Create's Copper Scaffolding).
+		/^copperoverthrow:.*copper_(lantern|chain|nugget|scaffolding)/,
+		// Genuinely useless due to Cutting Board.
+		/^copperoverthrow:.*log_stripper/,
+		"copperoverthrow:copper_handsaw",
+		// Overpowered.
+		"copperoverthrow:copper_double_pickaxes",
+		// In  Hammers.
+		"copperoverthrow:copper_hammer",
+		// Useless.
+		"copperoverthrow:copper_crowbar",
+		"copperoverthrow:bee_catcher",
+	)
 }
 if (Platform.isLoaded("quark")) {
 	DISABLED_ITEMS.push(

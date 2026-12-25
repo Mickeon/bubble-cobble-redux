@@ -64,6 +64,7 @@
     "com.simibubi.create.content.equipment.zapper.terrainzapper.WorldshaperScreen": true,
     "com.simibubi.create.content.logistics.filter.AttributeFilterScreen": true,
     "com.simibubi.create.content.logistics.filter.FilterScreen": true,
+    "com.simibubi.create.content.logistics.filter.PackageFilterScreen": true,
     "com.simibubi.create.content.logistics.packagePort.PackagePortScreen": true,
     "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": true,
     "com.simibubi.create.content.logistics.stockTicker.StockKeeperCategoryScreen": true,

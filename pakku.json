@@ -99,6 +99,12 @@
         "!config/reliable_replacer*",
         "!config/chunkeditor*",
         "!config/tooltipoverhaul*",
+        "!config/progresspeek.toml",
+        "!config/furniture*",
+        "!config/foundation*",
+        "!config/kritter*",
+        "!config/estrogen*",
+        "!config/createestrogen*",
         "!*map_atlases*",
         "!*lightspeed*",
         "!*locomotionmap.json"
@@ -119,6 +125,9 @@
             "export": false
         },
         "packdev-toolkit": {
+            "export": false
+        },
+        "packs-editor": {
             "export": false
         },
         "panoptic": {
@@ -186,8 +195,58 @@
         "watermedia-binaries": {
             "side": "CLIENT"
         },
+        "chatimage": {
+            "side": "CLIENT"
+        },
+        "chunks-fade-in": {
+            "side": "CLIENT"
+        },
+        "cobblemon-battle-extras": {
+            "side": "CLIENT"
+        },
+        "particle-rain": {
+            "side": "CLIENT"
+        },
+        "tips": {
+            "side": "CLIENT"
+        },
 
         "spark": {
+            "side": "SERVER"
+        },
+        "almanac": {
+            "side": "SERVER"
+        },
+        "cobblemon-capture-xp": {
+            "side": "SERVER"
+        },
+        "cobblemon-tim-core": {
+            "side": "SERVER"
+        },
+        "c2me-neoforge": {
+            "side": "SERVER"
+        },
+        "create-let-the-adventure-begin": {
+            "side": "SERVER"
+        },
+        "dungeons-and-taverns": {
+            "side": "SERVER"
+        },
+        "enchantment-descriptions": {
+            "side": "CLIENT"
+        },
+        "immersive-optimization": {
+            "side": "SERVER"
+        },
+        "lmd": {
+            "side": "SERVER"
+        },
+        "lootr": {
+            "side": "SERVER"
+        },
+
+        "cobblemon-modded-drops": {
+            "type": "DATA_PACK",
             "side": "SERVER"
         }
     },

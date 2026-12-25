@@ -1,6 +1,7 @@
 {
 	"climbSpeed": 0.25,
 	"softHook": false,
+	"keepHookOnHotbar": true,
 	"stiffness": 0.1,
 	"funnyMode": false
 }
