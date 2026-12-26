@@ -6,7 +6,6 @@
 		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
 	},
 	"jei_catalyst": {"id": "minecraft:soul_lantern"},
-	"block_tag": "bubble_cobble:shops/lightner",
 	"trades": [
 		{
 			"offer": {"id": "minecraft:ochre_froglight", "count": 8},

@@ -360,7 +360,7 @@ NativeEvents.onEvent("highest", $RenderTooltipEvent$Color, event => {
 		case "numismatics":
 		case "bits_n_bobs": {
 			event.setBorderStart(item_stack.getRarity() == "epic"
-				? Color.rgba(184, 26, 176, 1).getArgb()
+				? Color.LIGHT_PURPLE.getArgb()
 				: Color.rgba(138, 90, 19, 1).getArgb()
 				// : Color.rgba(184, 121, 26, 1).getArgb()
 			)

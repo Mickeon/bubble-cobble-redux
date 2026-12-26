@@ -3,6 +3,7 @@
 
 ServerEvents.tags("item", event => {
 	event.add("minecraft:piglin_loved", "handcrafted:golden_thin_pot", "handcrafted:golden_thick_pot", "handcrafted:golden_wide_pot", "handcrafted:golden_medium_pot") //Reported: https://github.com/terrarium-earth/Handcrafted/issues/152
+	event.add("urban_decor:toolboxes", "handcrafted:hammer") // Allows changing Urban Decor's furniture with it.
 })
 
 ServerEvents.tags("block", event => {
@@ -54,5 +55,27 @@ PlayerEvents.chestOpened("minecraft:generic_9x3", event => {
 	if (event.block && event.block.hasTag("bubble_cobble:handcrafted_containers")) {
 		// event.player.playNotifySound("relics:ability_locked", "players", 1, 1)
 		event.player.playNotifySound("create:blaze_munch", "players", 0.25, 2.0)
+	}
+})
+
+// Allow Handcrafted's Hammer to do the shape-changing job of other similar mods.
+// Allow Handcrafted's Hammer to nudge furniture like Immersive Furniture's Mallet.
+BlockEvents.rightClicked(event => {
+	if (event.item.id != "handcrafted:hammer") {
+		return
+	}
+
+	let {block, player, hand, item} = event
+	// I need to put the item in the player's hands and then swiftly switch it out.
+	if (block.mod == "immersive_furniture") {
+		let simulated_item = Item.of("immersive_furniture:mallet")
+		player.setItemInHand(hand, simulated_item)
+		let use_context = new $UseOnContext(player, hand, event.hitResult)
+		let result = simulated_item.useOn(use_context)
+		player.setItemInHand(hand, item)
+
+		if (result.consumesAction()) {
+			player.swing(hand, true)
+		}
 	}
 })

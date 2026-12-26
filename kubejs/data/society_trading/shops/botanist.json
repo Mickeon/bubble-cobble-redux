@@ -6,7 +6,6 @@
 		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
 	},
 	"jei_catalyst": {"id": "minecraft:birch_sapling"},
-	"block_tag": "bubble_cobble:shops/botanist",
 	"trades": [
 		{
 			"offer": {"id": "minecraft:beetroot_seeds", "count": 8},

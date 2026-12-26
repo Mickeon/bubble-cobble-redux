@@ -59,7 +59,7 @@ function is_researching_relic() {
 
 function is_hovered_slot_real() {
 	const screen = Client.getCurrentScreen()
-	return (screen instanceof $AbstractContainerScreen) && screen.hoveredSlot && !screen.hoveredSlot.isFake()
+	return (screen instanceof $AbstractContainerScreen) && screen.getHoveredSlot() && !screen.getHoveredSlot().isFake()
 }
 
 

@@ -6,7 +6,6 @@
 		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
 	},
 	"jei_catalyst": {"id": "minecraft:stone"},
-	"block_tag": "bubble_cobble:shops/carpenter",
 	"trades": [
 		{
 			"offer": {"id": "minecraft:dirt", "count": 8},

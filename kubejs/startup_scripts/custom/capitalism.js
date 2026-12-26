@@ -29,7 +29,37 @@ StartupEvents.registry("block", event => {
 					"more_sounds:wooden"
 				])
 			})
+
+	event.create("bubble_cobble:shop")
+			.property(BlockProperties.LEVEL)
+			.soundType(SoundType.HEAVY_CORE)
+			.hardness(25)
+			.rightClick(callback => global.shop_on_right_click(callback))
 })
+
+/** @param {import("@package/dev/latvian/mods/kubejs/block").$BlockRightClickedKubeEvent} */
+global.shop_on_right_click = function(event) {
+	let player = event.player
+	if (player.isShiftKeyDown()) {
+		let result = event.item.useOn(new $UseOnContext(player, event.hand, event.hitResult))
+		if (result.indicateItemUse()) {
+			return
+		}
+	}
+	let block = event.block
+	let level_to_shop = {
+		0: "gourmand", // Red?
+		1: "gadgeter", // Yellow?
+		2: "carpenter", // Brown?
+		3: "botanist", // Green?
+		4: "lightner", // White?
+	}
+
+	let chosen_shop = level_to_shop[block.getBlockState().getValue(BlockProperties.LEVEL)]
+	if (chosen_shop) {
+		player.server.runCommandSilent(`execute as ${player.uuid} run openshop @s ${chosen_shop}`)
+	}
+}
 
 const SellingManager = global.SellingManager = exports.SellingManager = {
 	/** @param {$ItemStack} */

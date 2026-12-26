@@ -6,7 +6,6 @@
 		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
 	},
 	"jei_catalyst": {"id": "farmersdelight:cooking_pot"},
-	"block_tag": "bubble_cobble:shops/gourmand",
 	"trades": [
 		{
 			"offer": {"id": "minecraft:glass_bottle", "count": 16},

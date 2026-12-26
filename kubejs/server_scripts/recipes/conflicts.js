@@ -78,10 +78,10 @@ ServerEvents.recipes(event => {
 		})
 	}
 
-	// Recipe conflict between Minecraft's Chiseled Bookshelf and Urban Decor's calendars.
-	// Note that Minecraft's recipe is changed by Clutter No More.
-	// Put a Clock in the middle.
 	if (Platform.isLoaded("urban_decor")) {
+		// Recipe conflict between Minecraft's Chiseled Bookshelf and Urban Decor's calendars.
+		// Note that Minecraft's recipe is changed by Clutter No More.
+		// Put a Clock in the middle.
 		let replace_char_at = (str, index, char) => {
 			return str.substring(0, index) + char + str.substring(index + 1)
 		}
@@ -91,5 +91,8 @@ ServerEvents.recipes(event => {
 			json.key.C = Ingredient.of("minecraft:clock")
 			event.custom(json).id(recipe.getId())
 		})
+		// Recipe conflict between Supplementaries's Notice Board and Urban Decor's boxes.
+		// Put a Cardboard Box in the middle instead of Paper.
+		event.replaceInput({mod: "urban_decor", id: /_box/}, "minecraft:paper", "create:cardboard_block")
 	}
 })

@@ -3,11 +3,11 @@
 ServerEvents.tags("item", event => {
 	// event.add("bubble_cobble:food_storage_blocks", "farmersdelight:carrot_crate", "farmersdelight:potato_crate", "farmersdelight:beetroot_crate", "farmersdelight:cabbage_crate", "farmersdelight:tomato_crate", "farmersdelight:onion_crate", "farmersdelight:rice_bale", "farmersdelight:rice_bag", "farmersdelight:straw_bale", "quark:sugar_cane_block", "quark:cactus_block", "quark:chorus_fruit_block", "quark:stick_block", "quark:apple_crate", "quark:golden_apple_crate", "quark:golden_carrot_crate", "quark:cocoa_beans_sack", "quark:nether_wart_sack", "quark:gunpowder_sack", "quark:berry_sack", "quark:glowberry_sack", "quark:bonded_leather", "quark:bonded_rabbit_hide", "miners_delight:cave_carrot_crate", "delightful:salmonberry_sack", "delightful:acorn_sack", "corn_delight:corn_crate", "corn_delight:corn_kernel_bag", "mynethersdelight:bullet_pepper_crate", "supplementaries:flax_block", "minecraft:hay_block", "minecraft:dried_kelp_block", "estrogen:estrogen_pill_block")
 	event.add("bubble_cobble:lanterns", "quark:paper_lantern", "quark:paper_lantern_sakura")
-	event.add("c:mushrooms", "quark:glow_shroom")
-	event.add("c:buckets", "quark:slime_in_a_bucket") // TODO: Report this.
-	event.add("c:buckets/entity_water", "quark:crab_bucket") // TODO: Report this.
-	event.add("c:eggs", /^quark:egg_parrot/)
-	event.add("c:foods/fruit", "quark:ancient_fruit") // TODO: Report this.
+	event.add("c:mushrooms", "quark:glow_shroom") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
+	event.add("c:buckets", "quark:slime_in_a_bucket") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
+	event.add("c:buckets/entity_water", "quark:crab_bucket") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
+	event.add("c:eggs", /^quark:egg_parrot/) // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
+	event.add("c:foods/fruit", "quark:ancient_fruit") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
 	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // Reported: https://github.com/VazkiiMods/Quark/issues/5722.
 	event.add("minecraft:fence_gates", "quark:nether_brick_fence_gate") // Reported: https://github.com/VazkiiMods/Quark/issues/5725
 	event.add("supplementaries:blackboard_green", "quark:moss_paste")
@@ -32,8 +32,8 @@ ServerEvents.tags("block", event => {
 	event.add("create:wrench_pickup", "quark:ender_watcher", "quark:redstone_randomizer")
 	event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate") // Reported: https://github.com/VazkiiMods/Quark/issues/5722.
 	event.add("minecraft:fence_gates", "quark:nether_brick_fence_gate") // Reported: https://github.com/VazkiiMods/Quark/issues/5725
-	event.add("minecraft:ice", /^quark:permafrost/) // TODO: Report this(???).
-	event.add("minecraft:combination_step_sound_blocks", "quark:bamboo_mat_carpet") // TODO: Report this.
+	event.add("minecraft:ice", "quark:permafrost", "quark:permafrost_bricks") // Reported: https://github.com/VazkiiMods/Quark/issues/5730
+	event.add("minecraft:combination_step_sound_blocks", "quark:bamboo_mat_carpet") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
 	event.add("supplementaries:brick_breakable_recursive", /^quark:paper/)
 	event.add("yo_hooks:fragile", /^quark:paper/)
 
@@ -66,7 +66,7 @@ ServerEvents.tags("block", event => {
 })
 
 ServerEvents.tags("entity_type", event => {
-	event.add("c:boats", "quark:quark_boat", "quark:quark_chest_boat") // TODO: Report this.
+	event.add("c:boats", "quark:quark_boat", "quark:quark_chest_boat") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
 	event.add("farmersdelight:dog_food_users", "quark:shiba", "quark:foxhound")
 })
 

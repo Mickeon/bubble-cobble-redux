@@ -264,7 +264,7 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			default_count: 32,
 			default_price: 72,
 			required: 32,
-			description: "I've seen a random wiki page claiming that Veridium is \"likely named after the Spanish word \"verde\"\". No. Etymology, my baby. It's from the Latin word \"viridis\"",
+			description: "I've seen a random wiki page claiming that Veridium is \"likely named after the Spanish word \"verde\"\". No. Etymology, my baby. It's from the Latin word \"viridis\".",
 		},
 		"asurine": {
 			unlocks: [
@@ -325,7 +325,7 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			default_count: 32,
 			default_price: 72,
 			required: 32,
-			description: "\"Candle?\"\n\"hi\"\n\"Completely unrelated, I discovered that in the modpack there's like... 3 Limestones\"\n\"that sucks. get rid of them.\"\n\n\"Ah-AH-EEH. EHM-!? 😖💥\""
+			description: "\"Candle?\"\n\"hi\"\n\"Completely unrelated, I discovered that in the modpack there's like... 3 Limestones\"\n\"that sucks. get rid of them.\"\n\n\"😖💥🧊😖💥\""
 		},
 		"scoria": {
 			unlocks: [
@@ -534,7 +534,23 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 		},
 		"towel_block": {
 			unlocks: [
-				{item: "urban_decor:red_towel_block"}, // TODO: A way to parse a regex.
+				// TODO: A way to parse a regex.
+				{item: "urban_decor:white_towel_block"},
+				{item: "urban_decor:light_gray_towel_block"},
+				{item: "urban_decor:gray_towel_block"},
+				{item: "urban_decor:black_towel_block"},
+				{item: "urban_decor:brown_towel_block"},
+				{item: "urban_decor:red_towel_block"},
+				{item: "urban_decor:orange_towel_block"},
+				{item: "urban_decor:yellow_towel_block"},
+				{item: "urban_decor:lime_towel_block"},
+				{item: "urban_decor:green_towel_block"},
+				{item: "urban_decor:cyan_towel_block"},
+				{item: "urban_decor:light_blue_towel_block"},
+				{item: "urban_decor:blue_towel_block"},
+				{item: "urban_decor:purple_towel_block"},
+				{item: "urban_decor:magenta_towel_block"},
+				{item: "urban_decor:pink_towel_block"},
 			],
 			default_count: 32,
 			default_price: 64,
@@ -575,6 +591,36 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			required: 16,
 			description: "No cherries were harmed in the making of this research. Mostly because I couldn't find any. Trust me, I uprooted all the sakura trees I could find, just to make sure",
 		},
+		"daffodil_porcelain": {
+			unlocks: [
+				{item: "urban_decor:daffodil_wrapped_porcelain_block"},
+				{item: "urban_decor:daffodil_wrapped_porcelain_bricks"},
+				{item: "urban_decor:daffodil_wrapped_porcelain_tiles"},
+			],
+			default_count: 32,
+			default_price: 96,
+			required: 16,
+		},
+		"spring_porcelain": {
+			unlocks: [
+				{item: "urban_decor:spring_wrapped_porcelain_block"},
+				{item: "urban_decor:spring_wrapped_porcelain_bricks"},
+				{item: "urban_decor:spring_wrapped_porcelain_tiles"},
+			],
+			default_count: 32,
+			default_price: 96,
+			required: 16,
+		},
+		"mint_porcelain": {
+			unlocks: [
+				{item: "urban_decor:mint_wrapped_porcelain_block"},
+				{item: "urban_decor:mint_wrapped_porcelain_bricks"},
+				{item: "urban_decor:mint_wrapped_porcelain_tiles"},
+			],
+			default_count: 32,
+			default_price: 96,
+			required: 16,
+		},
 		"azure_porcelain": {
 			unlocks: [
 				{item: "urban_decor:azure_wrapped_porcelain_block"},
@@ -584,7 +630,16 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			default_count: 32,
 			default_price: 96,
 			required: 16,
-			description: "No cherries were harmed in the making of this research project. Mostly because there aren't any.",
+		},
+		"ruby_porcelain": {
+			unlocks: [
+				{item: "urban_decor:ruby_wrapped_porcelain_block"},
+				{item: "urban_decor:ruby_wrapped_porcelain_bricks"},
+				{item: "urban_decor:ruby_wrapped_porcelain_tiles"},
+			],
+			default_count: 32,
+			default_price: 96,
+			required: 16,
 		},
 		"tatami": {
 			unlocks: [
@@ -615,11 +670,54 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 				"1,0,-1|cobblemon:tatami_mat|facing=west",
 			]
 		},
+		"terracotta_shingles": {
+			unlocks: [
+				// TODO: A way to parse a regex.
+				{item: "arts_and_crafts:terracotta_shingles"},
+				{item: "arts_and_crafts:white_terracotta_shingles"},
+				{item: "arts_and_crafts:light_gray_terracotta_shingles"},
+				{item: "arts_and_crafts:gray_terracotta_shingles"},
+				{item: "arts_and_crafts:black_terracotta_shingles"},
+				{item: "arts_and_crafts:brown_terracotta_shingles"},
+				{item: "arts_and_crafts:red_terracotta_shingles"},
+				{item: "arts_and_crafts:orange_terracotta_shingles"},
+				{item: "arts_and_crafts:yellow_terracotta_shingles"},
+				{item: "arts_and_crafts:lime_terracotta_shingles"},
+				{item: "arts_and_crafts:green_terracotta_shingles"},
+				{item: "arts_and_crafts:cyan_terracotta_shingles"},
+				{item: "arts_and_crafts:light_blue_terracotta_shingles"},
+				{item: "arts_and_crafts:blue_terracotta_shingles"},
+				{item: "arts_and_crafts:purple_terracotta_shingles"},
+				{item: "arts_and_crafts:magenta_terracotta_shingles"},
+				{item: "arts_and_crafts:pink_terracotta_shingles"},
+				{item: "quark:shingles"},
+				{item: "quark:white_shingles"},
+				{item: "quark:light_gray_shingles"},
+				{item: "quark:gray_shingles"},
+				{item: "quark:black_shingles"},
+				{item: "quark:brown_shingles"},
+				{item: "quark:red_shingles"},
+				{item: "quark:orange_shingles"},
+				{item: "quark:yellow_shingles"},
+				{item: "quark:lime_shingles"},
+				{item: "quark:green_shingles"},
+				{item: "quark:cyan_shingles"},
+				{item: "quark:light_blue_shingles"},
+				{item: "quark:blue_shingles"},
+				{item: "quark:purple_shingles"},
+				{item: "quark:magenta_shingles"},
+				{item: "quark:pink_shingles"},
+			],
+			default_count: 32,
+			default_price: 64,
+			required: 32,
+		},
 
 		// Create.
 		"blaze_burner": {
 			unlocks: [{item: {id: "create:blaze_burner", count: 1}, price: 24}],
 			required: 4,
+			description: "You can use Flint 'n' Steel to light these up. Put them on top of Soul Soil, too."
 		},
 		"mechanical_belt": {
 			unlocks: [{item: {id: "create:belt_connector", count: 4}, price: 16}],
@@ -771,7 +869,23 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 		},
 		"table_cloth": {
 			unlocks: [
-				{item: "create:red_table_cloth"}, // TODO: Absolutely a way to parse a whole tag. create:dyed_table_cloths.
+				// TODO: Absolutely a way to parse a whole tag. create:dyed_table_cloths.
+				{item: "create:white_table_cloth"},
+				{item: "create:light_gray_table_cloth"},
+				{item: "create:gray_table_cloth"},
+				{item: "create:black_table_cloth"},
+				{item: "create:brown_table_cloth"},
+				{item: "create:red_table_cloth"},
+				{item: "create:orange_table_cloth"},
+				{item: "create:yellow_table_cloth"},
+				{item: "create:lime_table_cloth"},
+				{item: "create:green_table_cloth"},
+				{item: "create:cyan_table_cloth"},
+				{item: "create:light_blue_table_cloth"},
+				{item: "create:blue_table_cloth"},
+				{item: "create:purple_table_cloth"},
+				{item: "create:magenta_table_cloth"},
+				{item: "create:pink_table_cloth"},
 				{item: "create:andesite_table_cloth", price: 128},
 				{item: "create:copper_table_cloth", price: 128},
 				{item: "create:brass_table_cloth", price: 256},
@@ -793,10 +907,18 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			required: 32,
 			description: "I cannot make up what it's saying here? Oh no, wait, it's on black ink. We're good.",
 		},
+		"light_gray_dye": {
+			unlocks: [{item: {id: "minecraft:light_gray_dye", count: 32}, price: 32}],
+			required: 32,
+		},
 		"gray_dye": {
 			unlocks: [{item: {id: "minecraft:gray_dye", count: 32}, price: 32}],
 			required: 32,
 			description: "Ten times the dye wasn't strong enough.",
+		},
+		"black_dye": {
+			unlocks: [{item: {id: "minecraft:black_dye", count: 32}, price: 32}],
+			required: 32,
 		},
 		"red_dye": {
 			unlocks: [{item: {id: "minecraft:red_dye", count: 32}, price: 32}],
@@ -808,10 +930,42 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			required: 32,
 			description: "The fruit came before.",
 		},
+		"yellow": {
+			unlocks: [{item: {id: "minecraft:yellow_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"lime_dye": {
+			unlocks: [{item: {id: "minecraft:lime_dye", count: 32}, price: 32}],
+			required: 32,
+		},
 		"green_dye": {
 			unlocks: [{item: {id: "minecraft:green_dye", count: 32}, price: 32}],
 			required: 32,
 			description: "Sniffer? The Rift? What are you talking about? Come back to your senses, give me all of your Cactus Green and go punch some Sheep.",
+		},
+		"cyan_dye": {
+			unlocks: [{item: {id: "minecraft:cyan_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"light_blue_dye": {
+			unlocks: [{item: {id: "minecraft:light_blue_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"blue_dye": {
+			unlocks: [{item: {id: "minecraft:blue_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"purple_dye": {
+			unlocks: [{item: {id: "minecraft:purple_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"magenta_dye": {
+			unlocks: [{item: {id: "minecraft:magenta_dye", count: 32}, price: 32}],
+			required: 32,
+		},
+		"pink_dye": {
+			unlocks: [{item: {id: "minecraft:pink_dye", count: 32}, price: 32}],
+			required: 32,
 		},
 		"bleachdew": {
 			unlocks: [{item: {id: "arts_and_crafts:bleachdew", count: 32}, price: 40}],
@@ -831,6 +985,18 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 			required: 32,
 			default_count: 2,
 			default_price: 64
+		},
+		"coin": {
+			unlocks: [
+				{item: "numismatics:spur", price: 1},
+				{item: "numismatics:bevel", price: 8},
+				{item: "numismatics:sprocket", price: 16},
+				{item: "numismatics:cog", price: 64},
+				{item: "numismatics:crown", price: 512},
+				{item: "numismatics:sun", price: 4096},
+			],
+			required: 64,
+			description: "Why...?\nDo you not know what these are? Have you never been in a capitalist society?",
 		},
 	},
 
@@ -883,7 +1049,8 @@ const ResearchManager = global.ResearchManager = exports.ResearchManager = {
 		// 	"-3,2,0|bits_n_bobs:tuff_tiles"
 		// ]
 
-		let height = block_ids.length > 4 ? 3 : 2 // Try forming a square with few blocks.
+		// Try forming a square, but "leak" horizontally.
+		let height = block_ids.length > 4 ? Math.round(Math.sqrt(block_ids.length)) : 2
 		let x = 0
 		let y = 0
 		let render = []

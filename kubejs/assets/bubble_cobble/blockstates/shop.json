@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "level=0": {
+      "_comment": "gourmand",
+      "model": "minecraft:block/red_glazed_terracotta"
+    },
+    "level=1": {
+      "_comment": "gadgeter",
+      "model": "minecraft:block/yellow_glazed_terracotta"
+    },
+    "level=2": {
+      "_comment": "carpenter",
+      "model": "minecraft:block/brown_glazed_terracotta"
+    },
+    "level=3": {
+      "_comment": "botanist",
+      "model": "minecraft:block/green_glazed_terracotta"
+    },
+    "level=4": {
+      "_comment": "lightner",
+      "model": "minecraft:block/white_glazed_terracotta"
+    }
+  }
+}

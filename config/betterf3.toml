@@ -19,12 +19,6 @@ general = {disable_mod = false, auto_start = false, space_modules = false, shado
 	enabled = true
 	lines = {fps = true}
 [[modules_left]]
-	name = "server"
-	name_color = 11184810
-	value_color = 6710886
-	enabled = true
-	lines = {server_tick = true, packets_sent = true, packets_received = true, tick_manager_status = true}
-[[modules_left]]
 	name = "location"
 	name_color = 10548139
 	value_color = 10551295
@@ -53,13 +47,6 @@ general = {disable_mod = false, auto_start = false, space_modules = false, shado
 	enabled = false
 	lines = {chunk_sections = true, chunk_culling = true, pending_chunks = true, pending_uploads = true, available_buffers = true, client_chunk_cache = true, loaded_chunks = true, loaded_chunks_server = true, forceloaded_chunks = true, spawn_chunks = true, chunk_file = true}
 [[modules_left]]
-	name = "entity"
-	name_color = 16733525
-	value_color = 16777045
-	total_entities_color = 16755200
-	enabled = false
-	lines = {particles = true, entities = true, monster = true, creature = true, ambient = true, axolotls = true, underground_water_creature = true, water_creature = true, water_ambient = true, misc = true}
-[[modules_left]]
 	name = "sound"
 	name_color = 16755200
 	value_color = 5636095
@@ -85,24 +72,36 @@ general = {disable_mod = false, auto_start = false, space_modules = false, shado
 	enabled = true
 	lines = {nothing = true}
 [[modules_left]]
+	name = "server"
+	name_color = 11184810
+	value_color = 6710886
+	enabled = true
+	lines = {server_tick = true, packets_sent = true, packets_received = true, tick_manager_status = true}
+[[modules_left]]
 	name = "miscleft"
 	name_color = 13421772
 	value_color = 6710886
 	enabled = true
 	lines = {misc_left = true}
-[[modules_left]]
-	name = "miscright"
-	name_color = 13421772
-	value_color = 6710886
-	enabled = false
-	lines = {misc_right = true}
 
 [[modules_right]]
 	name = "system"
-	name_color = 16755200
-	value_color = 5636095
+	name_color = 7811911
+	value_color = 5615535
 	enabled = true
-	lines = {time = true, java_version = true, memory_usage = true, allocation_rate = true, allocated_memory = true, cpu = true, display = true, gpu = true, gpu_utilization = true, opengl_version = false, gpu_driver = true}
+	lines = {time = false, java_version = true, memory_usage = true, allocation_rate = true, allocated_memory = true, cpu = true, display = true, gpu = true, gpu_utilization = true, opengl_version = false, gpu_driver = true}
+[[modules_right]]
+	name = "empty"
+	empty_lines = 1
+	enabled = true
+	lines = {nothing = true}
+[[modules_right]]
+	name = "entity"
+	name_color = 6325223
+	value_color = 16773461
+	total_entities_color = 16755200
+	enabled = true
+	lines = {particles = true, entities = true, monster = true, creature = true, ambient = true, axolotls = true, underground_water_creature = true, water_creature = true, water_ambient = true, misc = true, erythmite_st = false}
 [[modules_right]]
 	name = "empty"
 	empty_lines = 1
@@ -124,7 +123,12 @@ general = {disable_mod = false, auto_start = false, space_modules = false, shado
 	name_color = 9489663
 	value_color = 16777215
 	enabled = true
-	lines = {targeted_block = false, id_block = false, block_states = false, block_tags = false, nothing = true, targeted_fluid = false, id_fluid = false, fluid_states = false, fluid_tags = false, nothing2 = false, targeted_entity = true}
+	lines = {targeted_block = false, id_block = false, block_states = false, block_tags = false, nothing = true, targeted_fluid = false, id_fluid = true, fluid_states = false, fluid_tags = false, nothing2 = true, targeted_entity = true}
+[[modules_right]]
+	name = "empty"
+	empty_lines = 1
+	enabled = true
+	lines = {nothing = true}
 [[modules_right]]
 	name = "miscright"
 	name_color = 13421772

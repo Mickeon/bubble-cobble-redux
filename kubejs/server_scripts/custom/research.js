@@ -172,6 +172,9 @@ ServerEvents.tags("item", event => {
 
 ServerEvents.recipes(event => {
 	event.shaped("bubble_cobble:research_station", ["LBL", "RAR", "OGO"], {L: "#minecraft:logs", B: "minecraft:writable_book", R: "minecraft:cobbled_deepslate", A: "minecraft:lectern", O: "#c:obsidians", G: "create:millstone"})
+
+	event.remove({mod: "quark", id: /shingles/}) // Somewhat conflicts with Arts 'n' Crafts. Obtainable by researching, instead.
+	event.remove({id: "farmersdelight:salvaging/quartz_block"}) // Quartz Blocks are researchable. This allows indirectly buying Quartz, which we don't want.
 })
 
 //#region Data generation.

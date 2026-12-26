@@ -88,6 +88,12 @@ if (Platform.isLoaded("quark")) {
 		"quark:mud_pillar",
 	)
 }
+if (Platform.isLoaded("furniture")) {
+	DISABLED_ITEMS.push(
+		// In favour of MmmMmmMmmMmm's Target Dummy.
+		"furniture:pells",
+	)
+}
 
 let lazy_disabled_ingredient = Utils.expiringLazy(() => Ingredient.of(DISABLED_ITEMS).except(DISABLED_ITEM_EXCEPTIONS),	MINUTE)
 const get_disabled_ingredient = global.get_disabled_ingredient = exports.get_disabled_ingredient = function () {

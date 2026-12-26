@@ -6,7 +6,6 @@
 		"texture": "bubble_cobble:textures/item/blue_mascot_cat"
 	},
 	"jei_catalyst": {"id": "create:wrench"},
-	"block_tag": "bubble_cobble:shops/gadgeter",
 	"trades": [
 		{
 			"offer": {"id": "create:fluid_pipe", "count": 32},

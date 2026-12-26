@@ -32,13 +32,6 @@ ServerEvents.tags("block", event => {
 		"undergroundworlds:jungle_vines",
 		"undergroundworlds:jungle_vines_plant",
 	)
-
-	event.add("bubble_cobble:shops/dummy", "minecraft:orange_glazed_terracotta")
-	event.add("bubble_cobble:shops/gourmand", "minecraft:red_glazed_terracotta")
-	event.add("bubble_cobble:shops/gadgeter", "minecraft:yellow_glazed_terracotta")
-	event.add("bubble_cobble:shops/carpenter", "minecraft:brown_glazed_terracotta")
-	event.add("bubble_cobble:shops/botanist", "minecraft:green_glazed_terracotta")
-	event.add("bubble_cobble:shops/lightner", "minecraft:white_glazed_terracotta")
 })
 
 ServerEvents.tags("item", event => {
@@ -109,14 +102,25 @@ BlockEvents.rightClicked(event => {
 		event.cancel()
 		return
 	}
-	// FIXME: Some flowers are doubly doubled because they already have an interaction with Bone Meal:
-	// "ribbits:swamp_daisy",
-	if (event.block.hasTag("minecraft:small_flowers")) {
-		event.item.consume(1, event.player)
-		event.block.popItemFromFace(event.block.item, "up")
-		event.player.swing(event.hand, true)
-		event.level.levelEvent(1505, event.block, 15) // PARTICLES_AND_SOUND_PLANT_GROWTH
+	if (!event.block.hasTag("minecraft:small_flowers") || event.block.id == "ribbits:swamp_daisy" || event.block.id == "cobblemon:pep_up_flower" || event.block.id == "cobblemon:pomohana") {
+		return
 	}
+	event.item.consume(1, event.player)
+	// event.block.popItemFromFace(event.block.item, "up")
+
+	let placing_state = event.block.getBlockState()
+	let r = event.level.random.fork()
+	for (let i = 0; i < 3; i++) {
+		let chosen_pos = event.block.pos.offset(r.nextInt(-2, 2), r.nextInt(-1, 1), r.nextInt(-2, 2))
+		if (!event.level.isEmptyBlock(chosen_pos) || !placing_state.canSurvive(event.level, chosen_pos)) {
+			continue
+		}
+		// event.level.levelEvent(1503, chosen_pos, 15) // END_PORTAL_FRAME_FILL
+		event.level.levelEvent(2010, chosen_pos, 0) // PARTICLES_SHOOT_WHITE_SMOKE
+		event.level.setBlock(chosen_pos, placing_state, 3)
+	}
+	event.player.swing(event.hand, true)
+	event.level.levelEvent(1505, event.block.pos, 15) // PARTICLES_AND_SOUND_PLANT_GROWTH
 })
 
 // BlockEvents.randomTick("farmersdelight:rich_soil", event => {

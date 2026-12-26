@@ -9,7 +9,7 @@ ServerEvents.tags("item", event => {
 		"sophisticatedcore:xp_bucket", // Reported: http://github.com/P3pp3rF1y/SophisticatedCore/issues/449.
 	)
 	event.add("c:drinks/juice", "biomeswevegone:aloe_vera_juice")
-	event.add("c:ice", "#biomeswevegone:black_ice", "#biomeswevegone:borealis_ice") // TODO: Report this?
+	event.add("c:ice", "#biomeswevegone:black_ice", "#biomeswevegone:borealis_ice") // Not a typical common tag, cannot report. Used for Create Bitterballen.
 	event.add("supplementaries:statue_swords", "#minecraft:swords", "#minecraft:spears")
 	event.add("cobblemon:water_stone_ores", "mega_showdown:mega_meteorid_water_ore") // Reported: https://github.com/yajatkaul/CobblemonMegaShowdown/issues/144
 	event.add("cobblemon:dawn_stone_ores", "mega_showdown:mega_meteorid_dawn_ore")
@@ -23,11 +23,11 @@ ServerEvents.tags("item", event => {
 	event.add("cobblemon:thunder_stone_ores", "mega_showdown:mega_meteorid_thunder_ore")
 	event.add("c:tools/spear", "#minecraft:spears") // Reported on Backported Spears, but marked as "Won't fix:  https://github.com/Unknowneth/Backported-Spears/issues/60. Vanilla Backport also doesn't add it".
 	event.add("mega_showdown:mega_stone", /^zamega:/).remove("zamega:ange") // TODO: Report this.
-	event.add("c:ores", "#cobblemonraiddens:raidite_ores") // TODO: Report this. Also missing in block tag.
-	event.add("c:ores_in_ground/stone", "cobblemonraiddens:raidite_ore") // TODO: Report this. Also missing in block tag.
-	event.add("c:ores_in_ground/deepslate", "cobblemonraiddens:deepslate_raidite_ore") // TODO: Report this. Also missing in block tag.
+	event.add("c:ores", "#cobblemonraiddens:raidite_ores") // Reported: https://github.com/necro50n3/cobblemon-raiddens/issues/73.
+	event.add("c:ores_in_ground/stone", "cobblemonraiddens:raidite_ore") // Reported: https://github.com/necro50n3/cobblemon-raiddens/issues/73.
+	event.add("c:ores_in_ground/deepslate", "cobblemonraiddens:deepslate_raidite_ore") // Reported: https://github.com/necro50n3/cobblemon-raiddens/issues/73.
 	event.add("c:loom_patterns", "sleep_tight:moon_banner_pattern") // https://github.com/MehVahdJukaar/sleep_tight/issues/156
-	event.add("c:foods/fruit", "yungscavebiomes:prickly_peach") // TODO: Report this.
+	event.add("c:foods/fruit", "yungscavebiomes:prickly_peach") // Reported: https://github.com/YUNG-GANG/YUNGs-Mods/issues/243.
 
 	// More compatibility.
 	event.add("c:tool/knives", "mowziesmobs:naga_fang_dagger")
@@ -157,7 +157,7 @@ ServerEvents.tags("block", event => {
 	event.add("minecraft:combination_step_sound_blocks",
 		"#bubble_cobble:coinstacks",
 		"#snowyspirit:gumdrops",
-		"yungscavebiomes:ice_sheet"
+		"yungscavebiomes:ice_sheet" // Reported: https://github.com/YUNG-GANG/YUNGs-Mods/issues/244.
 	)
 	event.add("create:brittle", // Allows these blocks to be assembled/unassembled in contraptions without destroying themselves.
 		"cobblemon:cleanse_tag", "cobblemon:spell_tag", "cobblemon:weakness_policy", "cobblemon:blunder_policy",
@@ -604,8 +604,8 @@ ServerEvents.tags("worldgen/biome", event => {
 
 		if (Platform.isLoaded("integrated_mowzies_mobs")) {
 			// event.remove("mowziesmobs:has_structure/monastery_biomes", "biomeswevegone:lush_stacks") // Monasteries in the freaking ocean.
-			event.remove("mowziesmobs:has_structure/monastery_biomes", "#c:is_mountain", "#c:is_snowy") // Monasteries in the freaking ocean.
-			event.remove("mowziesmobs:has_structure/frostmaw_arena_biomes", "#c:is_mountain", "#c:is_snowy", "#c:is_icy", "#c:is_aquatic_icy") // Monasteries in the freaking ocean.
+			event.add("mowziesmobs:has_structure/monastery_biomes", "#c:is_mountain", "#c:is_snowy")
+			event.add("mowziesmobs:has_structure/frostmaw_arena_biomes", "#c:is_mountain", "#c:is_snowy", "#c:is_icy", "#c:is_aquatic_icy")
 		}
 	}
 })
