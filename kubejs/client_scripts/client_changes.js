@@ -60,6 +60,47 @@ ClientEvents.highlight(event => {
 	}
 })
 
+function file_link(link, text) {
+	return Text.of(text || link).blue().underlined().clickOpenFile(link).hover("Click to open")
+}
+
+const DEFUNCT_PATHS = [
+	 // Currently empty but it works.
+	// "kubejs/data/bubble_cobble/advancement/cooking/drink_all_wine.json"
+]
+const DEFUNCT_PATH_MESSAGE = Text.join(
+	"Found files which should ", Text.red("no longer exist"), " after updating.\n",
+	"This may cause unintended behavior. I heavily suggest to:\n",
+	"  • Go to this modpack's ", file_link("", "root folder"), "\n",
+	"  • ", Text.red("Delete"), " these folders: ", file_link("kubejs"), " ", file_link("global_packs"), " ", "\n", // Tecnically file_link("config/remi"), too, but hold off
+	"  • ", Text.red("Update"), " the modpack again\n",
+	"For security reasons, I cannot delete these myself. ", Text.white("🧊"),
+).yellow()
+
+ClientEvents.loggedIn(event => {
+	Client.scheduleInTicks(10 * SEC, handle_defunct_files)
+})
+// KeyBindEvents.pressed("bubble_cobble.mouse_wheel_up", event => {
+// 	handle_defunct_files()
+// })
+
+function handle_defunct_files() {
+	let found_files = DEFUNCT_PATHS.filter(json_file_exists)
+	if (found_files.length == 0) {
+		return
+	}
+	Client.chatListener.handleSystemMessage(DEFUNCT_PATH_MESSAGE, false)
+}
+
+function json_file_exists(path) {
+	try {
+		JSON.parse(JsonIO.readString(path))
+		return true
+	} catch (error) {
+		return false
+	}
+}
+
 // Purposely remove unused textures that take up a lot of memory space.
 // ClientEvents.generateAssets("after_mods", event => {
 // 	let $LoadedTexture  = Java.loadClass("dev.latvian.mods.kubejs.client.LoadedTexture")
