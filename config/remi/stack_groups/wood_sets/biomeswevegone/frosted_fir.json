@@ -1,0 +1,43 @@
+{
+	"__comment": "Generated data. Do not edit manually.",
+	"type": "remi:group",
+	"id": "biomeswevegone:wood_sets/frosted_fir",
+	"name": {
+		"text": "",
+		"extra": [
+			{
+				"text": "Frosted Fir",
+				"color": "#7F3FB2"
+			},
+			" Wood Set"
+		]
+	},
+	"priority": 1,
+	"contents": [
+		"item:biomeswevegone:frosted_fir_boat",
+		"item:biomeswevegone:frosted_fir_bookshelf",
+		"item:biomeswevegone:frosted_fir_branch",
+		"item:biomeswevegone:frosted_fir_button",
+		"item:biomeswevegone:frosted_fir_chest_boat",
+		"item:biomeswevegone:frosted_fir_cone",
+		"item:biomeswevegone:frosted_fir_crafting_table",
+		"item:biomeswevegone:frosted_fir_door",
+		"item:biomeswevegone:frosted_fir_fence",
+		"item:biomeswevegone:frosted_fir_fence_gate",
+		"item:biomeswevegone:frosted_fir_hanging_sign",
+		"item:biomeswevegone:frosted_fir_leaves",
+		"item:biomeswevegone:frosted_fir_log",
+		"item:biomeswevegone:frosted_fir_planks",
+		"item:biomeswevegone:frosted_fir_pressure_plate",
+		"item:biomeswevegone:frosted_fir_sign",
+		"item:biomeswevegone:frosted_fir_slab",
+		"item:biomeswevegone:frosted_fir_stairs",
+		"item:biomeswevegone:frosted_fir_trapdoor",
+		"item:biomeswevegone:frosted_fir_wood",
+		"item:biomeswevegone:stripped_frosted_fir_log",
+		"item:biomeswevegone:stripped_frosted_fir_wood",
+		"item:snowyspirit:biomeswevegone/sled_frosted_fir",
+		"item:supplementaries:biomeswevegone/cannon_boat_frosted_fir",
+		"item:supplementaries:biomeswevegone/way_sign_frosted_fir"
+	]
+}

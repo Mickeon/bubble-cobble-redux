@@ -1,0 +1,34 @@
+{
+	"parent": "biomeswevegone:biomeswevegone/adventure/root",
+	"display": {
+		"icon": {
+			"id": "biomeswevegone:stripped_holly_log"
+		},
+		"title": {
+			"color": "aqua",
+			"text": "Oh yeah yeah, that's the Hollywood all right",
+			"underlined": true,
+			"clickEvent": {
+				"action": "open_url",
+				"value": "https://www.youtube.com/watch?v=SvzC1WHZAxQ"
+			}
+		},
+		"description": {
+			"text": "And it was:\n- Vanilla Ice Cream\n- Peaches\n- Cream\n- Chocolate sauce\n- Cherries\n- Trifle\n- Jelly\n- AND... strawberry ice cream.",
+			"color": "gray",
+			"underlined": false
+		}
+	},
+	"criteria": {
+		"holly_wood": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "biomeswevegone:holly_logs"
+					}
+				]
+			}
+		}
+	}
+}

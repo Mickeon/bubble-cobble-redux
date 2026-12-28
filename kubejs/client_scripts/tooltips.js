@@ -65,6 +65,7 @@ ItemEvents.modifyTooltips(event => {
 	], WEARABLE_TOOLTIP)
 
 	event.add(["farmersdelight:tree_bark"], subtle("Use on stripped wood to defy logic"))
+	event.add("biomeswevegone:frost_amber_bottle", Text.join(Text.of("Sneak").color(MASCOT_COLOR), " and ", Text.of("use").color(MASCOT_COLOR), " to throw").color(MASCOT_COLOR_DARK))
 
 	if (Platform.isLoaded("sleep_tight")) {
 		event.add(["#sleep_tight:hammocks"], Text.of([`Placeable between `, Text.of(`3 blocks`).color(MASCOT_COLOR), ` or `, Text.of(`2 fences`).color(MASCOT_COLOR)]).color(MASCOT_COLOR_DARK))

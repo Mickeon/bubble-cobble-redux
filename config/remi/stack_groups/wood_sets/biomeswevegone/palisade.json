@@ -1,0 +1,45 @@
+{
+	"__comment": "Generated data. Do not edit manually.",
+	"type": "remi:group",
+	"id": "biomeswevegone:wood_sets/palisade",
+	"name": {
+		"text": "",
+		"extra": [
+			{
+				"text": "Palisade",
+				"color": "#A04D4E"
+			},
+			" Wood Set"
+		]
+	},
+	"priority": 1,
+	"contents": [
+		"item:biomeswevegone:flowering_palisade_leaves",
+		"item:biomeswevegone:hanging_palisade_leaves",
+		"item:biomeswevegone:palisade_boat",
+		"item:biomeswevegone:palisade_bookshelf",
+		"item:biomeswevegone:palisade_button",
+		"item:biomeswevegone:palisade_chest_boat",
+		"item:biomeswevegone:palisade_crafting_table",
+		"item:biomeswevegone:palisade_door",
+		"item:biomeswevegone:palisade_fence",
+		"item:biomeswevegone:palisade_fence_gate",
+		"item:biomeswevegone:palisade_hanging_sign",
+		"item:biomeswevegone:palisade_leaves",
+		"item:biomeswevegone:palisade_log",
+		"item:biomeswevegone:palisade_planks",
+		"item:biomeswevegone:palisade_pressure_plate",
+		"item:biomeswevegone:palisade_sapling",
+		"item:biomeswevegone:palisade_sign",
+		"item:biomeswevegone:palisade_slab",
+		"item:biomeswevegone:palisade_stairs",
+		"item:biomeswevegone:palisade_trapdoor",
+		"item:biomeswevegone:palisade_wood",
+		"item:biomeswevegone:ripe_palisade_leaves",
+		"item:biomeswevegone:stripped_palisade_log",
+		"item:biomeswevegone:stripped_palisade_wood",
+		"item:snowyspirit:biomeswevegone/sled_palisade",
+		"item:supplementaries:biomeswevegone/cannon_boat_palisade",
+		"item:supplementaries:biomeswevegone/way_sign_palisade"
+	]
+}

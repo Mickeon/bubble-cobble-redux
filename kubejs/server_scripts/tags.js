@@ -8,6 +8,7 @@ ServerEvents.tags("item", event => {
 		"biomesoplenty:blood_bucket", "biomesoplenty:liquid_null_bucket", // Reported: https://github.com/Glitchfiend/BiomesOPlenty/issues/2440.
 		"sophisticatedcore:xp_bucket", // Reported: http://github.com/P3pp3rF1y/SophisticatedCore/issues/449.
 	)
+	event.add("c:drinks", "biomeswevegone:frost_amber_bottle")
 	event.add("c:drinks/juice", "biomeswevegone:aloe_vera_juice")
 	event.add("c:ice", "#biomeswevegone:black_ice", "#biomeswevegone:borealis_ice") // Not a typical common tag, cannot report. Used for Create Bitterballen.
 	event.add("supplementaries:statue_swords", "#minecraft:swords", "#minecraft:spears")
@@ -27,11 +28,12 @@ ServerEvents.tags("item", event => {
 	event.add("c:ores_in_ground/stone", "cobblemonraiddens:raidite_ore") // Reported: https://github.com/necro50n3/cobblemon-raiddens/issues/73.
 	event.add("c:ores_in_ground/deepslate", "cobblemonraiddens:deepslate_raidite_ore") // Reported: https://github.com/necro50n3/cobblemon-raiddens/issues/73.
 	event.add("c:loom_patterns", "sleep_tight:moon_banner_pattern") // https://github.com/MehVahdJukaar/sleep_tight/issues/156
-	event.add("c:foods/fruit", "yungscavebiomes:prickly_peach") // Reported: https://github.com/YUNG-GANG/YUNGs-Mods/issues/243.
+	event.add("c:foods/fruit", "yungscavebiomes:prickly_peach", "biomeswevegone:vetal") // Reported one of the two: https://github.com/YUNG-GANG/YUNGs-Mods/issues/243.
+	event.add("minecraft:horse_food","biomeswevegone:vetal") // TODO: Report this?
 
 	// More compatibility.
 	event.add("c:tool/knives", "mowziesmobs:naga_fang_dagger")
-	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple")
+	event.add("cobblemon:held/leaves_leftovers", "biomeswevegone:green_apple", "biomeswevegone:vetal")
 	event.add("cobblemon:held/visibility/hat", "farmersdelight:skillet", "#supplementaries:flags")
 	event.add("cobblemon:pokedex_screen", "mowziesmobs:glowing_jelly")
 	event.add("farmersdelight:enchantable/knife", "mowziesmobs:naga_fang_dagger")
@@ -174,6 +176,7 @@ ServerEvents.tags("block", event => {
 		"yungscavebiomes:ice_sheet" // Reported: https://github.com/YUNG-GANG/YUNGs-Mods/issues/244.
 	)
 	event.add("create:brittle", // Allows these blocks to be assembled/unassembled in contraptions without destroying themselves.
+		"biomeswevegone:olive_moss_carpet", "biomeswevegone:olive_moss_sprouts",
 		"cobblemon:cleanse_tag", "cobblemon:spell_tag", "cobblemon:weakness_policy", "cobblemon:blunder_policy",
 	)
 
@@ -186,6 +189,9 @@ ServerEvents.tags("block", event => {
 	event.add("create:fan_processing_catalysts/blasting", "mynethersdelight:magma_cake_block", "cobblemon:fire_stone_block")
 	event.add("amendments:stairs_carpets", "#bubble_cobble:coinstacks", "cobblemon:tatami_mat", "minecraft:snow", "supplementaries:ash")
 	event.add("amendments:bubble_column_passable", "#create:fan_transparent")
+	event.add("artifacts:rooted_boots_grass", "biomeswevegone:olive_moss_block", "biomeswevegone:olive_moss_carpet")
+	event.add("cobblemon:natural", "biomeswevegone:olive_moss_carpet")
+
 
 	event.add("c:relocation_not_supported",	"immersive_furniture:furniture_proxy", "immersive_furniture:furniture_entity")
 
@@ -377,7 +383,7 @@ ServerEvents.tags("block", event => {
 	}
 
 	if (Platform.isLoaded("vanillabackport")) {
-		event.add("artifacts:rooted_boots_grass", "minecraft:pale_moss_carpet")
+		event.add("artifacts:rooted_boots_grass", "minecraft:pale_moss_block", "minecraft:pale_moss_carpet")
 		event.add("create:brittle", "minecraft:pale_moss_carpet")
 		event.add("create:fan_transparent", /^minecraft:.*copper_(bars|trapdoor)$/)
 		event.add("create:tree_attachment", "minecraft:pale_moss_carpet")
@@ -434,6 +440,11 @@ ServerEvents.tags("block", event => {
 		event.add("minecraft:causes_periodic_geyser_eruptions", "#bubble_cobble:very_hot")
 		event.add("minecraft:causes_continuous_geyser_eruptions", "cobblemon:fire_stone_block")
 	}
+
+	if (Platform.isLoaded("fieldguide")) {
+		event.add("fieldguide:multiblock_scan", "biomeswevegone:ironwood_glow_cherries")
+	}
+
 	if (Platform.isLoaded("subterrous")) {
 		let gem_torches = [
 			"subterrous:amethyst_torch", "subterrous:citrine_torch", "subterrous:quartz_torch", "subterrous:emerald_torch", "subterrous:lapis_torch", "subterrous:diamond_torch",
@@ -460,7 +471,8 @@ ServerEvents.tags("fluid", event => {
 ServerEvents.tags("entity_type", event => {
 	event.add("artifacts:creepers", "undergroundworlds:icy_creeper")
 	event.add("create:ignore_seat", "minecraft:bee")
-	event.add("passablefoliage:no_slowness", "biomeswevegone:oddion", "cobblemon:pokemon", "minecraft:allay", "minecraft:bee", "minecraft:cat", "minecraft:fox", "minecraft:creeper", "minecraft:ocelot", "minecraft:parrot", "minecraft:rabbit", "minecraft:silverfish", "minecraft:warden", "mowziesmobs:lantern", "sleep_tight:bedbug",  "undergroundworlds:icy_creeper", "undergroundworlds:jungle_bee")
+	event.add("minecraft:powder_snow_walkable_mobs", "biomeswevegone:bizzar") // TODO: Report this?
+	event.add("passablefoliage:no_slowness", "biomeswevegone:oddion", "biomeswevegone:bizzar", "cobblemon:pokemon", "minecraft:allay", "minecraft:bee", "minecraft:cat", "minecraft:fox", "minecraft:creeper", "minecraft:ocelot", "minecraft:parrot", "minecraft:rabbit", "minecraft:silverfish", "minecraft:warden", "mowziesmobs:lantern", "sleep_tight:bedbug",  "undergroundworlds:icy_creeper", "undergroundworlds:jungle_bee")
 
 	if (Platform.isLoaded("offgrid")) {
 		event.add("offgrid:surface_attaching", "immersive_paintings:glow_graffiti", "immersive_paintings:glow_painting", "immersive_paintings:graffiti", "immersive_paintings:painting", "biomeswevegone:wreath")
@@ -478,14 +490,17 @@ ServerEvents.tags("entity_type", event => {
 
 	if (Platform.isLoaded("fieldguide")) {
 		event.add("fieldguide:blacklisted", "gravestone:player_ghost", "artifacts:mimic")
-		event.add("fieldguide:passive", "mowziesmobs:grottol") // It runs away from you.
+		event.add("fieldguide:passive",
+			"biomeswevegone:bizzar", // It doesn't care if you attack it.
+			"mowziesmobs:grottol", // It runs away from you.
+		)
 		if (Platform.isLoaded("cozycafe")) {
 			event.add("fieldguide:blacklisted", "cozycafe:customer")
 		}
 	}
 
 	if (Platform.isLoaded("vanillabackport")) {
-		event.add("minecraft:followable_friendly_mobs", "cobblemon:pokemon", "supplementaries:pignata", "biomeswevegone:oddion", "biomeswevegone:pumpkin_warden", "cobblemon:npc", "sleep_tight:bedbug", "ribbits:ribbit")
+		event.add("minecraft:followable_friendly_mobs", "cobblemon:pokemon", "supplementaries:pignata", "biomeswevegone:bizzar", "biomeswevegone:oddion", "biomeswevegone:pumpkin_warden", "cobblemon:npc", "sleep_tight:bedbug", "ribbits:ribbit")
 		event.add("supplementaries:cage_catchable", "minecraft:copper_golem", "minecraft:sulfur_cube")
 		event.add("supplementaries:can_dismount_boats", "minecraft:creaking")
 		event.add("supplementaries:flute_pet", "minecraft:copper_golem", "minecraft:sulfur_cube", "minecraft:happy_ghast", "minecraft:nautilus", "minecraft:zombie_nautilus")
@@ -574,6 +589,8 @@ ServerEvents.tags("worldgen/biome", event => {
 	// This usually only spawns in the Mystic Grove, otherwise.
 	event.add("biomesoplenty:has_wolf_variant/spectral", "biomesoplenty:ominous_woods", "biomeswevegone:pale_bog")
 	event.add("biomeswevegone:has_structure/prairie_house", "biomesoplenty:prairie")
+	event.add("biomeswevegone:has_structure/lonely_cabin", "biomesoplenty:coniferous_forest", "biomesoplenty:snowy_coniferous_forest")
+	event.add("biomeswevegone:has_structure/eroded_fortress", "biomesoplenty:muskeg", "biomesoplenty:snowy_coniferous_forest", "minecraft:snowy_plains") // Otherwise no one will see this thing in their lifetime.
 
 	if (Platform.isLoaded("urban_decor")) {
 		event.add("urban_decor:azure_polyanthous_generates_in", "#minecraft:is_jungle", "#c:is_snowy", "#c:is_flower_forest")

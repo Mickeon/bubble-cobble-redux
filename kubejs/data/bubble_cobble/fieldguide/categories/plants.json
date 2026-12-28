@@ -2,6 +2,29 @@
 	"target_category": "fieldguide:plants",
 	"contents": [
 		{
+			"_comment": "Not appropriate, but fine for now. Should be merged with its tree's entry.",
+			"type": "entry",
+			"id": "biomeswevegone:fir_branch"
+		},
+		{
+			"_comment": "Not appropriate, but fine for now. Should be merged with its tree's entry.",
+			"type": "entry",
+			"id": "biomeswevegone:frosted_fir_branch"
+		},
+		{
+			"_comment": "Not appropriate, but fine for now. Should be merged with its tree's entry.",
+			"type": "entry",
+			"id": "biomeswevegone:hanging_palisade_leaves"
+		},
+		{
+			"type": "entry",
+			"id": "biomeswevegone:shelf_fungi"
+		},
+		{
+			"type": "entry",
+			"id": "biomeswevegone:frosted_amber_fir_cone"
+		},
+		{
 			"type": "entry",
 			"id": "subterrous:bice_lichen"
 		},

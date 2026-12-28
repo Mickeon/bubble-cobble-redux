@@ -1,5 +1,6 @@
 {
 	"targets": [
+		"biomeswevegone:ironwood_glow_cherries",
 		"minecraft:cave_vines",
 		"minecraft:cave_vines_plant",
 		"farmersdelight:gleaming_salad_block",

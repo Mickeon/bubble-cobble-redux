@@ -12,6 +12,9 @@
 		"offset": -12,
 		"scale": 1.5
 	},
+	"biomeswevegone:bizzar": {
+		"offset": -4
+	},
 	"minecraft:slime": {
 		"scale": 0.333
 	},

@@ -30,6 +30,15 @@
 			]
 		},
 		{
+			"id": "bubble_cobble:asphodel",
+			"display": "biomeswevegone:white_asphodel",
+			"visual_variants": [
+				{"variant_id": "whtie", "block": "biomeswevegone:white_asphodel"},
+				{"variant_id": "pink", "block": "biomeswevegone:pink_asphodel"},
+				{"variant_id": "yellow", "block": "biomeswevegone:yellow_asphodel"}
+			]
+		},
+		{
 			"id": "bubble_cobble:anemone",
 			"display": "biomeswevegone:pink_anemone",
 			"visual_variants": [
@@ -105,6 +114,23 @@
 			]
 		},
 		{
+			"id": "bubble_cobble:fairy_slipper",
+			"display": "biomeswevegone:fairy_slipper",
+			"visual_variants": [
+				{"variant_id": "common", "block": "biomeswevegone:fairy_slipper"},
+				{"variant_id": "frosted", "block": "biomeswevegone:frosted_fairy_slipper"}
+			]
+		},
+		{
+			"id": "bubble_cobble:fir_cone",
+			"display": "biomeswevegone:fir_cone",
+			"visual_variants": [
+				{"variant_id": "common", "block": "biomeswevegone:fir_cone"},
+				{"variant_id": "frosted", "block": "biomeswevegone:frosted_fir_cone"},
+				{"variant_id": "frosted_amber", "block": "biomeswevegone:frosted_amber_fir_cone"}
+			]
+		},
+		{
 			"id": "bubble_cobble:isidia",
 			"display": "subterrous:bice_isidia",
 			"visual_variants": [
@@ -130,6 +156,14 @@
 			"visual_variants": [
 				{"variant_id": "purple", "block": "biomesoplenty:lavender"},
 				{"variant_id": "white", "block": "biomesoplenty:white_lavender"}
+			]
+		},
+		{
+			"id": "bubble_cobble:leather_flower",
+			"display": "biomeswevegone:peach_leather_flower",
+			"visual_variants": [
+				{"variant_id": "peach", "block": "biomeswevegone:peach_leather_flower"},
+				{"variant_id": "violet", "block": "biomeswevegone:violet_leather_flower"}
 			]
 		},
 		{
@@ -174,6 +208,7 @@
 				{"variant_id": "osiria", "block": "biomeswevegone:osiria_rose"},
 				{"variant_id": "cyan", "block": "biomeswevegone:cyan_rose"},
 				{"variant_id": "black", "block": "biomeswevegone:black_rose"},
+				{"variant_id": "black", "block": "biomeswevegone:blue_rose"},
 				{"variant_id": "winter", "block": "biomeswevegone:winter_rose"},
 				{"variant_id": "beta", "block": "biomesoplenty:rose"}
 			]
@@ -202,6 +237,15 @@
 				{"variant_id": "common", "block": "biomeswevegone:tall_allium"},
 				{"variant_id": "pink", "block": "biomeswevegone:tall_pink_allium"},
 				{"variant_id": "white", "block": "biomeswevegone:tall_white_allium"}
+			]
+		},
+		{
+			"id": "bubble_cobble:tall_asphodel",
+			"display": "biomeswevegone:tall_white_asphodel",
+			"visual_variants": [
+				{"variant_id": "whtie", "block": "biomeswevegone:tall_white_asphodel"},
+				{"variant_id": "pink", "block": "biomeswevegone:tall_pink_asphodel"},
+				{"variant_id": "yellow", "block": "biomeswevegone:tall_yellow_asphodel"}
 			]
 		},
 		{

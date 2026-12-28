@@ -1,0 +1,7 @@
+{
+  "_comment": "Requires Vanilla Backport.",
+  "keys": [
+    "biomeswevegone:frosted_amber_clump"
+  ],
+  "soundEvent": "minecraft:block.resin.place"
+}

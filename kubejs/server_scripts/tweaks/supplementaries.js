@@ -54,7 +54,7 @@ ServerEvents.tags("block", event => {
 ServerEvents.tags("entity_type", event => {
 	// event.add("supplementaries:ash_blacklist", "minecraft:allay", "") // TODO: Report this. No mob seems to drop ash for some reason?
 	event.add("c:boats", "supplementaries:cannon_boat") // TODO: Report this.
-	event.add("supplementaries:flute_pet", "minecraft:iron_golem", "minecraft:snow_golem", "minecraft:player", "minecraft:turtle")
+	event.add("supplementaries:flute_pet", "biomeswevegone:bizzar", "minecraft:iron_golem", "minecraft:snow_golem", "minecraft:player", "minecraft:turtle")
 	event.add("supplementaries:urn_spawn", "minecraft:tropical_fish", "minecraft:rabbit") // Funny.
 })
 

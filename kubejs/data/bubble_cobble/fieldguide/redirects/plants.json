@@ -5,6 +5,16 @@
 			"target": "minecraft:lily_pad"
 		},
 		{
+			"_comment": "Doesn't work for some reason. Maybe a bug?",
+			"source": "biomeswevegone:flowering_palisade_leaves",
+			"target": "biomeswevegone:palisade_tree"
+		},
+		{
+			"_comment": "Doesn't work for some reason. Maybe a bug? Maybe I should made the composite entry myself?",
+			"source": "biomeswevegone:hanging_palisade_leaves",
+			"target": "biomeswevegone:palisade_tree"
+		},
+		{
 			"source": "create_bic_bit:sunflower_seeds",
 			"target": "minecraft:sunflower"
 		},
