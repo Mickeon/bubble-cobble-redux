@@ -95,6 +95,7 @@ mod_badges = [
 	"mc2discord=experimental",
 	"chatimage=experimental",
 	"zeta=library",
+	"subterrous=experimental",
 ]
 #Make mods apear under another mod in this format "parenModId=childId1, childId2", add ! at the beginning of parentId to prevent creating a fake parent
 mod_parents = [
@@ -164,6 +165,7 @@ mod_parents = [
 	"!idas=integrated_api, integrated_mowzies_mobs, integrated_stronghold",
 	"!integrated_mowzies_mobs=integratedpatches",
 	"!yo_hooks=yo_telemetry",
+	"!subterrous=biolith, nexuslib",
 ]
 
 [main]

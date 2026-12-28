@@ -1,0 +1,21 @@
+{
+	"target_category": "fieldguide:plants",
+	"contents": [
+		{
+			"type": "entry",
+			"id": "subterrous:bice_lichen"
+		},
+		{
+			"type": "entry",
+			"id": "subterrous:ochre_lichen"
+		},
+		{
+			"type": "entry",
+			"id": "subterrous:ochre_lichen"
+		},
+		{
+			"type": "entry",
+			"id": "subterrous:verdant_lichen"
+		}
+	]
+}

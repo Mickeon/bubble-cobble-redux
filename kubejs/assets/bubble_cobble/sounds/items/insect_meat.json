@@ -6,7 +6,8 @@
     "minersdelight:seasoned_arthropods",
     "minersdelight:silverfish_eggs",
     "minersdelight:weird_caviar",
-    "sleep_tight:bedbug_eggs"
+    "sleep_tight:bedbug_eggs",
+    "subterrous:antenna"
   ],
   "pitch": 2.5,
   "soundEvent": "minecraft:entity.spider.step",

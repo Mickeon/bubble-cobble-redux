@@ -1,0 +1,8 @@
+{
+	"require_mods": "subterrous",
+	"targets": [
+		"subterrous:lucent_glass",
+		"subterrous:lucent_glass_pane"
+	],
+	"colored_light": "#FFDD73"
+}

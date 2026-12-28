@@ -1,0 +1,17 @@
+{
+  "parent": "bubble_cobble:torches/gem/base",
+
+  "events": {
+    "onIdle": {
+      "interval": 40,
+      "interval_variance": 30,
+      "particles": [
+        {"id": "subterrous:lapis_gleam"}
+      ]
+    }
+  },
+
+  "applies": [
+    {"id": "subterrous:lapis_torch"}
+  ]
+}

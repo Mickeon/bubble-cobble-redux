@@ -346,6 +346,13 @@ remove_and_merge_into_tab("integrated_stronghold:main", "minecraft:tools_and_uti
 	"integrated_stronghold:music_disc_forlorn",
 ])
 }
+if (Platform.isLoaded("subterrous")) {
+remove_and_merge_into_tab("subterrous:subterrous_compatibility", "subterrous:subterrous", [
+	"farmersdelight:wolfram_knife",
+	"farmersdelight:rootwood_cabinet",
+	"farmersdelight:virid_cabinet",
+])
+}
 
 // Remove all non-max level Enchanted Books from searches, which is more than whatever mod is doing this already.
 // Commenting out for now, as it fails on startup for some reason.

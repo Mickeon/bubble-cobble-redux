@@ -514,7 +514,9 @@
 				{"type": "item", "id": "biomeswevegone:flowering_indigo_jacaranda_bush"},
 				{"type": "item", "id": "biomeswevegone:hydrangea_hedge"},
 				{"type": "item", "id": "minecraft:azalea"},
-				{"type": "item", "id": "minecraft:flowering_azalea"}
+				{"type": "item", "id": "minecraft:flowering_azalea"},
+				{"type": "item", "id": "subterrous:yellow_azalea"},
+				{"type": "item", "id": "subterrous:white_azalea"}
 			],
 			"text": [
 				"Shrub",

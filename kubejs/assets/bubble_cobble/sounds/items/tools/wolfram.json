@@ -1,0 +1,15 @@
+{
+  "keys": [
+    "subterrous:wolfram_shovel",
+    "subterrous:wolfram_pickaxe",
+    "subterrous:wolfram_axe",
+    "subterrous:wolfram_hoe",
+    "subterrous:wolfram_sword",
+    "subterrous:bulwark",
+    "subterrous:wolfram_helmet",
+    "subterrous:wolfram_chestplate",
+    "subterrous:wolfram_leggings",
+    "subterrous:wolfram_boots"
+  ],
+  "soundEvent": "subterrous:wolfram_equip"
+}

@@ -64,6 +64,8 @@ global.datagen.functions.remi_groups = function() {
 		{id: "quark:azalea"},
 		{id: "quark:blossom", display_name: "Trumpet"},
 		{id: "mynethersdelight:powdery", exclude: ["mynethersdelight:powdery_torch"]},
+		"subterrous:rootwood", // FIXME: Does not include farmersdelight:rootwood_cabinet due to stupid namespace.
+		"subterrous:virid", // FIXME: Does not include farmersdelight:virid_cabinet due to stupid namespace.
 	]
 	const all_item_ids = Registry.of("item").getValues()
 	WOOD_TYPES.forEach(wood_type => {

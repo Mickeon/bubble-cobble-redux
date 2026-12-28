@@ -11,6 +11,16 @@
 		{
 			"source": "farmersdelight:tomatoes_on_rope",
 			"target": "farmersdelight:tomatoes"
+		},
+		{
+			"_comment": "Doesn't work for some reason. Maybe a bug?",
+			"source": "subterrous:yellow_azalea_leaves",
+			"target": "minecraft:azalea_elaves"
+		},
+		{
+			"_comment": "Doesn't work for some reason. Maybe a bug?",
+			"source": "subterrous:white_azalea_leaves",
+			"target": "minecraft:azalea_elaves"
 		}
 	]
 }

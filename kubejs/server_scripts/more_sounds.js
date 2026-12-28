@@ -429,4 +429,9 @@ ServerEvents.tags("item", event => {
 		event.add("bubble_cobble:sounds/glass_frozen", "quark:diamond_heart") // Better than nothing...
 		event.add("bubble_cobble:sounds/grass_crunchy", "quark:moss_paste", "quark:pathfinders_quill")
 	}
+
+	if (Platform.isLoaded("subterrous")) {
+		event.add("bubble_cobble:sounds/sticky_sturdy", "subterrous:marl_ball")
+		event.add("more_sounds:wet", "subterrous:sparkgel")
+	}
 })

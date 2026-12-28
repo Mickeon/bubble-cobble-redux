@@ -1,0 +1,15 @@
+{
+  "attributes": {
+    "x": 0,
+    "y": 3,
+    "duration": 30
+  },
+  "attributes_variance": {
+    "x": 2,
+    "y": 1,
+    "duration": 10
+  },
+  "events": {
+    "onCarried": "onIdle"
+  }
+}

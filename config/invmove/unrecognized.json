@@ -226,7 +226,8 @@
     "xaero.map.gui.GuiMap": true,
     "xaero.map.gui.GuiWorldMapSettings": true,
     "xfacthd.atlasviewer.client.screen.AtlasScreen": false,
-    "xfacthd.atlasviewer.client.screen.SpriteInfoScreen": false
+    "xfacthd.atlasviewer.client.screen.SpriteInfoScreen": false,
+    "net.hecco.subterrous.definition.client.gui.screen.ledger.LedgerScreen": true
   },
   "hideBackground": {
     "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": false,

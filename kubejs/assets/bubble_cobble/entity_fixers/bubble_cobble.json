@@ -62,6 +62,15 @@
 	"sleep_tight:bedbug": {
 		"offset": -12
 	},
+	"subterrous:erythmite": {
+		"offset": -8
+	},
+	"subterrous:miasmer": {
+		"offset": 3
+	},
+	"subterrous:sparkslime": {
+		"offset": -8
+	},
 	"snowyspirit:gingerbread_golem": {
 		"offset": -4
 	},

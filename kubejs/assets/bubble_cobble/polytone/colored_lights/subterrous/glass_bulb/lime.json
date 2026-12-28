@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:lime_glass_bulb",
+	"colored_light": "#89E83C"
+}

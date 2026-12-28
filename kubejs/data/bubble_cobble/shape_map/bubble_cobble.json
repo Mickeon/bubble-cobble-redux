@@ -57,6 +57,14 @@
 		],
 		"sliceanddice:sprinkler": [
 			"sliceanddice:floor_sprinkler"
-		]
+		],
+		"subterrous:redstone_lantern": {
+			"shapes": [
+				"supplementaries:redstone_lantern"
+			],
+			"conditions": {
+				"exists": ["subterrous:redstone_lantern"]
+			}
+		}
 	}
 }

@@ -18,6 +18,7 @@
     "mega_showdown:pika_case",
     "minersdelight:copper_carrot",
     "minersdelight:copper_cup",
+    "subterrous:throwing_pick",
     "supplementaries:altimeter"
   ],
   "soundEvent": "minecraft:item.armor.equip_copper"

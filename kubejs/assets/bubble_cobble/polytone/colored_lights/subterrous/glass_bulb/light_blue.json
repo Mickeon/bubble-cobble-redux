@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:light_blue_glass_bulb",
+	"colored_light": "#3DBFE2"
+}

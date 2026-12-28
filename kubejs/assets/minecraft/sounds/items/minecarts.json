@@ -10,6 +10,7 @@
     "minecraft:hopper_minecart",
     "minecraft:minecart",
     "minecraft:tnt_minecart",
+    "subterrous:dnt_minecart",
     "supplementaries:dispenser_minecart"
   ],
   "pitch": 1.75,

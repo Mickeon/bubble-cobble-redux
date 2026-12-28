@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:orange_glass_bulb",
+	"colored_light": "#FF7A14"
+}

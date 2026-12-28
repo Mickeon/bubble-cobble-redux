@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:lapis_torch",
+	"colored_light": "#0f49ca"
+}

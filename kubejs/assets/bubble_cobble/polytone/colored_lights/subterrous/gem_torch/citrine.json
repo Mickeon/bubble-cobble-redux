@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:citrine_torch",
+	"colored_light": "#ec6700"
+}

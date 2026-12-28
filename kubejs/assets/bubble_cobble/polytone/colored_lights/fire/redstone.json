@@ -3,7 +3,11 @@
 		"minecraft:redstone_torch",
 		"minecraft:redstone_wall_torch",
 		"minecraft:redstone_ore",
-    	"minecraft:deepslate_redstone_ore"
+    	"minecraft:deepslate_redstone_ore",
+		{"id": "subterrous:redstone_cluster", "required": false},
+		{"id": "subterrous:redstone_heart", "required": false},
+		{"id": "subterrous:redstone_lantern", "required": false},
+		{"id": "subterrous:calibrated_redstone_heart", "required": false}
 	],
 	"colored_light": "#FF2200"
 }

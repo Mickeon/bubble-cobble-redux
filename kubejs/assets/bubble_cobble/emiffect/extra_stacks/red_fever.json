@@ -1,0 +1,12 @@
+{
+	"id": "subterrous:red_fever",
+	"stacks": [
+		{
+			"type": "item",
+			"id": "subterrous:miasmer_spawn_egg",
+			"nbt": "{item_name: '{text:\"Caught in its breath\", color: \"green\"}'}"
+		},
+		"item:subterrous:miasmer_head",
+		"item:subterrous:redrift_bottle"
+	]
+}

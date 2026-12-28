@@ -88,6 +88,12 @@ if (Platform.isLoaded("quark")) {
 		"quark:mud_pillar",
 	)
 }
+if (Platform.isLoaded("subterrous")) {
+	DISABLED_ITEMS.push(
+		// All of these are disabled items (with an inappropriate namespace) but still show up in EMI.
+		/^(delicate_dyes|caverns_and_chasms|nomansland|bountifulfares)/
+	)
+}
 if (Platform.isLoaded("furniture")) {
 	DISABLED_ITEMS.push(
 		// In favour of MmmMmmMmmMmm's Target Dummy.

@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+	"id": "subterrous:ledgers_and_inventory_nodes",
+  "contents": [
+    "#item:subterrous:ledgers",
+    "#item:subterrous:inventory_nodes"
+  ]
+}

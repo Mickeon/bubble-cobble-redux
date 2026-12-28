@@ -1,0 +1,38 @@
+{
+	"__comment": "Generated data. Do not edit manually.",
+	"type": "remi:group",
+	"id": "subterrous:wood_sets/rootwood",
+	"name": {
+		"text": "",
+		"extra": [
+			{
+				"text": "Rootwood",
+				"color": "#876B62"
+			},
+			" Wood Set"
+		]
+	},
+	"priority": 1,
+	"contents": [
+		"item:snowyspirit:subterrous/sled_rootwood",
+		"item:subterrous:rootwood",
+		"item:subterrous:rootwood_boat",
+		"item:subterrous:rootwood_button",
+		"item:subterrous:rootwood_chest_boat",
+		"item:subterrous:rootwood_door",
+		"item:subterrous:rootwood_fence",
+		"item:subterrous:rootwood_fence_gate",
+		"item:subterrous:rootwood_hanging_sign",
+		"item:subterrous:rootwood_log",
+		"item:subterrous:rootwood_planks",
+		"item:subterrous:rootwood_pressure_plate",
+		"item:subterrous:rootwood_sign",
+		"item:subterrous:rootwood_slab",
+		"item:subterrous:rootwood_stairs",
+		"item:subterrous:rootwood_trapdoor",
+		"item:subterrous:stripped_rootwood",
+		"item:subterrous:stripped_rootwood_log",
+		"item:supplementaries:subterrous/cannon_boat_rootwood",
+		"item:supplementaries:subterrous/way_sign_rootwood"
+	]
+}

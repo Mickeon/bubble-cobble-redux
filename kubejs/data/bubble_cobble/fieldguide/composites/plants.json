@@ -39,10 +39,21 @@
 		},
 		{
 			"id": "bubble_cobble:azalea",
-			"display": "bubble_cobble:azalea",
+			"display": "minecraft:azalea",
 			"visual_variants": [
 				{"variant_id": "common", "block": "minecraft:azalea"},
-				{"variant_id": "flowering", "block": "minecraft:flowering_azalea"}
+				{"variant_id": "pink", "block": "minecraft:flowering_azalea"},
+				{"variant_id": "yellow", "block": "subterrous:yellow_azalea"},
+				{"variant_id": "white", "block": "subterrous:white_azalea"}
+			]
+		},
+		{
+			"id": "bubble_cobble:azalea_lilies",
+			"display": "subterrous:pink_azalea_lilies",
+			"visual_variants": [
+				{"variant_id": "pink", "block": "subterrous:pink_azalea_lilies"},
+				{"variant_id": "yellow", "block": "subterrous:yellow_azalea_lilies"},
+				{"variant_id": "white", "block": "subterrous:white_azalea_lilies"}
 			]
 		},
 		{
@@ -94,6 +105,16 @@
 			]
 		},
 		{
+			"id": "bubble_cobble:isidia",
+			"display": "subterrous:bice_isidia",
+			"visual_variants": [
+				{"variant_id": "bice", "block": "subterrous:bice_isidia"},
+				{"variant_id": "ochre", "block": "subterrous:ochre_isidia"},
+				{"variant_id": "rufous", "block": "subterrous:rufous_isidia"},
+				{"variant_id": "verdant", "block": "subterrous:verdant_isidia"}
+			]
+		},
+		{
 			"id": "bubble_cobble:jacaranda_bush",
 			"display": "biomeswevegone:jacaranda_bush",
 			"visual_variants": [
@@ -109,6 +130,16 @@
 			"visual_variants": [
 				{"variant_id": "purple", "block": "biomesoplenty:lavender"},
 				{"variant_id": "white", "block": "biomesoplenty:white_lavender"}
+			]
+		},
+		{
+			"id": "bubble_cobble:lichen",
+			"display": "subterrous:bice_lichen",
+			"visual_variants": [
+				{"variant_id": "bice", "block": "subterrous:bice_lichen"},
+				{"variant_id": "ochre", "block": "subterrous:ochre_lichen"},
+				{"variant_id": "rufous", "block": "subterrous:rufous_lichen"},
+				{"variant_id": "verdant", "block": "subterrous:verdant_lichen"}
 			]
 		},
 		{

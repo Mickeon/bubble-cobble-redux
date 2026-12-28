@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:diamond_torch",
+	"colored_light": "#2ce0d8"
+}

@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:magenta_glass_bulb",
+	"colored_light": "#E21FD9"
+}

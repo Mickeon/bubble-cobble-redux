@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:emerald_torch",
+	"colored_light": "#09de44"
+}

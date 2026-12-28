@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "id": "subterrous:billowing_potions",
+  "contents": [
+    "subterrous:billowing_potion"
+  ]
+}

@@ -84,7 +84,11 @@
     "cobblemon:lobaila",
     "cobblemon:wide_lens",
     "cobblemon:air_balloon",
-    "cobblemon:sticky_barb"
+    "cobblemon:sticky_barb",
+    "subterrous:citrine_rose",
+    "subterrous:pink_azalea_lilies",
+    "subterrous:white_azalea_lilies",
+    "subterrous:yellow_azalea_lilies"
   ],
   "enableAnimationSmoothing": true,
   "enableInWorldMapRendering": true,

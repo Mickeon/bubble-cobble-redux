@@ -1,0 +1,17 @@
+{
+  "parent": "bubble_cobble:torches/gem/base",
+
+  "events": {
+    "onIdle": {
+      "interval": 40,
+      "interval_variance": 30,
+      "particles": [
+        {"id": "subterrous:diamond_gleam"}
+      ]
+    }
+  },
+
+  "applies": [
+    {"id": "subterrous:diamond_torch"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "subterrous:stopwatch"
+  ],
+  "pitch": 1.15,
+  "soundEvent": "subterrous:stopwatch_start",
+  "volume": 0.25
+}

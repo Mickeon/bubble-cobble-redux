@@ -1,0 +1,22 @@
+{
+  "type": "remi:group",
+  "id": "subterrous:glazed_marlstone",
+  "contents": [
+    "subterrous:white_glazed_marlstone",
+    "subterrous:light_gray_glazed_marlstone",
+    "subterrous:gray_glazed_marlstone",
+    "subterrous:black_glazed_marlstone",
+    "subterrous:brown_glazed_marlstone",
+    "subterrous:red_glazed_marlstone",
+    "subterrous:orange_glazed_marlstone",
+    "subterrous:yellow_glazed_marlstone",
+    "subterrous:lime_glazed_marlstone",
+    "subterrous:green_glazed_marlstone",
+    "subterrous:cyan_glazed_marlstone",
+    "subterrous:light_blue_glazed_marlstone",
+    "subterrous:blue_glazed_marlstone",
+    "subterrous:purple_glazed_marlstone",
+    "subterrous:magenta_glazed_marlstone",
+    "subterrous:pink_glazed_marlstone"
+  ]
+}

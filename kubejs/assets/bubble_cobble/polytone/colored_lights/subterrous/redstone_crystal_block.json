@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:redstone_crystal_block",
+	"colored_light": "#BB0000"
+}

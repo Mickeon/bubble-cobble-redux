@@ -1,0 +1,12 @@
+{
+	"require_mods": "subterrous",
+	"targets": [
+		"subterrous:citrine_cluster",
+		"subterrous:citrine_rose",
+		"subterrous:glimmering_rosebud",
+		"subterrous:large_citrine_bud",
+		"subterrous:medium_citrine_bud",
+		"subterrous:small_citrine_bud"
+	],
+	"colored_light": "#ff7a13"
+}

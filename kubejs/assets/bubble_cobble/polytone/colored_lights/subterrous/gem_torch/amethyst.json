@@ -1,0 +1,5 @@
+{
+	"require_mods": "subterrous",
+	"targets": "subterrous:amethyst_torch",
+	"colored_light": "#9a39dc"
+}

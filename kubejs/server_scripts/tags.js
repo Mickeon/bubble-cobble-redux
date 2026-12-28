@@ -149,6 +149,20 @@ ServerEvents.tags("item", event => {
 			"relics:raw_meatball",
 		)
 	}
+	if (Platform.isLoaded("subterrous")) {
+		let gem_torches = ["subterrous:amethyst_torch", "subterrous:citrine_torch", "subterrous:quartz_torch", "subterrous:emerald_torch", "subterrous:lapis_torch", "subterrous:diamond_torch"]
+
+		event.add("amendments:sets_on_fire", gem_torches)
+		event.add("bubble_cobble:always_keep_on_death", "#subterrous:ledgers", "subterrous:transponder_compass", "subterrous:stopwatch")
+		event.add("bubble_cobble:lanterns", "subterrous:redstone_lantern")
+		event.add("cobblemon:held/visibility/hat", "subterrous:citrine_spectacles", "subterrous:yellow_azalea_crown", "subterrous:pink_azalea_crown", "subterrous:white_azalea_crown")
+		if (Platform.isLoaded("connectiblechains")) {
+			event.add("connectiblechains:hangable_items", "subterrous:redstone_lantern")
+		}
+		if (Platform.isLoaded("quark")) {
+			event.add("quark:shiba_lights", "subterrous:redstone_lantern", gem_torches)
+		}
+	}
 })
 
 ServerEvents.tags("block", event => {
@@ -419,6 +433,20 @@ ServerEvents.tags("block", event => {
 		event.add("minecraft:support_override_cactus_flower", "biomeswevegone:barrel_cactus", "biomeswevegone:flowering_barrel_cactus", "farmersdelight:rich_soil_farmland")
 		event.add("minecraft:causes_periodic_geyser_eruptions", "#bubble_cobble:very_hot")
 		event.add("minecraft:causes_continuous_geyser_eruptions", "cobblemon:fire_stone_block")
+	}
+	if (Platform.isLoaded("subterrous")) {
+		let gem_torches = [
+			"subterrous:amethyst_torch", "subterrous:citrine_torch", "subterrous:quartz_torch", "subterrous:emerald_torch", "subterrous:lapis_torch", "subterrous:diamond_torch",
+			"subterrous:amethyst_wall_torch", "subterrous:citrine_wall_torch", "subterrous:quartz_wall_torch", "subterrous:emerald_wall_torch", "subterrous:lapis_wall_torch", "subterrous:diamond_torch"
+		]
+
+		event.add("carryon:block_blacklist", "subterrous:calibrated_daylight_detector", "subterrous:calibrated_redstone_heart", "subterrous:citrine_rose", "subterrous:miasmer_head", "subterrous:note_channel_base", "subterrous:stochastor", ) // Non-typical block entities, they don't look carryable.
+		event.add("mynethersdelight:letios_flames", gem_torches)
+		event.add("mynethersdelight:showcase_flames", gem_torches)
+		event.add("subterrous:redrift_passes_through", "#create:fan_transparent")
+		if (Platform.isLoaded("vanillabackport")) {
+			event.add("subterrous:moss_setae_plantable_on", "minecraft:pale_moss_block")
+		}
 	}
 })
 
