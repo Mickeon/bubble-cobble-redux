@@ -10,5 +10,10 @@
   "debugChunkLoading": false,
   "debugThreadsStuck": false,
   "disableEternalStarlightProgress": false,
-  "skipTickingUnloadedFluxNetworks": false
+  "skipTickingUnloadedFluxNetworks": false,
+  "skipMods": [
+    "supplementaries"
+  ],
+  "verbose": false,
+  "heapDumpDirectory": ""
 }
