@@ -1,0 +1,47 @@
+{
+	"_comment": "I knoww I should have files for stairs and slabs, but eh...",
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "quark"
+		}
+	],
+	"blocks": [
+		"quark:white_shingles",
+		"quark:light_gray_shingles",
+		"quark:gray_shingles",
+		"quark:black_shingles",
+		"quark:brown_shingles",
+		"quark:red_shingles",
+		"quark:orange_shingles",
+		"quark:yellow_shingles",
+		"quark:lime_shingles",
+		"quark:green_shingles",
+		"quark:cyan_shingles",
+		"quark:light_blue_shingles",
+		"quark:blue_shingles",
+		"quark:purple_shingles",
+		"quark:magenta_shingles",
+		"quark:pink_shingles",
+		"quark:shingles"
+	],
+	"mappings": {
+		"arts_and_crafts:white_paintbrush": "quark:white_shingles",
+		"arts_and_crafts:light_gray_paintbrush": "quark:light_gray_shingles",
+		"arts_and_crafts:gray_paintbrush": "quark:gray_shingles",
+		"arts_and_crafts:black_paintbrush": "quark:black_shingles",
+		"arts_and_crafts:brown_paintbrush": "quark:brown_shingles",
+		"arts_and_crafts:red_paintbrush": "quark:red_shingles",
+		"arts_and_crafts:orange_paintbrush": "quark:orange_shingles",
+		"arts_and_crafts:yellow_paintbrush": "quark:yellow_shingles",
+		"arts_and_crafts:lime_paintbrush": "quark:lime_shingles",
+		"arts_and_crafts:green_paintbrush": "quark:green_shingles",
+		"arts_and_crafts:cyan_paintbrush": "quark:cyan_shingles",
+		"arts_and_crafts:light_blue_paintbrush": "quark:light_blue_shingles",
+		"arts_and_crafts:blue_paintbrush": "quark:blue_shingles",
+		"arts_and_crafts:purple_paintbrush": "quark:purple_shingles",
+		"arts_and_crafts:magenta_paintbrush": "quark:magenta_shingles",
+		"arts_and_crafts:pink_paintbrush": "quark:pink_shingles",
+		"arts_and_crafts:bleachdew_paintbrush": "quark:shingles"
+	}
+}

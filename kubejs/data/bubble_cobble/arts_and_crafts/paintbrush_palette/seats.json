@@ -1,5 +1,22 @@
 {
-	"blocks": "#create:seats",
+	"blocks": [
+		"create:white_seat",
+		"create:light_gray_seat",
+		"create:gray_seat",
+		"create:black_seat",
+		"create:brown_seat",
+		"create:red_seat",
+		"create:orange_seat",
+		"create:yellow_seat",
+		"create:lime_seat",
+		"create:green_seat",
+		"create:cyan_seat",
+		"create:light_blue_seat",
+		"create:blue_seat",
+		"create:purple_seat",
+		"create:magenta_seat",
+		"create:pink_seat"
+	],
 	"mappings": {
 		"arts_and_crafts:white_paintbrush": "create:white_seat",
 		"arts_and_crafts:light_gray_paintbrush": "create:light_gray_seat",

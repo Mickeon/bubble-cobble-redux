@@ -1,0 +1,27 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "quark"
+		}
+	],
+	"blocks": "#quark:stools",
+	"mappings": {
+		"arts_and_crafts:white_paintbrush": "quark:white_stool",
+		"arts_and_crafts:light_gray_paintbrush": "quark:light_gray_stool",
+		"arts_and_crafts:gray_paintbrush": "quark:gray_stool",
+		"arts_and_crafts:black_paintbrush": "quark:black_stool",
+		"arts_and_crafts:brown_paintbrush": "quark:brown_stool",
+		"arts_and_crafts:red_paintbrush": "quark:red_stool",
+		"arts_and_crafts:orange_paintbrush": "quark:orange_stool",
+		"arts_and_crafts:yellow_paintbrush": "quark:yellow_stool",
+		"arts_and_crafts:lime_paintbrush": "quark:lime_stool",
+		"arts_and_crafts:green_paintbrush": "quark:green_stool",
+		"arts_and_crafts:cyan_paintbrush": "quark:cyan_stool",
+		"arts_and_crafts:light_blue_paintbrush": "quark:light_blue_stool",
+		"arts_and_crafts:blue_paintbrush": "quark:blue_stool",
+		"arts_and_crafts:purple_paintbrush": "quark:purple_stool",
+		"arts_and_crafts:magenta_paintbrush": "quark:magenta_stool",
+		"arts_and_crafts:pink_paintbrush": "quark:pink_stool"
+	}
+}

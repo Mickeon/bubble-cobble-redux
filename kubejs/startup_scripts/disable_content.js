@@ -7,9 +7,6 @@ let $BuildCreativeModeTabContentsEvent = Java.loadClass("net.neoforged.neoforge.
 // - Are hidden from Creative tabs
 /** @type {Array<RegistryTypes.Item>} */
 const DISABLED_ITEMS = [
-	// Unused.
-	"urban_decor:sewing_needle",
-
 	// In favour of Brewin' and Chewin's cheese.
 	/^create_bic_bit:.*?cheese(?!_souffle)/,
 	"create_bic_bit:curdled_milk_bucket", // Note: Fails on startup if used as an Ingredient.
@@ -52,6 +49,10 @@ const DISABLED_ITEM_EXCEPTIONS = [
 	"gag:time_sand_pouch"
 ]
 
+if (Platform.isLoaded("urban_decor")) {
+	// Unused.
+	DISABLED_ITEMS.push("urban_decor:sewing_needle")
+}
 // if (Item.exists("minecraft:copper_nugget")) { // Items do not exist yet at this stage.
 if (Platform.isLoaded("vanillabackport")) {
 	// In favour of Minecraft's own Copper Nugget.

@@ -1,4 +1,10 @@
 {
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "urban_decor"
+		}
+	],
 	"blocks": [
 		"urban_decor:black_towel",
 		"urban_decor:blue_towel",

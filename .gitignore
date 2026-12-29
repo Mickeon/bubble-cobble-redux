@@ -84,6 +84,7 @@
 *panoptic*
 
 # Cache.
+/.cache/
 /cache
 /dynamic-*
 /emojiful

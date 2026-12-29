@@ -134,6 +134,7 @@
     "net.createmod.catnip.config.ui.ConfigModListScreen": false,
     "net.createmod.catnip.config.ui.SubMenuConfigScreen": false,
     "net.createmod.ponder.foundation.ui.PonderIndexScreen": true,
+    "net.hecco.subterrous.definition.client.gui.screen.ledger.LedgerScreen": true,
     "net.irisshaders.iris.gui.screen.ShaderPackScreen": true,
     "net.mehvahdjukaar.moonlight.core.client.config.DiscoverModsScreen": true,
     "net.mehvahdjukaar.moonlight.core.client.config.ModsTilesScreen": true,

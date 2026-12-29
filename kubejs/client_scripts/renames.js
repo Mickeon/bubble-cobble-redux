@@ -173,6 +173,27 @@ ClientEvents.lang("en_us", event => {
 		"emi_loot.item_predicate.enchant.levels_3": "§8(at least %s§8)§r",
 		"emi_loot.item_predicate.enchant.levels_4": "§8(at most %s§8)§r",
 	})
+
+	// Both Quark and Arts 'n' Crafts have Terracotta Shingles.
+	event.addAll("quark", {
+		"block.quark.white_shingles": "White Fancy Shingles",
+		"block.quark.light_gray_shingles": "Light Gray Fancy Shingles",
+		"block.quark.gray_shingles": "Gray Fancy Shingles",
+		"block.quark.black_shingles": "Black Fancy Shingles",
+		"block.quark.brown_shingles": "Brown Fancy Shingles",
+		"block.quark.red_shingles": "Red Fancy Shingles",
+		"block.quark.orange_shingles": "Orange Fancy Shingles",
+		"block.quark.yellow_shingles": "Yellow Fancy Shingles",
+		"block.quark.lime_shingles": "Lime Fancy Shingles",
+		"block.quark.green_shingles": "Green Fancy Shingles",
+		"block.quark.cyan_shingles": "Cyan Fancy Shingles",
+		"block.quark.light_blue_shingles": "Light Blue Fancy Shingles",
+		"block.quark.blue_shingles": "Blue Fancy Shingles",
+		"block.quark.purple_shingles": "Purple Fancy Shingles",
+		"block.quark.magenta_shingles": "Magenta Fancy Shingles",
+		"block.quark.pink_shingles": "Pink Fancy Shingles",
+		"block.quark.shingles": "Fancy Shingles"
+	})
 })
 
 // This doesn't work for the first load.

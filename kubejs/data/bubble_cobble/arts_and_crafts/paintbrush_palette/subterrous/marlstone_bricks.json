@@ -1,0 +1,47 @@
+{
+	"_comment": "I knoww I should have files for stairs, slabs, and walls, but eh...",
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "subterrous"
+		}
+	],
+	"blocks": [
+		"subterrous:white_marlstone_bricks",
+		"subterrous:light_gray_marlstone_bricks",
+		"subterrous:gray_marlstone_bricks",
+		"subterrous:black_marlstone_bricks",
+		"subterrous:brown_marlstone_bricks",
+		"subterrous:red_marlstone_bricks",
+		"subterrous:orange_marlstone_bricks",
+		"subterrous:yellow_marlstone_bricks",
+		"subterrous:lime_marlstone_bricks",
+		"subterrous:green_marlstone_bricks",
+		"subterrous:cyan_marlstone_bricks",
+		"subterrous:light_blue_marlstone_bricks",
+		"subterrous:blue_marlstone_bricks",
+		"subterrous:purple_marlstone_bricks",
+		"subterrous:magenta_marlstone_bricks",
+		"subterrous:pink_marlstone_bricks",
+		"subterrous:marlstone_bricks"
+	],
+	"mappings": {
+		"arts_and_crafts:white_paintbrush": "subterrous:white_marlstone_bricks",
+		"arts_and_crafts:light_gray_paintbrush": "subterrous:light_gray_marlstone_bricks",
+		"arts_and_crafts:gray_paintbrush": "subterrous:gray_marlstone_bricks",
+		"arts_and_crafts:black_paintbrush": "subterrous:black_marlstone_bricks",
+		"arts_and_crafts:brown_paintbrush": "subterrous:brown_marlstone_bricks",
+		"arts_and_crafts:red_paintbrush": "subterrous:red_marlstone_bricks",
+		"arts_and_crafts:orange_paintbrush": "subterrous:orange_marlstone_bricks",
+		"arts_and_crafts:yellow_paintbrush": "subterrous:yellow_marlstone_bricks",
+		"arts_and_crafts:lime_paintbrush": "subterrous:lime_marlstone_bricks",
+		"arts_and_crafts:green_paintbrush": "subterrous:green_marlstone_bricks",
+		"arts_and_crafts:cyan_paintbrush": "subterrous:cyan_marlstone_bricks",
+		"arts_and_crafts:light_blue_paintbrush": "subterrous:light_blue_marlstone_bricks",
+		"arts_and_crafts:blue_paintbrush": "subterrous:blue_marlstone_bricks",
+		"arts_and_crafts:purple_paintbrush": "subterrous:purple_marlstone_bricks",
+		"arts_and_crafts:magenta_paintbrush": "subterrous:magenta_marlstone_bricks",
+		"arts_and_crafts:pink_paintbrush": "subterrous:pink_marlstone_bricks",
+		"arts_and_crafts:bleachdew_paintbrush": "subterrous:marlstone"
+	}
+}

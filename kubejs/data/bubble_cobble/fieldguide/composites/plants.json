@@ -192,7 +192,7 @@
 			"id": "bubble_cobble:polyanthous",
 			"display": "urban_decor:cherry_polyanthous",
 			"visual_variants": [
-				{"variant_id": "cherry", "block": "urban_decor:cherry_polyanthous" },
+				{"variant_id": "cherry", "block": "urban_decor:cherry_polyanthous"},
 				{"variant_id": "daffodil", "block": "urban_decor:daffodil_polyanthous"},
 				{"variant_id": "spring", "block": "urban_decor:spring_polyanthous"},
 				{"variant_id": "mint", "block": "urban_decor:mint_polyanthous"},

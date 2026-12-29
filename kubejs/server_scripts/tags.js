@@ -635,6 +635,10 @@ ServerEvents.tags("worldgen/biome", event => {
 
 		event.add("idas:has_structure/hunters_cabin_biomes", "biomeswevegone:pumpkin_valley", "biomesoplenty:pumpkin_patch") // For Punpkin Cafe.
 		event.add("idas:has_structure/bazaar_biomes", "biomeswevegone:windswept_desert") // The sand color has to match roughly.
+		event.remove("idas:has_structure/byg_redwood_biomes", "byg:redwood_thicket") // This one ID was required for some reason, so tag failed to load.
+		event.add("idas:has_structure/byg_redwood_biomes", "biomeswevegone:redwood_thicket") // We replace it with its equivalent anyhow.
+		event.remove("idas:has_structure/bygmohogany_biomes", "byg:tropical_rainforest") // This one ID was required for some reason, so tag failed to load.
+		event.add("idas:has_structure/bygmohogany_biomes", "biomeswevegone:tropical_rainforest") // We replace it with its equivalent anyhow.
 
 		event.add("idas:has_structure/acacia_biomes", "#cobblemon:has_block/acacia_log")
 		event.add("idas:has_structure/birch_biomes", "#cobblemon:has_block/birch_log")

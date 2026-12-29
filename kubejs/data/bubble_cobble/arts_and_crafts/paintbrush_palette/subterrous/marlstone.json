@@ -1,0 +1,47 @@
+{
+	"_comment": "I knoww I should have files for stairs, slabs, and walls, but eh...",
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "subterrous"
+		}
+	],
+	"blocks": [
+		"subterrous:white_marlstone",
+		"subterrous:light_gray_marlstone",
+		"subterrous:gray_marlstone",
+		"subterrous:black_marlstone",
+		"subterrous:brown_marlstone",
+		"subterrous:red_marlstone",
+		"subterrous:orange_marlstone",
+		"subterrous:yellow_marlstone",
+		"subterrous:lime_marlstone",
+		"subterrous:green_marlstone",
+		"subterrous:cyan_marlstone",
+		"subterrous:light_blue_marlstone",
+		"subterrous:blue_marlstone",
+		"subterrous:purple_marlstone",
+		"subterrous:magenta_marlstone",
+		"subterrous:pink_marlstone",
+		"subterrous:marlstone"
+	],
+	"mappings": {
+		"arts_and_crafts:white_paintbrush": "subterrous:white_marlstone",
+		"arts_and_crafts:light_gray_paintbrush": "subterrous:light_gray_marlstone",
+		"arts_and_crafts:gray_paintbrush": "subterrous:gray_marlstone",
+		"arts_and_crafts:black_paintbrush": "subterrous:black_marlstone",
+		"arts_and_crafts:brown_paintbrush": "subterrous:brown_marlstone",
+		"arts_and_crafts:red_paintbrush": "subterrous:red_marlstone",
+		"arts_and_crafts:orange_paintbrush": "subterrous:orange_marlstone",
+		"arts_and_crafts:yellow_paintbrush": "subterrous:yellow_marlstone",
+		"arts_and_crafts:lime_paintbrush": "subterrous:lime_marlstone",
+		"arts_and_crafts:green_paintbrush": "subterrous:green_marlstone",
+		"arts_and_crafts:cyan_paintbrush": "subterrous:cyan_marlstone",
+		"arts_and_crafts:light_blue_paintbrush": "subterrous:light_blue_marlstone",
+		"arts_and_crafts:blue_paintbrush": "subterrous:blue_marlstone",
+		"arts_and_crafts:purple_paintbrush": "subterrous:purple_marlstone",
+		"arts_and_crafts:magenta_paintbrush": "subterrous:magenta_marlstone",
+		"arts_and_crafts:pink_paintbrush": "subterrous:pink_marlstone",
+		"arts_and_crafts:bleachdew_paintbrush": "subterrous:marlstone"
+	}
+}

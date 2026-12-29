@@ -1,0 +1,28 @@
+{
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "quark"
+		}
+	],
+	"blocks": "#quark:framed_glass_panes",
+	"mappings": {
+		"arts_and_crafts:white_paintbrush": "quark:white_framed_glass_pane",
+		"arts_and_crafts:light_gray_paintbrush": "quark:light_gray_framed_glass_pane",
+		"arts_and_crafts:gray_paintbrush": "quark:gray_framed_glass_pane",
+		"arts_and_crafts:black_paintbrush": "quark:black_framed_glass_pane",
+		"arts_and_crafts:brown_paintbrush": "quark:brown_framed_glass_pane",
+		"arts_and_crafts:red_paintbrush": "quark:red_framed_glass_pane",
+		"arts_and_crafts:orange_paintbrush": "quark:orange_framed_glass_pane",
+		"arts_and_crafts:yellow_paintbrush": "quark:yellow_framed_glass_pane",
+		"arts_and_crafts:lime_paintbrush": "quark:lime_framed_glass_pane",
+		"arts_and_crafts:green_paintbrush": "quark:green_framed_glass_pane",
+		"arts_and_crafts:cyan_paintbrush": "quark:cyan_framed_glass_pane",
+		"arts_and_crafts:light_blue_paintbrush": "quark:light_blue_framed_glass_pane",
+		"arts_and_crafts:blue_paintbrush": "quark:blue_framed_glass_pane",
+		"arts_and_crafts:purple_paintbrush": "quark:purple_framed_glass_pane",
+		"arts_and_crafts:magenta_paintbrush": "quark:magenta_framed_glass_pane",
+		"arts_and_crafts:pink_paintbrush": "quark:pink_framed_glass_pane",
+		"arts_and_crafts:bleachdew_paintbrush": "quark:framed_glass_pane"
+	}
+}

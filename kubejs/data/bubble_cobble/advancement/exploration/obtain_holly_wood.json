@@ -14,7 +14,7 @@
 			}
 		},
 		"description": {
-			"text": "And it was:\n- Vanilla Ice Cream\n- Peaches\n- Cream\n- Chocolate sauce\n- Cherries\n- Trifle\n- Jelly\n- AND... strawberry ice cream.",
+			"text": "And it was:\n• Vanilla Ice Cream;\n• Peaches;\n• Cream;\n• Chocolate sauce;\n• Cherries;\n• Trifle;\n• Jelly;\n• AND... strawberry ice cream.",
 			"color": "gray",
 			"underlined": false
 		}
@@ -25,7 +25,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "biomeswevegone:holly_logs"
+						"items": "#biomeswevegone:holly_logs"
 					}
 				]
 			}
