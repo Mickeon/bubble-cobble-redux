@@ -144,9 +144,6 @@
             "export": false
         },
 
-        "creativecore": {
-            "side": "BOTH"
-        },
         "geckolib": {
             "side": "BOTH"
         },

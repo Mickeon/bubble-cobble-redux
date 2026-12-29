@@ -28,7 +28,6 @@ mod_badges = [
 	"cozycafe=experimental",
 	"create_bic_bit=modpack",
 	"create=modpack",
-	"creativecore=library",
 	"crittersandcompanions=experimental",
 	"curios=library",
 	"dataanchor=library",
