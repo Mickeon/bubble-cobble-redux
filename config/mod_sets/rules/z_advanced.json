@@ -1,0 +1,122 @@
+{
+  "text": {"text":"My Ding-A-Ling","color": "dark_green","bold": true},
+  "entries": [
+    {
+      "text": "Development",
+      "description": {"text": "Utilities tailored to the ","extra": [{"text": "development","color": "#76DEEA"}," of ",{"text": "Bubble Cobble","bold":true},".\nThey offer useful insight, but may have a notable performance impact.\n\nThese are normally not exported to the modpack. If unsure, ",{"text": "don\u0027t worry","italic": true},"."]},
+      "target": "development_set",
+      "type": "toggle"
+    },
+    {
+      "text": "🗺 Map",
+      "description": {"text":"","extra":[{"text":"Xaero\u0027s Map","clickEvent":{"action":"open_url","value":"https://modrinth.com/mod/xaeros-world-map"},"color": "blue"},", Minimap, and anything to do with it.\n\nDisable if the ",{"text": "CPU","color": "dark_aqua"}," cannot keep up, although I ",{"text":"seriously","italic":true}," doubt you\u0027d want to, as ",{"text":"you won\u0027t be able to join the modpack\u0027s server","color":"dark_aqua"},"!"]},
+      "target": "xaero_map_set",
+      "type": "toggle"
+    },
+    {
+      "text": {"text":"⚠ Danger Zone ⚠","color":"red","bold":true},
+      "description": "That sign can\u0027t stop me, \u0027cause I can\u0027t read.",
+      "entries": [
+        {
+          "text": "KubeJS",
+          "description": "Mods focused purely on enshittifying the game.",
+          "target": "danger_kubejs_set",
+          "type": "toggle"
+        },
+        {
+          "targets": [
+            "modernfix",
+            "entityculling",
+            "particle_core",
+            "saturn",
+            "immediatelyfast",
+            "ferritecore",
+            "sodium",
+            "lithium",
+            "asyncparticles",
+            "fastvancements",
+            "ixeris",
+            "jasione",
+            "quick_pack",
+            "alltheleaks",
+            "afterburner",
+            "betterbiomeblend"
+          ],
+          "text": "Optimization",
+          "description": "Mods focused purely on optimizing the game.",
+          "type": "mod_set_group"
+        },
+        {
+          "targets": [
+            "sophisticatedbackpacks",
+            "sophisticatedcore",
+            "sophisticatedfix",
+            "sophisticatedstorage",
+            "sophisticateditemactions",
+            "sophisticatedsorter"
+          ],
+          "text": "Sophisticated Storage",
+          "description": "Mods focused purely on optimizing the chests in the game.",
+          "type": "mod_set_group"
+        },
+        {
+          "targets": [
+            "create",
+            "createdeco",
+            "create_deepfried",
+            "create_bic_bit",
+            "create_ltab",
+            "copycats",
+            "kubejs_create"
+          ],
+          "text": "Create",
+          "description": "Mods focused purely on optimizing the fun out of the game.",
+          "type": "mod_set_group"
+        },
+        {
+          "targets": [
+            "cobblemon",
+            "cobblemonraiddens",
+            "cobblemonintegrations",
+            "capture_xp",
+            "tim_core",
+            "rctmod",
+            "rctapi",
+            "cobbreeding",
+            "zamega",
+            "mega_showdown",
+            "cobblemon_battle_extras",
+            "asymmetricbattles"
+          ],
+          "text": "Cobblemon",
+          "description": "Mods focused purely on playing a different game.",
+          "type": "mod_set_group"
+        },
+        {
+          "targets": [
+            "sophisticatedbackpackscreateintegration",
+            "sophisticatedstoragecreateintegration",
+            "cobblemonintegrations",
+            "tmtcobfarm",
+            "sliceanddice"
+          ],
+          "text": "Compatibility",
+          "description": "Mods focused purely on integrating the mods in the game.",
+          "type": "mod_set_group"
+        },
+        {
+          "targets": [
+            "waterframes",
+            "watermedia",
+            "watermedia_binaries",
+            "waterui"
+          ],
+          "text": "KubeJS",
+          "description": "Mods focused purely on playing videos from the game.",
+          "type": "mod_set_group"
+        }
+      ],
+      "type": "config_group"
+    }
+  ]
+}

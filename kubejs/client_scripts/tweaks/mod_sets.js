@@ -1,15 +1,14 @@
 // requires: mod_sets
+// requires: moonlight
 
-// https://github.com/SettingDust/ModSets/blob/main/src/common/game/main/java/settingdust/mod_sets/game/ModSetsConfigScreenGenerator.java
-let $ModSetsConfigScreenGenerator = Java.loadClass("settingdust.mod_sets.game.ModSetsConfigScreenGenerator")
-let $TitleScreen = Java.loadClass("net.minecraft.client.gui.screens.TitleScreen")
+//let $TitleScreen = Java.loadClass("net.minecraft.client.gui.screens.TitleScreen")
 
 const MODS_TEXT = Text.translate("fml.menu.mods").getString()
 const SERVER_LINKS_TEXT = Text.translate("menu.server_links").getString()
 
 // Add easily-accessible Mod Sets button.
 NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
-	if (!(event.screen instanceof $PauseScreen || event.screen instanceof $TitleScreen)) {
+	if (!(event.screen instanceof $PauseScreen/* || event.screen instanceof $TitleScreen*/)) {
 		return
 	}
 
@@ -31,7 +30,10 @@ NativeEvents.onEvent($ScreenEvent$Init$Post, event => {
 	}
 
 	const modsets_button = $Button.builder(Text.translatableWithFallback("", "Sets"), button => {
-			Client.forceSetScreen($ModSetsConfigScreenGenerator.generateScreen(event.screen))
+			// Nothing works. I can't find how to recreate their screen.
+			// Client.forceSetScreen(new $ModSetsConfigScreen("advanced", {}))
+			// Let's just use Moonlight Lib for this. Only works when in a server.
+			Client.runCommandSilent("moonlight config mod_sets")
 		})
 		// .pos(screen.width * 0.5 + 104, screen.height * 0.5 - 24)
 		.pos(target_button.right, target_button.getY())

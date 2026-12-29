@@ -210,6 +210,7 @@
     "pigcart.particlerain.config.gui.ConfigScreen": true,
     "pigcart.particlerain.config.gui.MainConfigScreen": true,
     "settingdust.mod_sets.game.ModSetsConfigScreen": true,
+    "settingdust.mod_sets.minecraft.v21_1.game.RuleScreen": true,
     "snownee.jade.gui.HomeConfigScreen": true,
     "team.creative.creativecore.common.gui.integration.ContainerScreenIntegration": true,
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
