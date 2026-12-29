@@ -70,7 +70,7 @@ global.draw_shape_hint = (gui_graphics, delta_tracker) => {
 	// Text.of(`Press Tab to change shape`).color("white")
 	// gui_graphics.drawCenteredString(Client.font, text, pos_x + 96, gui_graphics.guiHeight() - 16, 0xFFFFFF)
 	gui_graphics.setColor(color_r, color_b, color_g, color_a)
-	gui_graphics.blitSprite("kubejs:hud/crosshair_multishape", pos_x - 10.5, pos_y - 8.5, 0, 21, 17)
+	gui_graphics.blitSprite("bubble_cobble:hud/crosshair_multishape", pos_x - 10.5, pos_y - 8.5, 0, 21, 17)
 
 	if (elapsed_time > TEXT_APPEAR_TIME) {
 		// let text_pos_x = pos_x + 64 + Math.sin(0.1 * elapsed_time) * 32

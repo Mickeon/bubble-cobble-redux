@@ -144,7 +144,7 @@ ClientEvents.generateAssets("after_mods", event => {
 		}
 		if (fourth) {
 			// I hate the way the EMI model does the split.
-			new_model.parent = "kubejs:item/tag/quarter_item"
+			new_model.parent = "bubble_cobble:item/tag/quarter_item"
 			textures.fourth = fourth
 		}
 		event.json(`${ID.namespace(item_tag)}:models/tag/item/${ID.path(item_tag)}`, new_model)
@@ -153,18 +153,18 @@ ClientEvents.generateAssets("after_mods", event => {
 	/** @param {RegistryTypes.ItemTag} item_tag @param {Array<string>} texture_paths */
 	function stacked_model(item_tag, texture_paths) {
 		const new_model = {
-			parent: "kubejs:item/tag/stacked_two_item",
+			parent: "bubble_cobble:item/tag/stacked_two_item",
 			textures: {
 				first: texture_paths[0],
 				second: texture_paths[1]
 			}
 		}
 		if (texture_paths.length >= 3) {
-			new_model.parent = "kubejs:item/tag/stacked_three_item"
+			new_model.parent = "bubble_cobble:item/tag/stacked_three_item"
 			new_model.textures.third = texture_paths[2]
 		}
 		if (texture_paths.length >= 4) {
-			new_model.parent = "kubejs:item/tag/stacked_four_item"
+			new_model.parent = "bubble_cobble:item/tag/stacked_four_item"
 			new_model.textures.fourth = texture_paths[3]
 		}
 		// console.log(new_model)
