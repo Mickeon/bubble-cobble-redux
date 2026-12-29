@@ -185,9 +185,13 @@
     "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": true,
     "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageSettingsScreen": true,
     "net.p3pp3rf1y.sophisticatedstoragecreateintegration.client.MountedStorageScreen": true,
+    "net.rasanovum.viaromana.addons.builtin.destination.teleportmap.TeleportMapScreen": true,
     "net.rasanovum.viaromana.client.gui.ChartingScreen": true,
+    "net.rasanovum.viaromana.client.gui.DirectTeleportManagementScreen": true,
+    "net.rasanovum.viaromana.client.gui.GroupManagementScreen": true,
     "net.rasanovum.viaromana.client.gui.LinkSignScreen": true,
     "net.rasanovum.viaromana.client.gui.TeleportMapScreen": true,
+    "net.rasanovum.viaromana.client.gui.WarpBlockScreen": true,
     "net.satisfy.herbalbrews.client.gui.CauldronGui": true,
     "net.satisfy.herbalbrews.client.gui.TeaKettleGui": true,
     "org.embeddedt.modernfix.screen.ModernFixConfigScreen": true,
@@ -226,8 +230,7 @@
     "xaero.map.gui.GuiMap": true,
     "xaero.map.gui.GuiWorldMapSettings": true,
     "xfacthd.atlasviewer.client.screen.AtlasScreen": false,
-    "xfacthd.atlasviewer.client.screen.SpriteInfoScreen": false,
-    "net.hecco.subterrous.definition.client.gui.screen.ledger.LedgerScreen": true
+    "xfacthd.atlasviewer.client.screen.SpriteInfoScreen": false
   },
   "hideBackground": {
     "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": false,

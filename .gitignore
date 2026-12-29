@@ -93,6 +93,8 @@
 /usernamecache.json
 /particular_cache
 /fieldguide_cache/
+/via_romana/cache-v8/
+/cartography/cache-v8/
 
 # Currently useless to push.
 /resourcepacks

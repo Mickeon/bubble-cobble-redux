@@ -5,6 +5,7 @@
 			"type": "item",
 			"id": "minecraft:white_bed",
 			"nbt": "{item_name: '{text:\"Death in the Dream Dimension\", color: \"green\"}'}"
-		}
+		},
+		"#block:via_romana:warp_block"
 	]
 }

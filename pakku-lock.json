@@ -11449,14 +11449,14 @@
             ]
         },
         {
-            "pakku_id": "tA6vMsjpri20Sal2",
+            "pakku_id": "tVc1V6jvaoLJWgyC",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
                 "modrinth": "via-romana"
             },
             "name": {
-                "modrinth": "Via Romana: Infrastructure-Driven Fast Travel"
+                "modrinth": "Via Romana"
             },
             "id": {
                 "modrinth": "FVToiKwr"
@@ -11464,29 +11464,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "via_romana-2.2.3+1.21.1-neoforge.jar",
+                    "file_name": "via_romana-3.0.3+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/I7nIGnGB/via_romana-2.2.3+1.21.1-neoforge.jar",
-                    "id": "I7nIGnGB",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/ajjnU8vo/via_romana-3.0.3+1.21.1-neoforge.jar",
+                    "id": "ajjnU8vo",
                     "parent_id": "FVToiKwr",
                     "hashes": {
-                        "sha512": "2a9b28661deedddfaf2d223fcb394b0df6bf58d4cc8db6ed10e00eb051e816d0c92c65c5462efb4186af62e498a9836f98f7f8d93d443f7e9711c88151c8e7a9",
-                        "sha1": "9a643a9a324bd25b8ee2067cec2971d6bbecc832"
+                        "sha512": "e7f2616cd567b4589555e25da7c23ab11e9dd3552b3b6bb24110e46a4aacf9e6d86cc608bfa2512f29e4cb71c6f5d943e5374249424838c9f1ca28bcfae46908",
+                        "sha1": "93d34c6b57e3571d5811b7f558d3c3332a3e45c7"
                     },
-                    "required_dependencies": [
-                        "P7dR8mSH",
-                        "z2XEADmE",
-                        "codAaoxh",
-                        "twkfQtEc"
-                    ],
-                    "size": 1252710,
-                    "date_published": "2026-08-13T08:41:14.551872Z"
+                    "required_dependencies": [],
+                    "size": 2796970,
+                    "date_published": "2026-12-28T03:34:41.599246Z"
                 }
             ]
         },

@@ -46,42 +46,39 @@
     "diagonalwindows:"
   ],
   "invalid_dimensions": [
-    "cobblemonraiddens:raid_dimension_type"
+    "cobblemonraiddens:raid_dimension_type",
+    "resource_world:dream_dimension"
   ],
-  "no_gui_charting": false,
+  "remove_node_on_invalid_path": false,
   "invalid_entities": [],
   "warp_block_ids": [
-    "via_romana:warp_block"
+    "via_romana:warp_block",
+    "supplementaries:way_sign_wall",
+    "supplementaries:doormat"
   ],
   "warp_block_tags": [
     "minecraft:all_signs"
   ],
-  "travel_fatigue_cooldown": 10,
-  "fast_movement_speed": 0.2,
-  "direct_warp": false,
+  "travel_cost": 0,
+  "distance_cost_minimum_levels": 1,
+  "travel_mode": "TELEPORT",
+  "travel_fatigue": 15,
+  "path_speed_boost": 20,
   "fog_of_war_distance": 10,
   "spline_animation_time": 2.0,
-  "maximum_map_dimension": 512,
-  "map_refresh_interval": 10,
-  "map_refresh_threshold": 10,
-  "map_save_interval": 5,
-  "biome_color_pairs": [
-    "biomeswevegone:pale_bog\u003d22"
+  "map_refresh_interval": 15,
+  "display_all_blocks": true,
+  "map_color_overrides": [
+    "minecraft:dirt_path\u003d13"
   ],
-  "use_biome_fallback_for_lowres": true,
-  "enable_remote_map_access": true,
-  "enable_surveyor_landmark": false,
-  "enable_surveyor_landmark_coloring": false,
-  "invalid_block_overlay_opacity": 0.4,
-  "biome_map_opacity": 0.3,
+  "remote_map_access": true,
   "node_vignette_opacity": 1.0,
-  "line_colors": [
-    "#ffffff",
-    "#cccccc"
-  ],
-  "line_opacity": 1.0,
+  "cloud_density": 0.5,
+  "cloud_render_scale": 0.5,
+  "map_lod_threshold": 0.4,
   "enable_teleport_particles": true,
   "enable_sign_particles": true,
   "enable_custom_cursor": true,
+  "no_gui_charting": false,
   "logging_enum": "NONE"
 }
