@@ -3,7 +3,7 @@
 // requires: remi
 
 global.datagen.functions.remi_groups = function() {
-	const PATH = "config/remi/stack_groups"
+	const PATH = "kubejs/assets/bubble_cobble/stack_groups"
 	const WOOD_TYPES = [
 		{id: "oak", exclude: [/(dark_oak|mossy|pale_oak)/]},
 		{id: "spruce"},
