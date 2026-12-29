@@ -1,5 +1,5 @@
 {
-  "_comment": "Removed Stick and Debug Stick.",
+  "_comment": "Removed Stick and Debug Stick. Changed sound event (inconsequentially).",
   "keys": [
     "minecraft:carrot_on_a_stick",
     "minecraft:warped_fungus_on_a_stick",

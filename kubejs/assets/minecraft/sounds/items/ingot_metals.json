@@ -1,5 +1,5 @@
 {
-  "_comment": "Removed nuggets, raw ores, and Netherite Scrap.",
+  "_comment": "Removed nuggets, raw ores, and Netherite Scrap. Changed sound event (inconsequentially).",
   "keys": [
     "minecraft:copper_ingot",
     "minecraft:gold_ingot",

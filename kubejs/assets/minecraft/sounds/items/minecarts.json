@@ -1,5 +1,5 @@
 {
-  "_comment": "Added modded minecarts.",
+  "_comment": "Change sound event. Added modded minecarts.",
   "keys": [
     "create:chest_minecart_contraption",
     "create:furnace_minecart_contraption",

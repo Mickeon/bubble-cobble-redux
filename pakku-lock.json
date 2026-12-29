@@ -10647,7 +10647,7 @@
             ]
         },
         {
-            "pakku_id": "9SCSchdTMUnilLnA",
+            "pakku_id": "4Wi2PXwfho3hAIbI",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
@@ -10662,7 +10662,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sounds-2.4.22+lts+1.21.1-neoforge.jar",
+                    "file_name": "sounds-2.8.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10670,19 +10670,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22+lts+1.21.1-neoforge.jar",
-                    "id": "kti7i9SG",
+                    "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/E2ombJFd/sounds-2.8.0+1.21.1-neoforge.jar",
+                    "id": "E2ombJFd",
                     "parent_id": "ZouiUX7t",
                     "hashes": {
-                        "sha512": "0dbfe1cd74be45241c5e95354e6466af10cb50ce780d87672337bd4de03fa708dc56eb013040bb2a02a941cf19b2b282385c6a5305695a4de3534627c645f053",
-                        "sha1": "cbfa42a31515e1bac4bafcdd974fbba29b7d106a"
+                        "sha512": "89ac222dd2689e8887f242d8042b319f326c9418d2db23ed8303ba35b6d75777841fe2a47de37a8089932e4a91eb2d20a811ca105294e80a59897456ba81c125",
+                        "sha1": "ed1ddd8a97b47fa570ace140a138d8de3e14a4af"
                     },
                     "required_dependencies": [
-                        "SNVQ2c0g",
-                        "1eAoo2KR"
+                        "1eAoo2KR",
+                        "SNVQ2c0g"
                     ],
-                    "size": 8732437,
-                    "date_published": "2025-12-12T18:32:56.300386Z"
+                    "size": 8111641,
+                    "date_published": "2026-12-24T13:31:50.324213Z"
                 }
             ]
         },

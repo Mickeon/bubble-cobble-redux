@@ -1,5 +1,5 @@
 {
-  "_comment": "Use our own tag for spawn eggs, removed Egg, lower pitch.",
+  "_comment": "Use our own tag for spawn eggs, removed Egg, lower pitch. Changed sound event (inconsequentially).",
   "keys": [
     "#bubble_cobble:sounds/spawn_eggs"
   ],

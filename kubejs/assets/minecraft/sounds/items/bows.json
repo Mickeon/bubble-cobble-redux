@@ -1,5 +1,5 @@
 {
-  "_comment": "Changed the sound event (requires Vanilla Backport).",
+  "_comment": "Changed the sound event (requires Vanilla Backport), pitch, and volume.",
   "keys": [
     "minecraft:bow",
     "minecraft:crossbow"

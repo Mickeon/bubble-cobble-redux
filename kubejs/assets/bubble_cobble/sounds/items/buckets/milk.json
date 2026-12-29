@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "minecraft:milk_bucket"
+  ],
+  "pitch": 1.5,
+  "soundEvent": "minecraft:item.bucket.fill_milk",
+  "volume": 0.25
+}

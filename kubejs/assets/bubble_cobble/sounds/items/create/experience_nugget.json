@@ -1,0 +1,7 @@
+{
+  "_comment": "More Sounds is meant to take care of this, but Experience Nuggets's definition is overshadowed by c:nuggets, so it needs to be handled separately.",
+  "keys": [
+    "create:experience_nugget"
+  ],
+  "soundEvent": "minecraft:block.amethyst_block.step"
+}

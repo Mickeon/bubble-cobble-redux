@@ -1,9 +1,9 @@
 {
-  "_comment": "Lowered the volume and increased the pitch.",
+  "_comment": "Lowered the volume and the pitch. Changed sound event (inconsequentially).",
   "keys": [
     "#c:foods/soup"
   ],
-  "pitch": 1.1,
+  "pitch": 1.25,
   "soundEvent": "minecraft:entity.mooshroom.suspicious_milk",
   "volume": 0.2
 }

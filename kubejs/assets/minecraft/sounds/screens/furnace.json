@@ -1,4 +1,5 @@
 {
+  "_comment": "Change entirely. Removed Blast Furnace (handled separately).",
   "keys": [
     "minecraft:furnace"
   ],

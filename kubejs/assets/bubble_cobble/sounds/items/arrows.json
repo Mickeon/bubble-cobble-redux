@@ -1,5 +1,4 @@
 {
-  "_comment": "Changed the sound event, volume, and pitch. Added Dart.",
   "keys": [
     "#minecraft:arrows",
     "mowziesmobs:dart"

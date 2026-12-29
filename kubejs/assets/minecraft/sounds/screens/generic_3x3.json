@@ -1,4 +1,5 @@
 {
+  "_comment": "Override for the Dispenser/Dropper screen in `redstone_item_movement`.",
   "keys": [
     "minecraft:generic_3x3"
   ],

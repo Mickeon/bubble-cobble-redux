@@ -1,5 +1,5 @@
 {
-  "_comment": "Removed Blaze Powder, Honey Bottle, Honeycomb.",
+  "_comment": "Removed Blaze Powder, Honey Bottle, Honeycomb. Changed sound event (inconsequentially).",
   "keys": [
     "minecraft:fermented_spider_eye",
     "minecraft:ghast_tear",

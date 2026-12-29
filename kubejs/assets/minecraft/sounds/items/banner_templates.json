@@ -1,0 +1,9 @@
+{
+  "_comment": "Use c:loom_patterns tag. Changed sound event, pitch, and volume.",
+  "keys": [
+    "#c:loom_patterns"
+  ],
+  "pitch": 1.25,
+  "soundEvent": "cobblemon:block.item_block.paper_large.place",
+  "volume": 0.25
+}

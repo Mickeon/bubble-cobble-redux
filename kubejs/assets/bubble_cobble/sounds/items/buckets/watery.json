@@ -8,5 +8,5 @@
   ],
   "pitch": 1.5,
   "soundEvent": "minecraft:item.bucket.fill_milk",
-  "volume": 0.5
+  "volume": 0.25
 }

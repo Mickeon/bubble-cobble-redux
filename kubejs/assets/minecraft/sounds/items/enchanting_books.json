@@ -1,0 +1,8 @@
+{
+  "_comment": "Remove Experience Bottle. Change everything to be less irritating.",
+  "keys": [
+    "minecraft:enchanted_book"
+  ],
+  "pitch": 0.75,
+  "soundEvent": "minecraft:block.chiseled_bookshelf.pickup.enchanted"
+}

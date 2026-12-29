@@ -179,6 +179,7 @@ ServerEvents.tags("item", event => {
 	)
 
 	// For the Sounds mod, using a single tag is considerably more performant, especially for so many individual item entries.
+	// The above is no longer the case as of 2.8.0. Still worth keeping because there's a lot of these, I guess.
 	event.add("bubble_cobble:sounds/sticky_sturdy",
 		"#brewinandchewin:foods/cheese_wedge",
 		"#cobblemon:regional_delicacies",

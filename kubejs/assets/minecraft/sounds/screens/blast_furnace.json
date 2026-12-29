@@ -1,4 +1,5 @@
 {
+  "_comment": "Override for the Furnace screen in `furnace`.",
   "keys": [
     "minecraft:blast_furnace"
   ],

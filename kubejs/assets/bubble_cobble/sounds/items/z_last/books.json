@@ -5,6 +5,5 @@
     "mega_showdown:rotom_catalogue"
   ],
   "pitch": 1.25,
-  "soundEvent": "minecraft:block.chiseled_bookshelf.pickup",
-  "volume": 0.1
+  "soundEvent": "minecraft:block.chiseled_bookshelf.pickup"
 }

@@ -7,5 +7,5 @@
   ],
   "pitch": 0.75,
   "soundEvent": "minecraft:item.bucket.empty_sulfur_cube",
-  "volume": 0.5
+  "volume": 0.25
 }
