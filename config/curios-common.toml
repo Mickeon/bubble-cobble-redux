@@ -9,4 +9,5 @@ slots = [
     "id=belt;add_cosmetic=false",
     "id=feet;add_cosmetic=false",
     "id=charm;add_cosmetic=false",
+    "id=spyglass;order=1000"
 ]

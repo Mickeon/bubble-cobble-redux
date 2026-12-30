@@ -173,6 +173,8 @@ key_key.ponder.ponder:key.keyboard.w:
 key_key.push_to_talk:key.keyboard.v:
 key_key.relics.active_abilities_list:key.keyboard.left.alt:
 key_key.relics.research_relic:key.keyboard.w:
+key_key.reliquified_spyglass.spyglass:key.keyboard.c:
+key_key.reliquified_spyglass.toggle_crystal_mark:key.keyboard.unknown:
 key_key.right:key.keyboard.d:
 key_key.saveToolbarActivator:key.keyboard.unknown:
 key_key.screenshot:key.keyboard.f12:

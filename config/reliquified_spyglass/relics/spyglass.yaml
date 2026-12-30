@@ -1,0 +1,75 @@
+abilitiesData:
+    abilities:
+        zoom:
+            # Base level contribution of this ability to the relic level cap
+            levelContribution: 5
+            # Weight of this ability in the relic level cap
+            levelWeight: 1
+            # Relic level at which the ability becomes unlocked
+            requiredLevel: 2
+            stats:
+                zoom:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 2.0
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 1.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:additive
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 10.0
+        crystal_vision:
+            # Base level contribution of this ability to the relic level cap
+            levelContribution: 0
+            # Weight of this ability in the relic level cap
+            levelWeight: 0
+            # Relic level at which the ability becomes unlocked
+            requiredLevel: 5
+            stats: {
+                }
+        crystal_mark:
+            # Base level contribution of this ability to the relic level cap
+            levelContribution: 5
+            # Weight of this ability in the relic level cap
+            levelWeight: 1
+            # Relic level at which the ability becomes unlocked
+            requiredLevel: 5
+            stats:
+                lock_time:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 2.5
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 3.5
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:additive
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 1.0
+                damage_multiplier:
+                    # Maximum base value of the stat. A random value within this range is assigned when the relic is first created
+                    maxInitialValue: 1.75
+                    # Upper limit of the stat after scaling
+                    maxThresholdValue: 1.7976931348623157E308
+                    # Minimum base value of the stat. A random value within this range is assigned when the relic is first created
+                    minInitialValue: 1.25
+                    # Lower limit of the stat after scaling
+                    minThresholdValue: 4.9E-324
+                    # Scaling model for the stat as the relic gains levels.
+                    scalingModel: relics:additive
+                    # Target value at maximum stat quality and the last level of the final rank.
+                    targetValue: 2.5
+levelingData:
+    # Amount of experience required to level up to relic level 1
+    initialCost: 50.0
+    # Increment in experience required for each subsequent level of the relic
+    step: 50.0
+lootData:
+    # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    entries: [
+        ]

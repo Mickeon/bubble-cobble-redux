@@ -635,6 +635,7 @@
             "id": {
                 "modrinth": "bbGCtEvb"
             },
+            "export": false,
             "files": [
                 {
                     "type": "modrinth",
@@ -9338,6 +9339,46 @@
                     ],
                     "size": 735913,
                     "date_published": "2026-12-02T04:13:28.889280Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "qXLaHNudcbVe71HN",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "reliquified-spyglass"
+            },
+            "name": {
+                "curseforge": "Reliquified Spyglass"
+            },
+            "id": {
+                "curseforge": "1695315"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Reliquified-Spyglass-1.21.1-NeoForge-v3.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10372/231/Reliquified-Spyglass-1.21.1-NeoForge-v3.1.jar",
+                    "id": "10372231",
+                    "parent_id": "1695315",
+                    "hashes": {
+                        "sha1": "8b4edb05a50be45dbec085c0d4d3ac96af968701",
+                        "md5": "60057366f155bf97866515fa5caf1ba7"
+                    },
+                    "required_dependencies": [
+                        "916747",
+                        "445274",
+                        "309927"
+                    ],
+                    "size": 129378,
+                    "date_published": "2026-12-17T04:47:15.923Z"
                 }
             ]
         },

@@ -1,0 +1,92 @@
+["Crystal Vision Ability"]
+	#Duration of the Crystal Vision ability in seconds
+	# Default: 30.0
+	# Range: 1.0 ~ 300.0
+	duration = 30.0
+	#Cooldown of the Crystal Vision ability in seconds
+	# Default: 30.0
+	# Range: 1.0 ~ 300.0
+	cooldown = 30.0
+	#Range in blocks to see entities through walls
+	# Default: 10.0
+	# Range: 1.0 ~ 64.0
+	wall_range = 10.0
+	#Duration in seconds of nausea/dizziness after Crystal Vision ends (default: 5.0, set to 0 to disable)
+	# Default: 5.0
+	# Range: 0.0 ~ 30.0
+	nausea_duration = 5.0
+	#Speed boost percentage for Crystal Mark lock-on while Crystal Vision is active at Rank 3 (default: 0.5 for +50% speed)
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	mark_lock_speed_boost = 0.5
+
+["Crystal Mark Ability"]
+	#Maximum distance in blocks to lock onto entities (default: 96 blocks / 6 chunks)
+	# Default: 96.0
+	# Range: 16.0 ~ 256.0
+	max_distance = 96.0
+	#Duration in seconds that an entity remains marked
+	# Default: 30.0
+	# Range: 5.0 ~ 300.0
+	duration = 30.0
+	#Time in seconds for the lock-on charge bar to fully decay from 100% to 0% when aim is lost (default: 2.5)
+	# Default: 2.5
+	# Range: 0.5 ~ 10.0
+	lock_decay_time = 2.5
+	#Time in seconds required to lock on at 0-star quality (lowest roll, default: 3.5)
+	# Default: 3.5
+	# Range: 0.5 ~ 10.0
+	lock_time_quality_0 = 3.5
+	#Time in seconds required to lock on at 5-star quality (highest roll, default: 2.5)
+	# Default: 2.5
+	# Range: 0.5 ~ 10.0
+	lock_time_quality_5 = 2.5
+	#Time in seconds required to lock on at maximum ability level (default: 1.0)
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	min_lock_time = 1.0
+	#Fallback base lock time in seconds (used if relic stat data is missing)
+	# Default: 3.0
+	# Range: 0.5 ~ 10.0
+	base_lock_time = 3.0
+	#Critical damage multiplier at 0-star quality (lowest roll, default: 1.25)
+	# Default: 1.25
+	# Range: 1.0 ~ 10.0
+	damage_mult_quality_0 = 1.25
+	#Critical damage multiplier at 5-star quality (highest roll, default: 1.75)
+	# Default: 1.75
+	# Range: 1.0 ~ 10.0
+	damage_mult_quality_5 = 1.75
+	#Critical damage multiplier at maximum ability level (default: 2.5)
+	# Default: 2.5
+	# Range: 1.0 ~ 10.0
+	max_damage_multiplier = 2.5
+	#Fallback base damage multiplier (used if relic stat data is missing)
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	base_damage_multiplier = 1.5
+	#Whether holding a valid ranged weapon or projectile item is required to lock onto targets.
+	#If set to false, the ability works with any item or even with empty hands.
+	require_ranged_item = true
+	#List of additional item IDs (e.g. 'minecraft:stick' or 'modid:custom_gun') that are recognized as valid items to trigger target lock-on.
+	allowed_items = ["minecraft:fishing_rod", "quark:pickarang", "quark:flamerang"]
+	#List of item IDs (e.g. 'minecraft:snowball' or 'modid:unwanted_weapon') that are forbidden from triggering or using target lock-on, even if they are ranged weapons or if require_ranged_item is false.
+	blacklisted_items = []
+
+["Experience & Leveling"]
+	#Experience points awarded per second (every 20 ticks) spent scoping with the spyglass (default: 2.0)
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	zoom_scoping_xp = 2.0
+	#Experience points awarded when activating Crystal Vision (default: 15.0)
+	# Default: 15.0
+	# Range: 0.0 ~ 1000.0
+	crystal_vision_xp = 15.0
+	#Experience points awarded upon locking onto a target with Crystal Mark (default: 5.0)
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	crystal_mark_lock_on_xp = 5.0
+	#Experience points awarded upon hitting a marked target with a homing projectile (default: 15.0)
+	# Default: 15.0
+	# Range: 0.0 ~ 1000.0
+	crystal_mark_sniper_hit_xp = 15.0

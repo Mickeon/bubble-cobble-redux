@@ -15,6 +15,11 @@ ItemEvents.modifyTooltips(event => {
 		// text.removeText(Text.translate("relics.description.researching.info", Text.keybind("key.relics.research_relic")))
 		text.dynamic("relic")
 	})
+	if (Platform.isLoaded("reliquified_spyglass")) {
+		event.modify("minecraft:spyglass", text => {
+			text.dynamic("relic")
+		})
+	}
 })
 
 // Allow "Research Relic Under Cursor" to also use W instead of Shift, like Create.

@@ -156,7 +156,8 @@
             "side": "BOTH"
         },
         "armor-statues": {
-            "side": "BOTH"
+            "side": "BOTH",
+            "export": false
         },
         "sophisticated-item-actions": {
             "side": "BOTH"
