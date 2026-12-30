@@ -9260,10 +9260,7 @@
             ]
         },
         {
-            "pakku_id": "YYP7hQJH1Z9AVEZl",
-            "pakku_links": [
-                "NHpCy3Yhjf52bVOg"
-            ],
+            "pakku_id": "Chh5q6AA9JvqOZZ8",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -9278,7 +9275,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "relics-1.21.1-0.12.11.jar",
+                    "file_name": "relics-1.21.1-0.12.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -9286,24 +9283,24 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/vbHeJsI4/relics-1.21.1-0.12.11.jar",
-                    "id": "vbHeJsI4",
+                    "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/hcBUHkAt/relics-1.21.1-0.12.15.jar",
+                    "id": "hcBUHkAt",
                     "parent_id": "OCJRPujW",
                     "hashes": {
-                        "sha512": "79be8b34655ae5590494120641dfcc48ecee886c210214348d0895725d1a634109e2440da72d6e04e478e657d0e6a47a7286856643205c79cc6bf446ca65474f",
-                        "sha1": "2a21b9d771375f8dca1dd43cc78f9ce05f804461"
+                        "sha512": "676df0d52faf73ae6f9749274a9976c7c139806cb2a82fae873c1e7a81f972f77e3e5cbb84eedb5b3e16a23d71df832293dd38d7767bd90775147e9fdaee2f1b",
+                        "sha1": "ac3789edb7ebb1e7415367992f555b0c0ccbaf3d"
                     },
                     "required_dependencies": [
-                        "RH2KUdKJ",
-                        "vvuO3ImH"
+                        "vvuO3ImH",
+                        "RH2KUdKJ"
                     ],
-                    "size": 5096604,
-                    "date_published": "2026-10-27T00:18:41.987787Z"
+                    "size": 5796010,
+                    "date_published": "2026-12-24T08:24:03.875319Z"
                 }
             ]
         },
         {
-            "pakku_id": "MVwjHRkNOY77wxsj",
+            "pakku_id": "0xqX4nc4qPXq6FTx",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -9318,7 +9315,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reliquified_artifacts-1.21.1-1.0.9.jar",
+                    "file_name": "reliquified_artifacts-1.21.1-1.0.13.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -9326,19 +9323,21 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/GnU07giL/versions/rAl46NpA/reliquified_artifacts-1.21.1-1.0.9.jar",
-                    "id": "rAl46NpA",
+                    "url": "https://cdn.modrinth.com/data/GnU07giL/versions/UlTxdDJO/reliquified_artifacts-1.21.1-1.0.13.jar",
+                    "id": "UlTxdDJO",
                     "parent_id": "GnU07giL",
                     "hashes": {
-                        "sha512": "8797ce1a64d483f74fccc380fbaa64821d04505e930b199c1300bbb6c1acfaa40ee2268b926802f3592915320ff500dd509a00308bfd7b69dd0f8c9e8f3172fb",
-                        "sha1": "3e194dd75e0431ef475576d2ab8948dc4359f8c0"
+                        "sha512": "4f751f96ea4fad5a329db573b9c889214e70a95ef0b0dc4e6867e748acef55b218ffff783fdb0ca2da06f1f963951debf4c6a080e3e856b99f923a86a283f670",
+                        "sha1": "6d274b92961be45fb389bd0379a654e50bb8754d"
                     },
                     "required_dependencies": [
-                        "OCJRPujW",
-                        "P0Mu4wcQ"
+                        "vvuO3ImH",
+                        "P0Mu4wcQ",
+                        "RH2KUdKJ",
+                        "OCJRPujW"
                     ],
-                    "size": 699259,
-                    "date_published": "2026-10-12T09:06:30.921221Z"
+                    "size": 735913,
+                    "date_published": "2026-12-02T04:13:28.889280Z"
                 }
             ]
         },

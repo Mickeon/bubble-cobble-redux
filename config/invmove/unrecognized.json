@@ -117,6 +117,7 @@
     "it.hurts.sskirillss.relics.client.screen.description.experience.ExperienceDescriptionScreen": true,
     "it.hurts.sskirillss.relics.client.screen.description.relic.RelicDescriptionScreen": true,
     "it.hurts.sskirillss.relics.client.screen.description.research.AbilityResearchScreen": true,
+    "it.hurts.sskirillss.relics.client.screen.description.research.GestureResearchScreen": true,
     "me.cominixo.betterf3.config.gui.ModConfigScreen": true,
     "me.cominixo.betterf3.config.gui.modules.ModulesScreen": true,
     "me.fzzyhmstrs.fzzy_config.screen.internal.ConfigScreen": true,
