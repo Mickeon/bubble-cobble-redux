@@ -170,9 +170,6 @@
         "watermedia": {
             "side": "BOTH"
         },
-        "cobble-caf-forms": {
-            "side": "BOTH"
-        },
         "cobblemonraiddens-typedesigns": {
             "side": "BOTH"
         },
@@ -245,6 +242,10 @@
         "cobblemon-modded-drops": {
             "type": "DATA_PACK",
             "side": "SERVER"
+        },
+        "cobble-caf-forms": {
+            "type": "DATA_PACK",
+            "side": "BOTH"
         }
     },
     "export_server_side_projects_to_client": true

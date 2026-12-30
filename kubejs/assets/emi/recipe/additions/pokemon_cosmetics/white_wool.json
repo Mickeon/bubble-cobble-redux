@@ -72,7 +72,8 @@
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:espurr\"}}",
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:hattrem\"}}",
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:ducklett\"}}",
-		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:mimikyu\"}}"
+		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:mimikyu\"}}",
+		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[],species:\"cobblemon:dragonite\"}}"
 	],
 	"right": {
 		"type": "list",
@@ -151,6 +152,7 @@
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:espurr\"}}",
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:hattrem\"}}",
 		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:ducklett\"}}",
-		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:mimikyu\"}}"
+		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:mimikyu\"}}",
+		"item:cobblemon:pokemon_model{\"cobblemon:pokemon_item\":{aspects:[\"cosmetic_item-white_wool\"],species:\"cobblemon:dragonite\"}}"
 	]
 }
