@@ -7571,6 +7571,48 @@
             ]
         },
         {
+            "pakku_id": "GxP5gnZUM7lYiF3k",
+            "pakku_links": [
+                "uwsPZtPanmYKPgCo"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "notenoughrecipebook"
+            },
+            "name": {
+                "modrinth": "Not Enough Recipe Book [NERB]"
+            },
+            "id": {
+                "modrinth": "bQh7xzFq"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "nerb-neoforge-0.6.2.1+1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1+1.21.1.jar",
+                    "id": "xYoXxIVs",
+                    "parent_id": "bQh7xzFq",
+                    "hashes": {
+                        "sha512": "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26",
+                        "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8"
+                    },
+                    "required_dependencies": [
+                        "RH2KUdKJ"
+                    ],
+                    "size": 50018,
+                    "date_published": "2026-12-07T18:09:30.608529Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "nYOzS8fcwMc2UmVf",
             "type": "MOD",
             "side": "BOTH",
