@@ -25,3 +25,7 @@ ringOfSDSGluttonyAttributesBlacklist:
 - ars_nouveau:ars_nouveau.perk.wixie
 - neoforge:creative_flight
 - neoforge:nametag_distance
+- minecraft:waypoint_transmit_range
+- minecraft:waypoint_receive_range
+- subterrous:generic.hardness_negation
+- subterrous:generic.health_negation

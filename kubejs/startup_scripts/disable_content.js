@@ -32,7 +32,7 @@ const DISABLED_ITEMS = [
 	"artifacts:aqua_dashers", // In favour of Relics's Cut Glass Boot.
 	"artifacts:strider_shoes", // In favour of Relics's Cut Glass Boot.
 	"artifacts:villager_hat", // I do not want to even encourage trading.
-	"artifacts:night_vision_goggles", // Free Night Vision is always a big no-no.
+	// "artifacts:night_vision_goggles", // Free Night Vision is always a big no-no.
 	"artifacts:scarf_of_invisibility", // In favour of Relics's Midnight Robe.
 	// "artifacts:crystal_heart", // Needs balancing. Too many hearts at max.
 	// "artifacts:helium_flamingo", // Needs balancing. Ridiculous air time at max. Also kind of broken due to crawling keybind?

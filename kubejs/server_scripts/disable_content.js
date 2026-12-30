@@ -116,7 +116,6 @@ ServerEvents.generateData("after_mods", event => {
 		"artifacts:loot_table/items/aqua_dashers",
 		"artifacts:loot_table/items/strider_shoes",
 		"artifacts:loot_table/items/villager_hat",
-		"artifacts:loot_table/items/night_vision_goggles",
 		"artifacts:loot_table/items/scarf_of_invisibility",
 	]) {
 		event.json(loot_table_id, {

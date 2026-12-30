@@ -1,575 +1,3 @@
-[general]
-	enabled = true
-
-[food_detection]
-	foodDetectionTags = ["c:foods", "c:foods/soup", "c:drinks", "brewinandchewin:fermented_drinks", "bubble_cobble:wines"]
-	forcedFoodItems = ["minecraft:golden_carrot", "minecraft:golden_apple", "brewinandchewin:beer", "brewinandchewin:bloody_mary", "brewinandchewin:dread_nog", "brewinandchewin:egg_grog", "brewinandchewin:glittering_grenadine", "brewinandchewin:kombucha", "brewinandchewin:mead", "brewinandchewin:pale_jane", "brewinandchewin:red_rum", "brewinandchewin:rice_wine", "brewinandchewin:saccharine_rum", "brewinandchewin:salty_folly", "brewinandchewin:steel_toe_stout", "brewinandchewin:strongroot_ale", "brewinandchewin:vodka", "brewinandchewin:withering_dross"]
-	manualFoodItemsCanBeEaten = true
-	foodNutritionOverrides = []
-
-[fractional_hunger]
-	enableFractionalHunger = true
-	plantableFoodUsesFractionalNutrition = true
-	# Default: 20.0
-	# Range: 0.0 ~ 20.0
-	plantableFoodFullStackHungerValue = 20.0
-	# Default: 64
-	# Range: 1 ~ 64
-	plantableFoodStackSizeBasis = 64
-	# Default: 0.0
-	# Range: 0.0 ~ 20.0
-	plantableFoodMinimumHungerRestore = 0.0
-	plantableFoodOverrides = ["minecraft:potato", "minecraft:carrot", "minecraft:sweet_berries", "minecraft:glow_berries", "biomeswevegone:blueberries"]
-
-[food_detection_nbt]
-	nbtSensitiveFoodEnabled = true
-	nbtSensitiveFoodRules = ["minecraft:suspicious_stew=ignore_nbt"]
-
-[hunger]
-	#Allowed Values: time_based, exhaustion_based, time_and_exhaustion
-	hungerDrainMode = "exhaustion_based"
-	#Disables vanilla saturation in every hunger-drain mode. The legacy key name is retained for config compatibility.
-	removeVanillaSaturationOutsideExhaustionMode = false
-	# Default: 20.0
-	# Range: 0.0 ~ 200.0
-	passiveFoodLossPerDay = 17.0
-	# Default: 1.0
-	# Range: 0.0 ~ 10.0
-	passiveExhaustionMultiplier = 1.0
-	# Default: 1.0
-	# Range: 0.0 ~ 10.0
-	actionExhaustionMultiplier = 1.0
-	# Default: 6.0
-	# Range: 0.0 ~ 40.0
-	naturalRegenExhaustionPerHeal = 6.0
-	cravingsAffectActionExhaustion = true
-	# Default: 5
-	# Range: 0 ~ 1000
-	beginnerGraceDays = 5
-	# Default: 0.5
-	# Range: 0.0 ~ 10.0
-	beginnerPassiveHungerMultiplier = 0.5
-	enableHungerMovementSlowdown = false
-
-[damage_hunger]
-	enabled = true
-	# Default: 0.1
-	# Range: 0.0 ~ 20.0
-	exhaustionPerDamage = 0.1
-	# Default: 4.0
-	# Range: 0.0 ~ 80.0
-	maxExhaustionPerHit = 4.0
-	# Default: 0.1
-	# Range: 0.0 ~ 100.0
-	minDamage = 0.1
-	damageTypeMultipliers = ["minecraft:fall=1.0", "minecraft:in_fire=1.0", "minecraft:magic=1.0", "minecraft:out_of_world=0.0"]
-
-[elytra]
-	# Default: 2.0
-	# Range: 0.0 ~ 20.0
-	elytraMultiplier = 2.0
-	# Default: 2.5
-	# Range: 0.0 ~ 20.0
-	elytraFireworkMultiplier = 2.5
-	cravingsAffectElytra = false
-
-[transport]
-	enableBoatRowingSlowdown = true
-	# Default: 0.7
-	# Range: 0.1 ~ 1.0
-	boatMinSpeedAtZeroHunger = 0.7
-	enableSwimmingSlowdown = true
-	# Default: 0.55
-	# Range: 0.1 ~ 1.0
-	swimmingMinSpeedAtZeroHunger = 0.55
-	boatSlowdownAffectsAcceleration = true
-	boatSlowdownAffectsMaxSpeed = true
-	boatSlowdownOnIce = false
-
-[regeneration]
-	# Default: 0.05
-	# Range: 0.0 ~ 1.0
-	minRegenMultiplierAtZeroHunger = 0.05
-	# Default: 1.0
-	# Range: 0.0 ~ 5.0
-	maxRegenMultiplierAtFullHunger = 1.0
-	disableNaturalRegenAtZeroHunger = true
-	vanillaNaturalRegeneration = true
-
-	[regeneration.post_eating_regeneration]
-		enabled = true
-		# Default: 0.1
-		# Range: 0.0 ~ 10.0
-		bonusNutrition1To2 = 0.1
-		# Default: 0.2
-		# Range: 0.0 ~ 10.0
-		bonusNutrition3To4 = 0.2
-		# Default: 0.3
-		# Range: 0.0 ~ 10.0
-		bonusNutrition5To6 = 0.3
-		# Default: 0.4
-		# Range: 0.0 ~ 10.0
-		bonusNutrition7To10 = 0.4
-		# Default: 0.5
-		# Range: 0.0 ~ 10.0
-		bonusNutrition11Plus = 0.5
-		# Default: 20
-		# Range: 0 ~ 3600
-		durationNutrition1To2Seconds = 20
-		# Default: 30
-		# Range: 0 ~ 3600
-		durationNutrition3To4Seconds = 30
-		# Default: 40
-		# Range: 0 ~ 3600
-		durationNutrition5To6Seconds = 40
-		# Default: 50
-		# Range: 0 ~ 3600
-		durationNutrition7To10Seconds = 50
-		# Default: 60
-		# Range: 0 ~ 3600
-		durationNutrition11PlusSeconds = 60
-		# Default: 1.0
-		# Range: 0.0 ~ 10.0
-		maxTotalBonus = 1.0
-		# Default: 2.0
-		# Range: 0.05 ~ 20.0
-		healingSpeedMultiplier = 2.0
-		# Default: 1.5
-		# Range: 0.0 ~ 20.0
-		healingAmountMultiplier = 1.5
-		instantHealing = false
-		recentDamagePenaltyEnabled = true
-		# Default: 4.0
-		# Range: 0.0 ~ 60.0
-		recentDamageWindowSeconds = 4.0
-		# Default: 0.75
-		# Range: 0.0 ~ 1.0
-		recentDamageHealingMultiplier = 0.75
-		# Default: 120
-		# Range: 1 ~ 1200
-		baseHealIntervalTicksNutrition1To2 = 120
-		# Default: 80
-		# Range: 1 ~ 1200
-		baseHealIntervalTicksNutrition3To4 = 80
-		# Default: 60
-		# Range: 1 ~ 1200
-		baseHealIntervalTicksNutrition5To6 = 60
-		# Default: 50
-		# Range: 1 ~ 1200
-		baseHealIntervalTicksNutrition7To10 = 50
-		# Default: 40
-		# Range: 1 ~ 1200
-		baseHealIntervalTicksNutrition11Plus = 40
-		# Default: 1.0
-		# Range: 0.0 ~ 20.0
-		healHeartsNutrition1To2 = 1.0
-		# Default: 1.5
-		# Range: 0.0 ~ 20.0
-		healHeartsNutrition3To4 = 1.5
-		# Default: 2.0
-		# Range: 0.0 ~ 20.0
-		healHeartsNutrition5To6 = 2.0
-		# Default: 3.0
-		# Range: 0.0 ~ 20.0
-		healHeartsNutrition7To10 = 3.0
-		# Default: 4.0
-		# Range: 0.0 ~ 20.0
-		healHeartsNutrition11Plus = 4.0
-
-[sleep]
-	# Default: 35.0
-	# Range: 0.0 ~ 100.0
-	baseSleepHungerLossPercent = 35.0
-	# Default: 15.0
-	# Range: 0.0 ~ 100.0
-	cravingSleepHungerLossPercent = 15.0
-	# Default: 25.0
-	# Range: 0.0 ~ 100.0
-	categorySleepHungerLossPercent = 25.0
-	# Default: 14
-	# Range: 0 ~ 20
-	minHungerAfterGoodSleep = 14
-	enableSleepDebt = false
-	# Default: 8.0
-	# Range: 0.0 ~ 100.0
-	sleepDebtPassiveHungerPercentPerPoint = 8.0
-	# Default: 1
-	# Range: 0 ~ 100
-	sleepDebtIncreasePerMissedNight = 1
-	# Default: 5
-	# Range: 0 ~ 100
-	sleepDebtMaxPoints = 5
-	sleepDebtResetOnSleep = true
-	# Default: 2
-	# Range: 0 ~ 100
-	sleepDebtReductionPerSleep = 2
-
-[death_hunger]
-	enabled = true
-	# Default: 10
-	# Range: 0 ~ 20
-	respawnFoodLevel = 10
-	resetCravingStreakOnDeath = false
-	cancelStreakBonusOnDeath = false
-
-[full_hunger_healing]
-	enabled = true
-	onlyDesiredFoodByDefault = true
-	allowAllFoodWhenFull = false
-	healIsInstant = false
-	recentDamagePenaltyEnabled = true
-	# Default: 0.5
-	# Range: 0.0 ~ 60.0
-	recentDamageWindowSeconds = 0.5
-	# Default: 0.5
-	# Range: 0.0 ~ 1.0
-	recentDamageHealingMultiplier = 0.5
-	# Default: 6
-	# Range: 1 ~ 120
-	healingDurationSeconds = 6
-	# Default: 0.5
-	# Range: 0.0 ~ 20.0
-	healHeartsNutrition1To2 = 0.5
-	# Default: 1.0
-	# Range: 0.0 ~ 20.0
-	healHeartsNutrition3To4 = 1.0
-	# Default: 1.5
-	# Range: 0.0 ~ 20.0
-	healHeartsNutrition5To6 = 1.5
-	# Default: 2.0
-	# Range: 0.0 ~ 20.0
-	healHeartsNutrition7To10 = 2.0
-	# Default: 2.5
-	# Range: 0.0 ~ 20.0
-	healHeartsNutrition11Plus = 2.5
-	# Default: 1.5
-	# Range: 0.05 ~ 20.0
-	fullEatingTimeNutrition1To2 = 1.5
-	# Default: 1.8
-	# Range: 0.05 ~ 20.0
-	fullEatingTimeNutrition3To4 = 1.8
-	# Default: 2.1
-	# Range: 0.05 ~ 20.0
-	fullEatingTimeNutrition5To6 = 2.1
-	# Default: 2.5
-	# Range: 0.05 ~ 20.0
-	fullEatingTimeNutrition7To10 = 2.5
-	# Default: 3.0
-	# Range: 0.05 ~ 20.0
-	fullEatingTimeNutrition11Plus = 3.0
-
-[cravings]
-	#Allowed Values: food_only, category_only, food_and_category
-	cravingMode = "food_and_category"
-	#Allowed Values: world_day, completion_timer
-	cravingRefreshMode = "world_day"
-	# Default: 2
-	# Range: 0 ~ 8
-	cravingFoodCount = 3
-	randomDailyCravingCountEnabled = false
-	# Default: 2
-	# Range: 0 ~ 8
-	randomDailyCravingCountMin = 2
-	# Default: 3
-	# Range: 0 ~ 8
-	randomDailyCravingCountMax = 3
-	# Default: 0.5
-	# Range: 0.0 ~ 1.0
-	cravingOneDoneMultiplierForTwo = 0.5
-	# Default: 0.75
-	# Range: 0.0 ~ 1.0
-	cravingOneDoneMultiplierForThree = 0.75
-	# Default: 0.5
-	# Range: 0.0 ~ 1.0
-	cravingTwoDoneMultiplierForThree = 0.5
-	# Default: 5
-	# Range: 0 ~ 100
-	recentCravingHistoryDays = 5
-	#Allowed Values: all_registered, vanilla_only, discovered, configured_list, category_only
-	foodPoolMode = "discovered"
-	# Default: 6
-	# Range: 1 ~ 256
-	minDiscoveredFoodsForCravings = 6
-	ingredientCravingUnlocksEnabled = true
-	directFoodDiscoveryUnlocksEnabled = true
-	mobDropIngredientUnlocksEnabled = true
-	itemCravingUnlocksEnabled = true
-	itemCravingUnlockRules = []
-	# Default: 20
-	# Range: 1 ~ 1200
-	cravingUnlockScanIntervalTicks = 20
-	# Default: 200
-	# Range: 20 ~ 12000
-	questUnlockRescanIntervalTicks = 200
-	# Default: 1200
-	# Range: 20 ~ 72000
-	cravingRecipeCacheRefreshTicks = 1200
-	advancementCravingUnlocksEnabled = true
-	advancementCravingUnlockRules = ["brewinandchewin:main/place_keg=bubble_cobble:sweet_berry_wine|bubble_cobble:firebomb_whiskey|bubble_cobble:berry_juice_soda", "brewinandchewin:main/cook_fiery_fondue=brewinandchewin:fiery_fondue", "brewinandchewin:main/ferment_cheese=brewinandchewin:flaxen_cheese_wedge|create_bic_bit:raw_cheese_souffle|brewinandchewin:scarlet_cheese_wedge|brewinandchewin:ham_and_cheese_sandwich|brewinandchewin:cheesy_pasta", "create_bic_bit:sweet_dough=create_deepfried:honey_filled_berliner", "create_bic_bit:sinterklaas_kapoentje=create_bic_bit:speculaas", "create_bic_bit:stamppot=create_bic_bit:stamppot_bowl", "herbalbrews:main/let_it_dry=herbalbrews:green_tea", "herbalbrews:main/let_it_dry_2=herbalbrews:black_tea", "herbalbrews:main/place_tea_kettle=herbalbrews:milk_coffee|herbalbrews:coffee|herbalbrews:black_tea|herbalbrews:green_tea|herbalbrews:hibiscus_tea|herbalbrews:lavender_tea|herbalbrews:oolong_tea|herbalbrews:rooibos_tea|herbalbrews:yerba_mate_tea", "herbalbrews:main/find_lavender=herbalbrews:lavender_tea", "farmersdelight:main/craft_knife=minersdelight:baked_squid|farmersdelight:cooked_chicken_cuts|farmersdelight:cooked_cod_slice|farmersdelight:cooked_mutton_chops|farmersdelight:cooked_salmon_slice|farmersdelight:cooked_bacon", "cobblemon:agriculture/place_campfire_pot=cobblemon:casteliacone|cobblemon:big_malasada|cobblemon:ponigiri|cobblemon:pewter_crunchies|cobblemon:open_faced_sandwich|cobblemon:old_gateau|cobblemon:lumiose_galette|cobblemon:potato_mochi|cobblemon:smoked_tail_curry|cobblemon:jubilife_muffin|cobblemon:lava_cookie", "create:chocolate_bucket=create:bar_of_chocolate|create:chocolate_glazed_berries", "biomeswevegone:biomeswevegone/husbandry/granny_smith=biomeswevegone:green_apple_pie", "biomeswevegone:biomeswevegone/husbandry/berrily_alive=biomeswevegone:blueberry_pie"]
-	ftbQuestCravingUnlocksEnabled = true
-	ftbQuestCravingUnlockRules = []
-	requireCookedCravingFood = true
-	excludeNegativeEffectCravingFoods = true
-	#Allowed Values: simple, medium, balanced, hard, hardcore
-	cravingDifficultyProfile = "balanced"
-	configuredFoodPool = ["minecraft:apple", "minecraft:bread", "minecraft:baked_potato"]
-	foodPoolWhitelist = []
-	foodPoolBlacklist = ["herbalbrews:rooibos_leaf", "herbalbrews:yerba_mate_leaf", "herbalbrews:tea_blossom", "minecraft:ominous_bottle", "artifacts:everlasting_beef", "artifacts:eternal_steak", "cobblemon:tasty_tail", "biomeswevegone:cattail_sprout", "biomeswevegone:fluorescent_cattail_sprout", "create_bic_bit:aged_cheese_wedge", "mowziesmobs:glowing_jelly", "herbalbrews:dried_green_tea", "herbalbrews:dried_black_tea", "herbalbrews:coffee_beans", "herbalbrews:dried_oolong_tea", "farmersdelight:pie_crust", "create_deepfried:raw_corn_dog", "biomesoplenty:cattail", "create_bic_bit:raw_cheese_souffle", "create_bic_bit:raw_bitterballen", "create_bic_bit:raw_eggball", "create_bic_bit:raw_frikandel", "create_bic_bit:raw_kroket", "create_deepfried:raw_arancini", "create_deepfried:raw_chicken_nuggets", "create_deepfried:raw_donut", "create_deepfried:raw_onion_rings", "create_deepfried:raw_panzerotto", "create_deepfried:raw_springroll", "create_deepfried:raw_tempura", "supplementaries:soap", "create:rose_quartz", "create:polished_rose_quartz", "chalk:chalk", "bubble_cobble:super_ghostbusters", "cobblemon:ice_stone", "minersdelight:bat_wing", "supplementaries:lumisene_bottle"]
-	defaultCategoryId = ""
-	netherForceCategory = true
-	netherForcedCategoryId = "watery"
-	netherForceFoodFromCategory = true
-	# Default: 0.75
-	# Range: 0.0 ~ 1.0
-	categoryOnlyPassiveMultiplier = 0.75
-	# Default: 0.85
-	# Range: 0.0 ~ 1.0
-	categoryBonusMultiplierWithThreeFoodsLeft = 0.85
-	# Default: 0.75
-	# Range: 0.0 ~ 1.0
-	categoryBonusMultiplierWithTwoFoodsLeft = 0.75
-	# Default: 0.65
-	# Range: 0.0 ~ 1.0
-	categoryBonusMultiplierWithOneFoodLeft = 0.65
-	allowEatingCravingFoodWhenFull = true
-	allowEatingCravingCategoryWhenFull = true
-	# Default: 0.2
-	# Range: 0.0 ~ 10.0
-	cravingRegenBonusForOneFood = 0.2
-	# Default: 0.3
-	# Range: 0.0 ~ 10.0
-	cravingRegenBonusForTwoFoods = 0.3
-	# Default: 0.4
-	# Range: 0.0 ~ 10.0
-	cravingRegenBonusForThreeFoods = 0.4
-	# Default: 0.05
-	# Range: 0.0 ~ 10.0
-	categoryRegenBonus = 0.05
-	# Default: 0.1
-	# Range: 0.0 ~ 10.0
-	strongCategoryRegenBonus = 0.1
-	# Default: 1
-	# Range: 1 ~ 365
-	worldDayIntervalDays = 1
-	# Default: 24000
-	# Range: 20 ~ 172800000
-	completionTimerTicks = 24000
-
-[craving_streak]
-	enabled = true
-	# Default: 3
-	# Range: 1 ~ 30
-	requiredConsecutiveDays = 3
-	# Default: 3
-	# Range: 0 ~ 30
-	rewardFreezeDays = 3
-	categoryCountsForStreak = false
-	streakFreezeAffectsPassiveHunger = true
-	streakFreezeAffectsElytra = false
-	customRewardsEnabled = false
-	attributeBonuses = ["minecraft:generic.movement_speed=0.05:add_multiplied_total"]
-	potionEffects = ["minecraft:haste=0"]
-	requireAllExactCravings = true
-	commands = []
-
-[food_stack_limits]
-	enableFoodStackLimits = true
-	# Default: 16
-	# Range: 1 ~ 64
-	nutrition1To2MaxStackSize = 16
-	# Default: 12
-	# Range: 1 ~ 64
-	nutrition3To4MaxStackSize = 12
-	# Default: 8
-	# Range: 1 ~ 64
-	nutrition5To6MaxStackSize = 8
-	# Default: 4
-	# Range: 1 ~ 64
-	nutrition7To10MaxStackSize = 4
-	# Default: 2
-	# Range: 1 ~ 64
-	nutrition11To14MaxStackSize = 2
-	# Default: 1
-	# Range: 1 ~ 64
-	nutrition15PlusMaxStackSize = 1
-	multiCategoryStackRule = "lowest"
-	# Default: 8
-	# Range: 1 ~ 64
-	defaultUncategorizedFoodMaxStackSize = 64
-	foodStackSizeOverrides = ["minecraft:enchanted_golden_apple=1", "minecraft:mushroom_stew=4", "minecraft:golden_apple=12", "minecraft:golden_carrot=12"]
-
-[food_eat_time]
-	enableFoodEatTimeMultipliers = true
-	# Default: 1.2
-	# Range: 0.05 ~ 20.0
-	defaultCategoryEatTimeMultiplier = 1.2
-	# Default: 1.2
-	# Range: 0.05 ~ 20.0
-	defaultUncategorizedEatTimeMultiplier = 1.2
-	multiCategoryEatTimeRule = "slowest"
-	foodEatTimeOverrides = []
-
-[hunger_effect_rework]
-	enabled = true
-	hungerPotionBrewingEnabled = true
-	nauseaPotionBrewingEnabled = true
-	hungerPotionWitchThrowsEnabled = true
-	nauseaPotionWitchThrowsEnabled = true
-	# Default: 2.0
-	# Range: 1.0 ~ 20.0
-	hungerLevel1PassiveMultiplier = 2.0
-	# Default: 3.0
-	# Range: 1.0 ~ 20.0
-	hungerLevel2PassiveMultiplier = 3.0
-	# Default: 0.75
-	# Range: 0.0 ~ 1.0
-	hungerLevel1FoodEffectiveness = 0.75
-	# Default: 0.6
-	# Range: 0.0 ~ 1.0
-	hungerLevel2FoodEffectiveness = 0.6
-	# Default: 0.35
-	# Range: 0.0 ~ 1.0
-	hungerLevel1FreezeDrainMultiplier = 0.35
-	# Default: 0.6
-	# Range: 0.0 ~ 1.0
-	hungerLevel2FreezeDrainMultiplier = 0.6
-
-[nausea_effect_rework]
-	blocksEating = true
-
-[starvation]
-	enableStarvation = true
-	clearStarvationOnDeath = true
-	# Default: 1
-	# Range: 0 ~ 20
-	respawnFoodAfterStarvationDeath = 1
-	#Allowed Values: edible_animals, food_items, stretched_food, mixed
-	playerAppearanceMode = "mixed"
-	# Default: 0.0
-	# Range: 0.0 ~ 20.0
-	triggerFoodLevel = 0.0
-	# Default: 1.0
-	# Range: 0.0 ~ 30.0
-	delayDays = 1.0
-	# Default: 10.0
-	# Range: 0.0 ~ 20.0
-	recoveryFoodLevel = 10.0
-	# Default: 0.5
-	# Range: 0.0 ~ 0.95
-	foodRestoreReduction = 0.5
-	potionBrewingEnabled = true
-
-[progression]
-	# Default: 0.45
-	# Range: 0.0 ~ 10.0
-	postDragonPassiveHungerMultiplier = 0.45
-	# Default: 1.5
-	# Range: 0.0 ~ 10.0
-	endBeforeProgressPassiveHungerMultiplier = 1.5
-	#Allowed Values: advancement, entity_kill, command, disabled
-	progressionUnlockMode = "entity_kill"
-	progressionAdvancementId = "minecraft:end/kill_dragon"
-	progressionEntityIds = ["minecraft:ender_dragon", "cataclysm:ender_guardian", "bosses_of_mass_destruction:void_blossom"]
-	announceProgressionUnlock = true
-	progressionUnlockMessage = ""
-
-[dimension_rules]
-	enabled = true
-	rules = ["minecraft:overworld|hunger=true|cravings=true|preferred=|required=|passive=1.0|sleep=1.0|elytra=1.0|regen=1.0", "minecraft:the_nether|hunger=true|cravings=true|required=watery|preferred=watery|passive=1.25|sleep=1.0|elytra=1.0|regen=1.0", "minecraft:the_end|hunger=true|cravings=true|preferred=|required=|passive=1.5|postDragonPassive=0.45|sleep=1.0|elytra=1.0|regen=1.0", "cobblemonraiddens:raid_dimension|passive=0.5|regen=2.0"]
-
-	[compat.farmersdelight]
-		compatDebugMode = false
-		enableGenericHungerEffectCompatibility = true
-		hungerDrainEffectMultipliers = ["farmersdelight:nourishment=0.0"]
-		removeNourishmentEffect = false
-
-	[compat.craving_reroll]
-		enabled = true
-		#Allowed Values: daily, streak_reward, daily_or_streak
-		availability = "daily"
-		# Default: 3
-		# Range: 1 ~ 100
-		usesPerGrant = 3
-		# Default: 0.05
-		# Range: 0.0 ~ 1.0
-		firstPullJackpotChance = 0.05
-		#Allowed Values: matching_foods, checkmarks, random
-		jackpotStyle = "checkmarks"
-		keepUnused = true
-		# Default: 10
-		# Range: 1 ~ 1000
-		maxStored = 10
-		onlyIncomplete = true
-		# Default: 0
-		# Range: 0 ~ 100
-		grantOnSleep = 0
-		# Default: 0
-		# Range: 0 ~ 100
-		grantPerCompletedCraving = 1
-		# Default: 0
-		# Range: 0 ~ 100
-		grantOnCompletedList = 1
-		# Default: 0
-		# Range: 0 ~ 1000
-		grantEveryNCompletedCravings = 0
-		# Default: 1
-		# Range: 1 ~ 100
-		grantEveryNAmount = 1
-		# Default: 0
-		# Range: 0 ~ 100
-		grantOnFirstFoodEaten = 0
-		# Default: 0
-		# Range: 0 ~ 100
-		grantOnFoodDiscovered = 0
-		jackpotRequiresProgress = false
-		jackpotProgressiveChance = false
-		grantDailyMorningEnabled = true
-		grantOnStreakEnabled = true
-		grantOnSleepEnabled = false
-		grantPerCompletedCravingEnabled = true
-		grantOnCompletedListEnabled = true
-		grantEveryNCompletedCravingsEnabled = false
-		grantOnFirstFoodEatenEnabled = false
-		grantOnFoodDiscoveredEnabled = false
-
-	[compat.raven_abilities]
-		# Default: 1.0
-		# Range: 0.0 ~ 20.0
-		hungerMultiplier = 1.0
-		# Default: 3.0
-		# Range: 1.0 ~ 10.0
-		sugarSacrificeMaxDamageMultiplier = 3.0
-
-[craving_progress_rewards]
-	enabled = true
-	attributeBonuses = ["1|minecraft:generic.movement_speed=0.025:add_multiplied_total", "2|minecraft:generic.movement_speed=0.05:add_multiplied_total"]
-	potionEffects = ["3|minecraft:haste=0"]
-	commands = []
-
-[player_eating]
-	enabled = false
-	requiresStarvation = true
-	#Allowed Values: gradual, whole
-	mode = "whole"
-	# Default: 3.0
-	# Range: 0.25 ~ 30.0
-	durationSeconds = 3.0
-	# Default: 8.0
-	# Range: 0.0 ~ 20.0
-	hungerRestore = 8.0
-	#Allowed Values: health, hunger, both
-	drainMode = "health"
-	# Default: 8.0
-	# Range: 0.0 ~ 1000.0
-	healthDamage = 8.0
-	# Default: 8.0
-	# Range: 0.0 ~ 20.0
-	targetHungerDrain = 8.0
-	# Default: 3.0
-	# Range: 1.0 ~ 12.0
-	range = 3.0
-	dropPlayerHead = false
-
 [seasonal_events]
 	# Default: 10
 	# Range: 1 ~ 100
@@ -1025,3 +453,575 @@
 	munchroom = true
 	pump_sweet = true
 	slime_jelly = true
+
+[general]
+	enabled = true
+
+[food_detection]
+	foodDetectionTags = ["c:foods", "c:foods/soup", "c:drinks", "brewinandchewin:fermented_drinks", "bubble_cobble:wines"]
+	forcedFoodItems = ["minecraft:golden_carrot", "minecraft:golden_apple", "brewinandchewin:beer", "brewinandchewin:bloody_mary", "brewinandchewin:dread_nog", "brewinandchewin:egg_grog", "brewinandchewin:glittering_grenadine", "brewinandchewin:kombucha", "brewinandchewin:mead", "brewinandchewin:pale_jane", "brewinandchewin:red_rum", "brewinandchewin:rice_wine", "brewinandchewin:saccharine_rum", "brewinandchewin:salty_folly", "brewinandchewin:steel_toe_stout", "brewinandchewin:strongroot_ale", "brewinandchewin:vodka", "brewinandchewin:withering_dross"]
+	manualFoodItemsCanBeEaten = true
+	foodNutritionOverrides = []
+
+[fractional_hunger]
+	enableFractionalHunger = true
+	plantableFoodUsesFractionalNutrition = true
+	# Default: 20.0
+	# Range: 0.0 ~ 20.0
+	plantableFoodFullStackHungerValue = 20.0
+	# Default: 64
+	# Range: 1 ~ 64
+	plantableFoodStackSizeBasis = 64
+	# Default: 0.0
+	# Range: 0.0 ~ 20.0
+	plantableFoodMinimumHungerRestore = 0.0
+	plantableFoodOverrides = ["minecraft:potato", "minecraft:carrot", "minecraft:sweet_berries", "minecraft:glow_berries", "biomeswevegone:blueberries"]
+
+[food_detection_nbt]
+	nbtSensitiveFoodEnabled = true
+	nbtSensitiveFoodRules = ["minecraft:suspicious_stew=ignore_nbt"]
+
+[hunger]
+	#Allowed Values: time_based, exhaustion_based, time_and_exhaustion
+	hungerDrainMode = "exhaustion_based"
+	#Disables vanilla saturation in every hunger-drain mode. The legacy key name is retained for config compatibility.
+	removeVanillaSaturationOutsideExhaustionMode = false
+	# Default: 20.0
+	# Range: 0.0 ~ 200.0
+	passiveFoodLossPerDay = 17.0
+	enableHungerMovementSlowdown = false
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	passiveExhaustionMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	actionExhaustionMultiplier = 1.0
+	# Default: 6.0
+	# Range: 0.0 ~ 40.0
+	naturalRegenExhaustionPerHeal = 6.0
+	cravingsAffectActionExhaustion = true
+	# Default: 5
+	# Range: 0 ~ 1000
+	beginnerGraceDays = 5
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	beginnerPassiveHungerMultiplier = 0.5
+
+[damage_hunger]
+	enabled = true
+	# Default: 0.1
+	# Range: 0.0 ~ 20.0
+	exhaustionPerDamage = 0.1
+	# Default: 4.0
+	# Range: 0.0 ~ 80.0
+	maxExhaustionPerHit = 4.0
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	minDamage = 0.1
+	damageTypeMultipliers = ["minecraft:fall=1.0", "minecraft:in_fire=1.0", "minecraft:magic=1.0", "minecraft:out_of_world=0.0"]
+
+[elytra]
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	elytraMultiplier = 2.0
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	elytraFireworkMultiplier = 2.5
+	cravingsAffectElytra = false
+
+[transport]
+	enableBoatRowingSlowdown = true
+	# Default: 0.7
+	# Range: 0.1 ~ 1.0
+	boatMinSpeedAtZeroHunger = 0.7
+	enableSwimmingSlowdown = true
+	# Default: 0.55
+	# Range: 0.1 ~ 1.0
+	swimmingMinSpeedAtZeroHunger = 0.55
+	boatSlowdownAffectsAcceleration = true
+	boatSlowdownAffectsMaxSpeed = true
+	boatSlowdownOnIce = false
+
+[regeneration]
+	vanillaNaturalRegeneration = true
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	minRegenMultiplierAtZeroHunger = 0.05
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	maxRegenMultiplierAtFullHunger = 1.0
+	disableNaturalRegenAtZeroHunger = true
+
+	[regeneration.post_eating_regeneration]
+		enabled = true
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		bonusNutrition1To2 = 0.1
+		# Default: 0.2
+		# Range: 0.0 ~ 10.0
+		bonusNutrition3To4 = 0.2
+		# Default: 0.3
+		# Range: 0.0 ~ 10.0
+		bonusNutrition5To6 = 0.3
+		# Default: 0.4
+		# Range: 0.0 ~ 10.0
+		bonusNutrition7To10 = 0.4
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		bonusNutrition11Plus = 0.5
+		# Default: 20
+		# Range: 0 ~ 3600
+		durationNutrition1To2Seconds = 20
+		# Default: 30
+		# Range: 0 ~ 3600
+		durationNutrition3To4Seconds = 30
+		# Default: 40
+		# Range: 0 ~ 3600
+		durationNutrition5To6Seconds = 40
+		# Default: 50
+		# Range: 0 ~ 3600
+		durationNutrition7To10Seconds = 50
+		# Default: 60
+		# Range: 0 ~ 3600
+		durationNutrition11PlusSeconds = 60
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		maxTotalBonus = 1.0
+		# Default: 2.0
+		# Range: 0.05 ~ 20.0
+		healingSpeedMultiplier = 2.0
+		# Default: 1.5
+		# Range: 0.0 ~ 20.0
+		healingAmountMultiplier = 1.5
+		instantHealing = false
+		recentDamagePenaltyEnabled = true
+		# Default: 4.0
+		# Range: 0.0 ~ 60.0
+		recentDamageWindowSeconds = 4.0
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		recentDamageHealingMultiplier = 0.75
+		# Default: 120
+		# Range: 1 ~ 1200
+		baseHealIntervalTicksNutrition1To2 = 120
+		# Default: 80
+		# Range: 1 ~ 1200
+		baseHealIntervalTicksNutrition3To4 = 80
+		# Default: 60
+		# Range: 1 ~ 1200
+		baseHealIntervalTicksNutrition5To6 = 60
+		# Default: 50
+		# Range: 1 ~ 1200
+		baseHealIntervalTicksNutrition7To10 = 50
+		# Default: 40
+		# Range: 1 ~ 1200
+		baseHealIntervalTicksNutrition11Plus = 40
+		# Default: 1.0
+		# Range: 0.0 ~ 20.0
+		healHeartsNutrition1To2 = 1.0
+		# Default: 1.5
+		# Range: 0.0 ~ 20.0
+		healHeartsNutrition3To4 = 1.5
+		# Default: 2.0
+		# Range: 0.0 ~ 20.0
+		healHeartsNutrition5To6 = 2.0
+		# Default: 3.0
+		# Range: 0.0 ~ 20.0
+		healHeartsNutrition7To10 = 3.0
+		# Default: 4.0
+		# Range: 0.0 ~ 20.0
+		healHeartsNutrition11Plus = 4.0
+
+[sleep]
+	# Default: 35.0
+	# Range: 0.0 ~ 100.0
+	baseSleepHungerLossPercent = 35.0
+	# Default: 15.0
+	# Range: 0.0 ~ 100.0
+	cravingSleepHungerLossPercent = 15.0
+	# Default: 25.0
+	# Range: 0.0 ~ 100.0
+	categorySleepHungerLossPercent = 25.0
+	# Default: 14
+	# Range: 0 ~ 20
+	minHungerAfterGoodSleep = 14
+	enableSleepDebt = false
+	# Default: 8.0
+	# Range: 0.0 ~ 100.0
+	sleepDebtPassiveHungerPercentPerPoint = 8.0
+	# Default: 1
+	# Range: 0 ~ 100
+	sleepDebtIncreasePerMissedNight = 1
+	# Default: 5
+	# Range: 0 ~ 100
+	sleepDebtMaxPoints = 5
+	sleepDebtResetOnSleep = true
+	# Default: 2
+	# Range: 0 ~ 100
+	sleepDebtReductionPerSleep = 2
+
+[death_hunger]
+	enabled = true
+	# Default: 10
+	# Range: 0 ~ 20
+	respawnFoodLevel = 10
+	resetCravingStreakOnDeath = false
+	cancelStreakBonusOnDeath = false
+
+[full_hunger_healing]
+	enabled = true
+	onlyDesiredFoodByDefault = true
+	allowAllFoodWhenFull = false
+	healIsInstant = false
+	recentDamagePenaltyEnabled = true
+	# Default: 0.5
+	# Range: 0.0 ~ 60.0
+	recentDamageWindowSeconds = 0.5
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	recentDamageHealingMultiplier = 0.5
+	# Default: 6
+	# Range: 1 ~ 120
+	healingDurationSeconds = 6
+	# Default: 0.5
+	# Range: 0.0 ~ 20.0
+	healHeartsNutrition1To2 = 0.5
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	healHeartsNutrition3To4 = 1.0
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	healHeartsNutrition5To6 = 1.5
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	healHeartsNutrition7To10 = 2.0
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	healHeartsNutrition11Plus = 2.5
+	# Default: 1.5
+	# Range: 0.05 ~ 20.0
+	fullEatingTimeNutrition1To2 = 1.5
+	# Default: 1.8
+	# Range: 0.05 ~ 20.0
+	fullEatingTimeNutrition3To4 = 1.8
+	# Default: 2.1
+	# Range: 0.05 ~ 20.0
+	fullEatingTimeNutrition5To6 = 2.1
+	# Default: 2.5
+	# Range: 0.05 ~ 20.0
+	fullEatingTimeNutrition7To10 = 2.5
+	# Default: 3.0
+	# Range: 0.05 ~ 20.0
+	fullEatingTimeNutrition11Plus = 3.0
+
+[cravings]
+	#Allowed Values: food_only, category_only, food_and_category
+	cravingMode = "food_and_category"
+	#Allowed Values: world_day, completion_timer
+	cravingRefreshMode = "world_day"
+	# Default: 1
+	# Range: 1 ~ 365
+	worldDayIntervalDays = 1
+	# Default: 24000
+	# Range: 20 ~ 172800000
+	completionTimerTicks = 24000
+	# Default: 2
+	# Range: 0 ~ 8
+	cravingFoodCount = 3
+	randomDailyCravingCountEnabled = false
+	# Default: 2
+	# Range: 0 ~ 8
+	randomDailyCravingCountMin = 2
+	# Default: 3
+	# Range: 0 ~ 8
+	randomDailyCravingCountMax = 3
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	cravingOneDoneMultiplierForTwo = 0.5
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	cravingOneDoneMultiplierForThree = 0.75
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	cravingTwoDoneMultiplierForThree = 0.5
+	# Default: 5
+	# Range: 0 ~ 100
+	recentCravingHistoryDays = 5
+	#Allowed Values: all_registered, vanilla_only, discovered, configured_list, category_only
+	foodPoolMode = "discovered"
+	# Default: 6
+	# Range: 1 ~ 256
+	minDiscoveredFoodsForCravings = 6
+	ingredientCravingUnlocksEnabled = true
+	directFoodDiscoveryUnlocksEnabled = true
+	mobDropIngredientUnlocksEnabled = true
+	itemCravingUnlocksEnabled = true
+	itemCravingUnlockRules = []
+	# Default: 20
+	# Range: 1 ~ 1200
+	cravingUnlockScanIntervalTicks = 20
+	# Default: 200
+	# Range: 20 ~ 12000
+	questUnlockRescanIntervalTicks = 200
+	# Default: 1200
+	# Range: 20 ~ 72000
+	cravingRecipeCacheRefreshTicks = 1200
+	advancementCravingUnlocksEnabled = true
+	advancementCravingUnlockRules = ["brewinandchewin:main/place_keg=bubble_cobble:sweet_berry_wine|bubble_cobble:firebomb_whiskey|bubble_cobble:berry_juice_soda", "brewinandchewin:main/cook_fiery_fondue=brewinandchewin:fiery_fondue", "brewinandchewin:main/ferment_cheese=brewinandchewin:flaxen_cheese_wedge|create_bic_bit:raw_cheese_souffle|brewinandchewin:scarlet_cheese_wedge|brewinandchewin:ham_and_cheese_sandwich|brewinandchewin:cheesy_pasta", "create_bic_bit:sweet_dough=create_deepfried:honey_filled_berliner", "create_bic_bit:sinterklaas_kapoentje=create_bic_bit:speculaas", "create_bic_bit:stamppot=create_bic_bit:stamppot_bowl", "herbalbrews:main/let_it_dry=herbalbrews:green_tea", "herbalbrews:main/let_it_dry_2=herbalbrews:black_tea", "herbalbrews:main/place_tea_kettle=herbalbrews:milk_coffee|herbalbrews:coffee|herbalbrews:black_tea|herbalbrews:green_tea|herbalbrews:hibiscus_tea|herbalbrews:lavender_tea|herbalbrews:oolong_tea|herbalbrews:rooibos_tea|herbalbrews:yerba_mate_tea", "herbalbrews:main/find_lavender=herbalbrews:lavender_tea", "farmersdelight:main/craft_knife=minersdelight:baked_squid|farmersdelight:cooked_chicken_cuts|farmersdelight:cooked_cod_slice|farmersdelight:cooked_mutton_chops|farmersdelight:cooked_salmon_slice|farmersdelight:cooked_bacon", "cobblemon:agriculture/place_campfire_pot=cobblemon:casteliacone|cobblemon:big_malasada|cobblemon:ponigiri|cobblemon:pewter_crunchies|cobblemon:open_faced_sandwich|cobblemon:old_gateau|cobblemon:lumiose_galette|cobblemon:potato_mochi|cobblemon:smoked_tail_curry|cobblemon:jubilife_muffin|cobblemon:lava_cookie", "create:chocolate_bucket=create:bar_of_chocolate|create:chocolate_glazed_berries", "biomeswevegone:biomeswevegone/husbandry/granny_smith=biomeswevegone:green_apple_pie", "biomeswevegone:biomeswevegone/husbandry/berrily_alive=biomeswevegone:blueberry_pie"]
+	ftbQuestCravingUnlocksEnabled = true
+	ftbQuestCravingUnlockRules = []
+	requireCookedCravingFood = true
+	excludeNegativeEffectCravingFoods = true
+	#Allowed Values: simple, medium, balanced, hard, hardcore
+	cravingDifficultyProfile = "balanced"
+	configuredFoodPool = ["minecraft:apple", "minecraft:bread", "minecraft:baked_potato"]
+	foodPoolWhitelist = []
+	foodPoolBlacklist = ["herbalbrews:rooibos_leaf", "herbalbrews:yerba_mate_leaf", "herbalbrews:tea_blossom", "minecraft:ominous_bottle", "artifacts:everlasting_beef", "artifacts:eternal_steak", "cobblemon:tasty_tail", "biomeswevegone:cattail_sprout", "biomeswevegone:fluorescent_cattail_sprout", "create_bic_bit:aged_cheese_wedge", "mowziesmobs:glowing_jelly", "herbalbrews:dried_green_tea", "herbalbrews:dried_black_tea", "herbalbrews:coffee_beans", "herbalbrews:dried_oolong_tea", "farmersdelight:pie_crust", "create_deepfried:raw_corn_dog", "biomesoplenty:cattail", "create_bic_bit:raw_cheese_souffle", "create_bic_bit:raw_bitterballen", "create_bic_bit:raw_eggball", "create_bic_bit:raw_frikandel", "create_bic_bit:raw_kroket", "create_deepfried:raw_arancini", "create_deepfried:raw_chicken_nuggets", "create_deepfried:raw_donut", "create_deepfried:raw_onion_rings", "create_deepfried:raw_panzerotto", "create_deepfried:raw_springroll", "create_deepfried:raw_tempura", "supplementaries:soap", "create:rose_quartz", "create:polished_rose_quartz", "chalk:chalk", "bubble_cobble:super_ghostbusters", "cobblemon:ice_stone", "minersdelight:bat_wing", "supplementaries:lumisene_bottle"]
+	defaultCategoryId = ""
+	netherForceCategory = true
+	netherForcedCategoryId = "watery"
+	netherForceFoodFromCategory = true
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	categoryOnlyPassiveMultiplier = 0.75
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	categoryBonusMultiplierWithThreeFoodsLeft = 0.85
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	categoryBonusMultiplierWithTwoFoodsLeft = 0.75
+	# Default: 0.65
+	# Range: 0.0 ~ 1.0
+	categoryBonusMultiplierWithOneFoodLeft = 0.65
+	allowEatingCravingFoodWhenFull = true
+	allowEatingCravingCategoryWhenFull = true
+	# Default: 0.2
+	# Range: 0.0 ~ 10.0
+	cravingRegenBonusForOneFood = 0.2
+	# Default: 0.3
+	# Range: 0.0 ~ 10.0
+	cravingRegenBonusForTwoFoods = 0.3
+	# Default: 0.4
+	# Range: 0.0 ~ 10.0
+	cravingRegenBonusForThreeFoods = 0.4
+	# Default: 0.05
+	# Range: 0.0 ~ 10.0
+	categoryRegenBonus = 0.05
+	# Default: 0.1
+	# Range: 0.0 ~ 10.0
+	strongCategoryRegenBonus = 0.1
+
+[craving_streak]
+	enabled = true
+	# Default: 3
+	# Range: 1 ~ 30
+	requiredConsecutiveDays = 3
+	# Default: 3
+	# Range: 0 ~ 30
+	rewardFreezeDays = 3
+	requireAllExactCravings = true
+	categoryCountsForStreak = false
+	streakFreezeAffectsPassiveHunger = true
+	streakFreezeAffectsElytra = false
+	customRewardsEnabled = false
+	attributeBonuses = ["minecraft:generic.movement_speed=0.05:add_multiplied_total"]
+	potionEffects = ["minecraft:haste=0"]
+	commands = []
+
+[craving_progress_rewards]
+	enabled = true
+	attributeBonuses = ["1|minecraft:generic.movement_speed=0.025:add_multiplied_total", "2|minecraft:generic.movement_speed=0.05:add_multiplied_total"]
+	potionEffects = ["2|minecraft:haste=0"]
+	commands = []
+
+[food_stack_limits]
+	enableFoodStackLimits = true
+	# Default: 16
+	# Range: 1 ~ 64
+	nutrition1To2MaxStackSize = 16
+	# Default: 12
+	# Range: 1 ~ 64
+	nutrition3To4MaxStackSize = 12
+	# Default: 8
+	# Range: 1 ~ 64
+	nutrition5To6MaxStackSize = 8
+	# Default: 4
+	# Range: 1 ~ 64
+	nutrition7To10MaxStackSize = 4
+	# Default: 2
+	# Range: 1 ~ 64
+	nutrition11To14MaxStackSize = 2
+	# Default: 1
+	# Range: 1 ~ 64
+	nutrition15PlusMaxStackSize = 1
+	multiCategoryStackRule = "lowest"
+	# Default: 8
+	# Range: 1 ~ 64
+	defaultUncategorizedFoodMaxStackSize = 64
+	foodStackSizeOverrides = ["minecraft:enchanted_golden_apple=1", "minecraft:mushroom_stew=4", "minecraft:golden_apple=12", "minecraft:golden_carrot=12"]
+
+[food_eat_time]
+	enableFoodEatTimeMultipliers = true
+	# Default: 1.2
+	# Range: 0.05 ~ 20.0
+	defaultCategoryEatTimeMultiplier = 1.2
+	# Default: 1.2
+	# Range: 0.05 ~ 20.0
+	defaultUncategorizedEatTimeMultiplier = 1.2
+	multiCategoryEatTimeRule = "slowest"
+	foodEatTimeOverrides = []
+
+[hunger_effect_rework]
+	enabled = true
+	hungerPotionBrewingEnabled = true
+	nauseaPotionBrewingEnabled = true
+	hungerPotionWitchThrowsEnabled = true
+	nauseaPotionWitchThrowsEnabled = true
+	# Default: 2.0
+	# Range: 1.0 ~ 20.0
+	hungerLevel1PassiveMultiplier = 2.0
+	# Default: 3.0
+	# Range: 1.0 ~ 20.0
+	hungerLevel2PassiveMultiplier = 3.0
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	hungerLevel1FoodEffectiveness = 0.75
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	hungerLevel2FoodEffectiveness = 0.6
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	hungerLevel1FreezeDrainMultiplier = 0.35
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	hungerLevel2FreezeDrainMultiplier = 0.6
+
+[nausea_effect_rework]
+	blocksEating = true
+
+[starvation]
+	enableStarvation = true
+	#Allowed Values: edible_animals, food_items, stretched_food, mixed
+	playerAppearanceMode = "mixed"
+	# Default: 0.0
+	# Range: 0.0 ~ 20.0
+	triggerFoodLevel = 0.0
+	# Default: 1.0
+	# Range: 0.0 ~ 30.0
+	delayDays = 1.0
+	# Default: 10.0
+	# Range: 0.0 ~ 20.0
+	recoveryFoodLevel = 10.0
+	# Default: 0.5
+	# Range: 0.0 ~ 0.95
+	foodRestoreReduction = 0.5
+	potionBrewingEnabled = true
+	clearStarvationOnDeath = true
+	# Default: 1
+	# Range: 0 ~ 20
+	respawnFoodAfterStarvationDeath = 1
+
+[player_eating]
+	enabled = false
+	requiresStarvation = true
+	#Allowed Values: gradual, whole
+	mode = "whole"
+	# Default: 3.0
+	# Range: 0.25 ~ 30.0
+	durationSeconds = 3.0
+	# Default: 8.0
+	# Range: 0.0 ~ 20.0
+	hungerRestore = 8.0
+	#Allowed Values: health, hunger, both
+	drainMode = "health"
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	healthDamage = 8.0
+	# Default: 8.0
+	# Range: 0.0 ~ 20.0
+	targetHungerDrain = 8.0
+	# Default: 3.0
+	# Range: 1.0 ~ 12.0
+	range = 3.0
+	dropPlayerHead = false
+
+[progression]
+	# Default: 0.45
+	# Range: 0.0 ~ 10.0
+	postDragonPassiveHungerMultiplier = 0.45
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	endBeforeProgressPassiveHungerMultiplier = 1.5
+	#Allowed Values: advancement, entity_kill, command, disabled
+	progressionUnlockMode = "entity_kill"
+	progressionAdvancementId = "minecraft:end/kill_dragon"
+	progressionEntityIds = ["minecraft:ender_dragon", "cataclysm:ender_guardian", "bosses_of_mass_destruction:void_blossom"]
+	announceProgressionUnlock = true
+	progressionUnlockMessage = ""
+
+[dimension_rules]
+	enabled = true
+	rules = ["minecraft:overworld|hunger=true|cravings=true|preferred=|required=|passive=1.0|sleep=1.0|elytra=1.0|regen=1.0", "minecraft:the_nether|hunger=true|cravings=true|required=watery|preferred=watery|passive=1.25|sleep=1.0|elytra=1.0|regen=1.0", "minecraft:the_end|hunger=true|cravings=true|preferred=|required=|passive=1.5|postDragonPassive=0.45|sleep=1.0|elytra=1.0|regen=1.0", "cobblemonraiddens:raid_dimension|passive=0.5|regen=2.0"]
+
+	[compat.farmersdelight]
+		compatDebugMode = false
+		enableGenericHungerEffectCompatibility = true
+		hungerDrainEffectMultipliers = ["farmersdelight:nourishment=0.0"]
+		removeNourishmentEffect = false
+
+	[compat.raven_abilities]
+		# Default: 1.0
+		# Range: 0.0 ~ 20.0
+		hungerMultiplier = 1.0
+		# Default: 3.0
+		# Range: 1.0 ~ 10.0
+		sugarSacrificeMaxDamageMultiplier = 3.0
+
+	[compat.craving_reroll]
+		enabled = true
+		#Allowed Values: daily, streak_reward, daily_or_streak
+		availability = "daily"
+		# Default: 3
+		# Range: 1 ~ 100
+		usesPerGrant = 3
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		firstPullJackpotChance = 0.05
+		#Allowed Values: matching_foods, checkmarks, random
+		jackpotStyle = "checkmarks"
+		keepUnused = true
+		# Default: 10
+		# Range: 1 ~ 1000
+		maxStored = 10
+		onlyIncomplete = true
+		# Default: 0
+		# Range: 0 ~ 100
+		grantOnSleep = 0
+		# Default: 0
+		# Range: 0 ~ 100
+		grantPerCompletedCraving = 1
+		# Default: 0
+		# Range: 0 ~ 100
+		grantOnCompletedList = 1
+		# Default: 0
+		# Range: 0 ~ 1000
+		grantEveryNCompletedCravings = 0
+		# Default: 1
+		# Range: 1 ~ 100
+		grantEveryNAmount = 1
+		# Default: 0
+		# Range: 0 ~ 100
+		grantOnFirstFoodEaten = 0
+		# Default: 0
+		# Range: 0 ~ 100
+		grantOnFoodDiscovered = 0
+		jackpotRequiresProgress = false
+		jackpotProgressiveChance = false
+		grantDailyMorningEnabled = true
+		grantOnStreakEnabled = true
+		grantOnSleepEnabled = false
+		grantPerCompletedCravingEnabled = true
+		grantOnCompletedListEnabled = true
+		grantEveryNCompletedCravingsEnabled = false
+		grantOnFirstFoodEatenEnabled = false
+		grantOnFoodDiscoveredEnabled = false

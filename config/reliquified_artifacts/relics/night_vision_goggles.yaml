@@ -61,11 +61,11 @@ lootData:
         - .*
         tables:
         - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 0
+        weight: 300
     -   biomes:
         - .*
         dimensions:
         - .*
         tables:
         - '[\w]+:chests\/[\w_\/]*(mine)[\w_\/]*'
-        weight: 0
+        weight: 500
