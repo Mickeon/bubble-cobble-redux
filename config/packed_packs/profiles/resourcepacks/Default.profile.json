@@ -117,6 +117,19 @@
     },
     "file/rainbows-foliage-polytone-edition-v2.2.zip": {
       "required": false
+    },
+    "file/ClearSpyglassScope-v1.13.zip": {
+      "hidden": true,
+      "required": true
+    },
+    "subterrous:st_vanilla_asset_override": {
+      "hidden": true
+    },
+    "mod/cobblemonraiddens:msdadvancements": {
+      "hidden": true
+    },
+    "mod/cobblemonraiddens:raiddenscreatecompat": {
+      "hidden": true
     }
   },
   "packIds": [
@@ -124,6 +137,10 @@
     "file/candle-cobblemon-changes",
     "file/VanillaTweaks.zip",
     "file/BubbleCobble-CCC.zip",
+    "file/ClearSpyglassScope-v1.13.zip",
+    "mod/cobblemonraiddens:raiddenscreatecompat",
+    "mod/cobblemonraiddens:msdadvancements",
+    "subterrous:st_vanilla_asset_override",
     "file/Cobblemon Cafe.zip",
     "file/CobblemonModdedDrops.zip",
     "file/PokeCostume v.3.4.zip",
