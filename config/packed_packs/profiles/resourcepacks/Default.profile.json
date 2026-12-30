@@ -130,6 +130,10 @@
     },
     "mod/cobblemonraiddens:raiddenscreatecompat": {
       "hidden": true
+    },
+    "file/ROP2.0-1.21.1.zip": {
+      "hidden": true,
+      "required": true
     }
   },
   "packIds": [
