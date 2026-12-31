@@ -17,8 +17,6 @@ ServerEvents.tags("item", event => {
 	event.add("c:foods/soup", /^minersdelight:.*(soup|stew)_cup/, "farmersdelight:onion_soup", "mynethersdelight:spicy_hoglin_stew", "mynethersdelight:strider_stew") // TODO: Report this??
 	event.add("c:foods/vegetable", "mynethersdelight:bullet_pepper") // TODO: Report this??
 	event.add("farmersdelight:wild_crops", "minersdelight:wild_cave_carrots") // TODO: Report this? Mostly inconsequential.
-	event.add("minecraft:fences", "farmersdelight:rope_fence") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412.
-	event.add("minecraft:fence_gates", "farmersdelight:rope_fence_gate") // Reported: https://github.com/vectorwing/FarmersDelight/issues/1412.
 
 	// Allow some swords to harvest Straw.
 	// Currently can't do, as no durability is removed from non-knife tools.
