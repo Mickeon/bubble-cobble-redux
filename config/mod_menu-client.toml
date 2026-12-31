@@ -108,6 +108,7 @@ mod_parents = [
 	"!artifacts=reliquified_artifacts",
 	"!arts_and_crafts=jinxedlib",
 	"!bettercaves=yungsapi",
+	"!bettercombat=better_mob_combat_reimagined",
 	"!biomeswevegone=corgilib, geckolib, ohthetreesyoullgrow, terrablender",
 	"!c2me=c2me_base, c2me_client_uncapvd, c2me_fixes_chunkio_threading_issues, c2me_fixes_general_threading_issues, c2me_fixes_worldgen_threading_issues, c2me_fixes_worldgen_vanilla_bugs, c2me_notickvd, c2me_opts_chunkio, c2me_opts_dfc, c2me_opts_worldgen_general, c2me_opts_math, c2me_opts_allocs, c2me_opts_natives_math, c2me_opts_scheduling, c2me_opts_worldgen_vanilla, c2me_rewrites_chunkio, c2me_rewrites_chunk_system, c2me_server_utils, c2me_threading_lighting",
 	"!chalk=chalk_chars",

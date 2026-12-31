@@ -1170,6 +1170,48 @@
             ]
         },
         {
+            "pakku_id": "RutfVj7kQLvxsMsG",
+            "pakku_links": [
+                "hQnPRlCbnfB6P0tx"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "better-mob-combat-reimagined"
+            },
+            "name": {
+                "modrinth": "Better Mob Combat - Reimagined"
+            },
+            "id": {
+                "modrinth": "ZMyutZkx"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "better_mob_combat_reimagined-1.1.24.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ZMyutZkx/versions/lI5iKsBb/better_mob_combat_reimagined-1.1.24.jar",
+                    "id": "lI5iKsBb",
+                    "parent_id": "ZMyutZkx",
+                    "hashes": {
+                        "sha512": "d2eb37267e7ddf414ab4711e98667e9df0d26a9c3e7c3ecbc033deb6184eac861e94bb89d37fc702c35594d10baf1e93e1678c708199a5b30c20a580b6dde88e",
+                        "sha1": "40b56e61049da2f1683eb2b23a0d59e7c40296ef"
+                    },
+                    "required_dependencies": [
+                        "5sy6g3kz"
+                    ],
+                    "size": 204575,
+                    "date_published": "2026-12-25T05:33:54.774677Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "TY4uNeHprtDIhXBz",
             "type": "MOD",
             "side": "CLIENT",
