@@ -10,7 +10,6 @@ key_cadeditor.key.nbt_editor:key.keyboard.end:
 key_cadeditor.key.snbt_editor:key.keyboard.unknown:
 key_cadeditor.key.vault:key.keyboard.unknown:
 key_chunksfadein.keybinds.toggleMod:key.keyboard.unknown:
-key_config.chatimage.key:key.keyboard.unknown:
 key_create.keyinfo.alt_modifier:key.keyboard.left.alt:
 key_create.keyinfo.ctrl_modifier:key.keyboard.left.control:
 key_create.keyinfo.rotate_menu:key.keyboard.r:

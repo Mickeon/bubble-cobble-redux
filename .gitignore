@@ -49,7 +49,6 @@
 /config/chunkyborder/borders.json
 /config/enhancedcelestials2*/translations-cache
 /config/enhancedcelestials2core/workspaces
-/config/mc2discord.toml
 /config/mod_sets/disabled_mods.json
 /config/voicechat/category-volumes.properties
 /config/voicechat/player-volumes.properties
@@ -58,6 +57,8 @@
 /config/voicechat/username-cache.json
 /config/aiutd-enduser.json5
 /config/cadeditor-vault.dat
+/config/discord_chat_mod-common.toml
+/config/discord_chat_mod-recent_emoji.json
 /config/nautilus_studio.json
 /config/one-click-join
 /config/sidekick.ini
