@@ -25,22 +25,24 @@
         },
         {
           "targets": [
-            "modernfix",
-            "entityculling",
-            "particle_core",
-            "saturn",
-            "immediatelyfast",
-            "ferritecore",
-            "sodium",
-            "lithium",
+            "afterburner",
+            "alltheleaks",
             "asyncparticles",
+            "betterbiomeblend",
+            "entityculling",
             "fastvancements",
+            "ferritecore",
+            "immediatelyfast",
             "ixeris",
             "jasione",
+            "lithium",
+            "modernfix",
+            "nerb",
+            "particle_core",
             "quick_pack",
-            "alltheleaks",
-            "afterburner",
-            "betterbiomeblend"
+            "resource_remover",
+            "saturn",
+            "sodium"
           ],
           "text": "Optimization",
           "description": "Mods focused purely on optimizing the game.",
@@ -95,11 +97,12 @@
         },
         {
           "targets": [
+            "cobblemonintegrations",
+            "mr_vb_compat",
+            "sliceanddice",
             "sophisticatedbackpackscreateintegration",
             "sophisticatedstoragecreateintegration",
-            "cobblemonintegrations",
-            "tmtcobfarm",
-            "sliceanddice"
+            "tmtcobfarm"
           ],
           "text": "Compatibility",
           "description": "Mods focused purely on integrating the mods in the game.",
@@ -108,11 +111,11 @@
         {
           "targets": [
             "waterframes",
-            "watermedia",
             "watermedia_binaries",
+            "watermedia",
             "waterui"
           ],
-          "text": "KubeJS",
+          "text": "Watermedia",
           "description": "Mods focused purely on playing videos from the game.",
           "type": "mod_set_group"
         }

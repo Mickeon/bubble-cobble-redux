@@ -1,4 +1,5 @@
 {
+	"_comment": "Technically unused until Cobblemon Integration updates for Enhanced Celestials 2.",
 	"enabled": true,
 	"neededInstalledMods": ["enhancedcelestials"],
 	"spawns": [

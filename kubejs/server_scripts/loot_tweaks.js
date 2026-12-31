@@ -160,7 +160,7 @@ LootJS.lootTables(event => {
 				LootEntry.of("bits_n_bobs:lightbulb").withWeight(8).setCount([1, 3]),
 				LootEntry.of("supplementaries:redstone_illuminator").withWeight(6).setCount([1, 2]),
 				loot_table_from_tag("supplementaries:candle_holders").withWeight(6).setCount([1, 3]),
-				LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:glass_bulb" : "supplementaries:ropes").withWeight(6).setCount([2, 4]),
+				LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:glass_bulb" : "supplementaries:rope").withWeight(6).setCount([2, 4]),
 				LootEntry.of("bits_n_bobs:headlamp").withWeight(4).setCount([1, 8]),
 				LootEntry.of("create:nixie_tube").withWeight(3).setCount([2, 4]),
 				LootEntry.of("bits_n_bobs:nixie_board").withWeight(3).setCount([2, 4]).limitCount(2, 4),
@@ -169,7 +169,7 @@ LootJS.lootTables(event => {
 				loot_table_from_tag("snowyspirit:glow_lights").withWeight(3).setCount([2, 4]),
 				LootEntry.of("create:rose_quartz_lamp").withWeight(2).setCount([1, 3]),
 				loot_table_from_tag("bubble_cobble:lanterns").withWeight(2).setCount([1, 4]),
-				loot_table_from_tag(Platform.isLoaded("quark") ? "quark:crystal_lamp" : "supplementaries:ropes").withWeight(2),
+				loot_table_from_tag(Platform.isLoaded("quark") ? "quark:crystal_lamp" : "supplementaries:rope").withWeight(2),
 				LootEntry.of("bits_n_bobs:brass_lamp").withWeight(1),
 			])
 		)

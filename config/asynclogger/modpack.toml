@@ -38,7 +38,9 @@
 		# I have no idea what datapack does this but they need cease.
 		"Non [a-z0-9_.-] character in namespace Permissions - Imgur",
 		# Both quark:stoneling and quark:toretoise do this. It's okay.
-		"that was registered with CREATURE mob category but was added under MONSTER"
+		"that was registered with CREATURE mob category but was added under MONSTER",
+		# Reliquified Spyglass's business, not mine. Spammed during world joining.
+		"Config fallback triggered (Ability templates) - Config.SPEC is not loaded or error occurred.",
 	]
 	# Messages that match the specified regexes will be filtered out and not logged.
 	regexes = []

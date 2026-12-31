@@ -356,7 +356,7 @@
 
 		[perspective.temporary_first_person.when_indoors]
 			#Whether to temporarily switch to first person when indoors.
-			enabled = true
+			enabled = false
 			#The minium time in ticks temporary first person will be active when going indoors.
 			# Default: 60
 			# Range: > 0

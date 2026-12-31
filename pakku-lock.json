@@ -1288,6 +1288,43 @@
             ]
         },
         {
+            "pakku_id": "3V2DYRPJ0jkTXrq8",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "biolith"
+            },
+            "name": {
+                "modrinth": "Biolith"
+            },
+            "id": {
+                "modrinth": "iGEl6Crx"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "biolith-neoforge-3.0.14.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/iGEl6Crx/versions/EAjbdreT/biolith-neoforge-3.0.14.jar",
+                    "id": "EAjbdreT",
+                    "parent_id": "iGEl6Crx",
+                    "hashes": {
+                        "sha512": "49d225425627eca3b52514752ad297d39c571853a72f4e539c6e233a1289126fbb50593b01af2a782369e1aca55654e225ae25d494c3885baf6ed9fe212887ad",
+                        "sha1": "8b041bce1cd0c5f5223c285784a3e8498273d6ea"
+                    },
+                    "required_dependencies": [],
+                    "size": 218062,
+                    "date_published": "2026-07-15T04:48:34.030856Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Fc3GgRNDEX6HANAq",
             "type": "MOD",
             "side": "BOTH",
@@ -7782,6 +7819,43 @@
             ]
         },
         {
+            "pakku_id": "KhnMoPJLxp8s7q6v",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "nexuslib"
+            },
+            "name": {
+                "modrinth": "NexusLib"
+            },
+            "id": {
+                "modrinth": "bgDhVmqz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "nexuslib-neoforge-1.21.1-1.2.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/bgDhVmqz/versions/tkZxhDrY/nexuslib-neoforge-1.21.1-1.2.3.jar",
+                    "id": "tkZxhDrY",
+                    "parent_id": "bgDhVmqz",
+                    "hashes": {
+                        "sha512": "17870e244c8b3ef3218a77feebc598e9d3e6d6ee575f5964445e258b4bb794b1a132ed9ba0e226267cbcd6a812f017a08fb804cfdb48cf3743477725fcd47d9d",
+                        "sha1": "fa6521f634b33cee86c3bf8ac47f8f81c5a42b5e"
+                    },
+                    "required_dependencies": [],
+                    "size": 182964,
+                    "date_published": "2026-12-18T03:07:48.584996Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "rR2VX55Da9rat7Hw",
             "type": "MOD",
             "side": "CLIENT",
@@ -11322,6 +11396,50 @@
                     ],
                     "size": 119312,
                     "date_published": "2026-06-25T18:59:44.143493Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "mzsfFkpRcYD69nSf",
+            "pakku_links": [
+                "KhnMoPJLxp8s7q6v",
+                "3V2DYRPJ0jkTXrq8"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "subterrous"
+            },
+            "name": {
+                "modrinth": "Subterrous"
+            },
+            "id": {
+                "modrinth": "ljHsmMQM"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "subterrous-neoforge-1.21.1-1.0.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ljHsmMQM/versions/R7bDZeMz/subterrous-neoforge-1.21.1-1.0.2.jar",
+                    "id": "R7bDZeMz",
+                    "parent_id": "ljHsmMQM",
+                    "hashes": {
+                        "sha512": "8b1158f03fc08b2df532ac991d75067cd3504f2f706854233b66dcb660246ea89a19ee2b92b3fb83b3a3996b78126fe0a62c8d6fa0fa2bf8fd3e5d0af32ab972",
+                        "sha1": "555d5954d5d166aca47920729ec27776b673eae1"
+                    },
+                    "required_dependencies": [
+                        "bgDhVmqz",
+                        "iGEl6Crx"
+                    ],
+                    "size": 74080994,
+                    "date_published": "2026-12-21T09:22:13.667121Z"
                 }
             ]
         },

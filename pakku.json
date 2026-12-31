@@ -45,6 +45,8 @@
         "!config/voicechat/username-cache.json",
         "!config/aiutd-enduser.json5",
         "!config/cadeditor-vault.dat",
+        "!config/discord_chat_mod-common.toml",
+        "!config/discord_chat_mod-recent_emoji.json",
         "!config/nautilus_studio.json",
         "!config/one-click-join",
         "!config/sidekick.ini",

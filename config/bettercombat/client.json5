@@ -12,7 +12,7 @@
 	"isSweepingParticleEnabled": true,
 	"isTooltipAttackRangeEnabled": true,
 	"isTooltipAttackRangeReformat": true,
-	"weaponSwingSoundVolume": 50,
+	"weaponSwingSoundVolume": 30,
 	"isDebugOBBEnabled": true,
 	"swingThruGrassBlacklist": "farmersdelight",
 	"mineWithWeaponBlacklist": "",
