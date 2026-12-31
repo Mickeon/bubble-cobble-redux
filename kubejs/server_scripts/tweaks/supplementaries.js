@@ -58,6 +58,13 @@ ServerEvents.tags("entity_type", event => {
 	event.add("supplementaries:urn_spawn", "minecraft:tropical_fish", "minecraft:rabbit") // Funny.
 })
 
+ServerEvents.tags("enchantment", event => {
+	event.add("supplementaries:galleon_treasure", "nova_structures:illagers_bane", "nova_structures:power", "usefulspyglass:precision")
+	if (Platform.isLoaded("allurement")) {
+		event.add("supplementaries:galleon_treasure", "allurement:reeling", "allurement:spread_of_ailments", "allurement:vengeance")
+	}
+})
+
 
 ServerEvents.recipes(event => {
 	// Make Ash easier to obtain. Note that fire does not destroy blocks in the modpack (due to Fire Spread Tweaks).

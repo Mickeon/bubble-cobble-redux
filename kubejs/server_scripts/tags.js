@@ -521,6 +521,15 @@ ServerEvents.tags("damage_type", event => {
 	)
 })
 
+ServerEvents.tags("enchantment", event => {
+	// Doesn't really work with Quark's Matrix Enchanting unless they're also removed from the is_treasure tag.
+	// event.add("minecraft:in_enchanting_table", "nova_structures:antidote", "nova_structures:traveler")
+
+	if (Platform.isLoaded("allurement")) {
+		event.add("supplementaries:galleon_treasure", "allurement:reeling", "allurement:spread_of_ailments", "allurement:vengeance")
+	}
+})
+
 ServerEvents.tags("worldgen/biome", event => {
 // 	event.add("kubejs:is_cherry", "minecraft:cherry_grove", "biomesoplenty:snowblossom_grove")
 // 	event.add("kubejs:is_snowy_forest", "biomesoplenty:auroral_garden", "biomesoplenty:muskeg", "biomesoplenty:snowy_maple_woods") // Akin to "#cobblemon:is_snowy_forest".

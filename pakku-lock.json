@@ -391,6 +391,48 @@
             ]
         },
         {
+            "pakku_id": "NjRLxbWRVJjAbMTs",
+            "pakku_links": [
+                "waapymxQ4hqmLVxa"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "allurement"
+            },
+            "name": {
+                "modrinth": "Allurement"
+            },
+            "id": {
+                "modrinth": "eIO12l2t"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "allurement-1.21.1-5.0.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eIO12l2t/versions/LPWZjZvj/allurement-1.21.1-5.0.2.jar",
+                    "id": "LPWZjZvj",
+                    "parent_id": "eIO12l2t",
+                    "hashes": {
+                        "sha512": "0419dae4a80dcb62549ce46fa3610d68e31ab2a65c11896c8c3509918287761020a3d1bc1006cc396f1db5af1a583c794ce92f3d7e0c9f91a267a791936f2ed9",
+                        "sha1": "c3157fd5fbcc1bffec33fd068e06c706801b809d"
+                    },
+                    "required_dependencies": [
+                        "VsM5EDoI"
+                    ],
+                    "size": 642289,
+                    "date_published": "2026-05-06T15:47:32.920850Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "fg6bk66deXIfsr7Z",
             "type": "MOD",
             "side": "SERVER",
@@ -1240,6 +1282,43 @@
                     ],
                     "size": 22338156,
                     "date_published": "2026-06-20T17:57:17.589490Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "waapymxQ4hqmLVxa",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "blueprint"
+            },
+            "name": {
+                "modrinth": "Blueprint"
+            },
+            "id": {
+                "modrinth": "VsM5EDoI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "blueprint-1.21.1-8.2.5.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/mXKFxfXV/blueprint-1.21.1-8.2.5.jar",
+                    "id": "mXKFxfXV",
+                    "parent_id": "VsM5EDoI",
+                    "hashes": {
+                        "sha512": "9e9882e3b87ae8217436e1fe29704975ceab704f50609293a219e458c138530566079fe32ae06a3b3f1f54496a71f60fab018eb35435cf94b87938ef056daee0",
+                        "sha1": "9f001f624e0413f660ef9e1a2faa884c0e58f93d"
+                    },
+                    "required_dependencies": [],
+                    "size": 1253479,
+                    "date_published": "2026-12-15T14:38:30.499762Z"
                 }
             ]
         },
