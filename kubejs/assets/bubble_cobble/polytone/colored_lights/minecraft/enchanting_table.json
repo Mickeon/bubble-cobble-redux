@@ -2,7 +2,8 @@
 	"targets": [
 		"minecraft:enchanting_table",
 		"minecraft:ender_chest",
-		"mega_showdown:mega_stone_crystal"
+		"mega_showdown:mega_stone_crystal",
+		{"id": "quark:matrix_enchanter", "required": false}
 	],
 	"colored_light": "#7A5CFF"
 }

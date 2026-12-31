@@ -163,9 +163,6 @@ ServerEvents.tags("item", event => {
 
 ServerEvents.tags("enchantment", event => {
 	event.add("bubble_cobble:exclusive_set/soulbound", "minecraft:vanishing_curse", "minecraft:binding_curse")
-	event.add("minecraft:in_enchanting_table", "bubble_cobble:soulbound")
-	event.add("minecraft:on_random_loot", "bubble_cobble:soulbound")
-	event.add("minecraft:on_traded_equipment", "bubble_cobble:soulbound")
-	event.add("minecraft:tradeable", "bubble_cobble:soulbound")
-	event.add("minecraft:treasure", "bubble_cobble:soulbound")
+	event.add("minecraft:non_treasure", "bubble_cobble:soulbound")
+	// event.add("minecraft:treasure", "bubble_cobble:soulbound") // Unfortunatelly would make it not appear in Quark's Matrix.
 })

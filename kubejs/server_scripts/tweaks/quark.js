@@ -68,6 +68,12 @@ ServerEvents.tags("block", event => {
 ServerEvents.tags("entity_type", event => {
 	event.add("c:boats", "quark:quark_boat", "quark:quark_chest_boat") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
 	event.add("farmersdelight:dog_food_users", "quark:shiba", "quark:foxhound")
+	if (Platform.isLoaded("quark_oddities")) {
+		event.add("quark:affected_by_magnets", /_minecart$/)
+		if (Platform.isLoaded("vanillabackport")) {
+			event.add("quark:affected_by_magnets", "minecraft:copper_golem", "supplementaries:cannonball", "mowziesmobs:ferrous_wroughtnaut")
+		}
+	}
 })
 
 ServerEvents.tags("worldgen/biome", event => {
