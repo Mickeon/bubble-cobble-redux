@@ -6360,6 +6360,51 @@
             ]
         },
         {
+            "pakku_id": "2SkQ32DwbAQAnGGW",
+            "pakku_links": [
+                "rIZrpT8X716W3fi5",
+                "wOHYDpFFRGNFAXGP"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "lasers-fakemon-pack"
+            },
+            "name": {
+                "modrinth": "Laser's Fakemon Pack [Cobblemon]"
+            },
+            "id": {
+                "modrinth": "MkY2yZlo"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "lasers-fakemon-pack-1.7.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/MkY2yZlo/versions/kM34dKp9/lasers-fakemon-pack-1.7.3.jar",
+                    "id": "kM34dKp9",
+                    "parent_id": "MkY2yZlo",
+                    "hashes": {
+                        "sha512": "1d23d2a9ac38e6c9253329ea09e88f6dc07306659031baafa57ac40e6103431d81749ac9e5a87df5d6d407c423f78074abc038e9d7017b5a83d01d64843a31a4",
+                        "sha1": "9365a8993407652e185f3b9a6630b74fbcf0ae84"
+                    },
+                    "required_dependencies": [
+                        "SszvX85I",
+                        "MdwFAVRL"
+                    ],
+                    "size": 30869661,
+                    "date_published": "2026-12-25T01:17:55.772686Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "a88yAvmoLtaAt2H4",
             "type": "MOD",
             "side": "SERVER",

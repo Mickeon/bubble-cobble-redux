@@ -263,3 +263,17 @@ if (Platform.isLoaded("fieldguide")) {
 		}
 	})
 }
+
+if (Platform.isLoaded("mr_lasers_fakemonpack")) {
+	let laserdex_items
+	ServerEvents.recipes(event => {
+		let time_start = Utils.getSystemTime()
+		laserdex_items = event.recipeStream({mod: "laserdex"}).map(recipe => recipe.getOriginalRecipeResult()).toList()
+		console.log(`Collected Laser's Fakemon Pack's recipe results in ${((Utils.getSystemTime() - time_start) / 1000).toFixed(3)} s`)
+	})
+
+	RecipeViewerEvents.addEntries("item", event => {
+		event.add(laserdex_items)
+		console.log("Added Laser's Fakemon Pack's items to the recipe viewer")
+	})
+}

@@ -21,7 +21,7 @@ recipeBookMode: DISCOVERED
 # Matches recipe IDs, which can differ from item IDs. Use minecraft:stick for one recipe or regex:minecraft:.*_planks for vanilla recipes whose IDs end in _planks.
 # Regex patterns match the entire namespace:path ID. Whitelist takes priority over recipeBlacklist. An empty list means no exceptions.
 recipeWhitelist:
-- regex:^(brewinandchewin|bubble_cobble|constructionstick|cobblemonraiddens|create_bic_bit|create_deepfried|farmersdelight|herbalbrews|mowziesmobs|mynethersdelight|quark|subterrous|via_romana|undergroundworlds|urban_decor):.*
+- regex:^(brewinandchewin|bubble_cobble|constructionstick|cobblemonraiddens|create_bic_bit|create_deepfried|farmersdelight|herbalbrews|laserdex|mowziesmobs|mynethersdelight|quark|subterrous|via_romana|undergroundworlds|urban_decor):.*
 - regex:.*(banner|template).*
 - regex:^cobblemon:.*(?<!smelt_to_dye)$
 - regex:^mega_showdown:(?!mega_stones|tera_pouches|z_).*
