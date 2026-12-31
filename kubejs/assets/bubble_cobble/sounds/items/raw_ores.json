@@ -1,6 +1,7 @@
 {
   "keys": [
     "#c:raw_materials",
+    "immersive_furniture:crafting_material",
     "minecraft:netherite_scrap"
   ],
   "pitch": 2.0,

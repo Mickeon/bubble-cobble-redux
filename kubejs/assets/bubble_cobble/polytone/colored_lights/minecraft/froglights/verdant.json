@@ -1,8 +1,9 @@
 {
 	"targets": [
-		"minecraft:verdant_froglight",
 		"cobblemon:bright_powder",
-		"cobblemon:luminous_moss"
+		"cobblemon:luminous_moss",
+		"mega_showdown:dormant_crystal",
+		"minecraft:verdant_froglight"
 	],
 	"colored_light": "#B8F08A"
 }

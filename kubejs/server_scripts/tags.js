@@ -165,6 +165,14 @@ ServerEvents.tags("item", event => {
 			event.add("quark:shiba_lights", "subterrous:redstone_lantern", gem_torches)
 		}
 	}
+
+	if (Platform.isLoaded("idas")) {
+		event.removeAll("minecraft:music_discs") // This tag does not exist since 1.21.1. This should be reported.
+		event.add("c:music_discs", "idas:music_disc_slither", "idas:music_disc_calidum")
+		if (Platform.isLoaded("integrated_stronghold")) {
+			event.add("c:music_discs", "integrated_stronghold:music_disc_sight", "integrated_stronghold:music_disc_forlorn")
+		}
+	}
 })
 
 ServerEvents.tags("block", event => {
@@ -509,7 +517,6 @@ ServerEvents.tags("entity_type", event => {
 			event.add("minecraft:followable_friendly_mobs", "crittersandcompanions:ferret", "crittersandcompanions:red_panda", "crittersandcompanions:otter", "crittersandcompanions:dumbo_octopus", "crittersandcompanions:snail", "crittersandcompanions:sea_bunny", "crittersandcompanions:roly_poly")
 		}
 	}
-
 })
 
 ServerEvents.tags("damage_type", event => {

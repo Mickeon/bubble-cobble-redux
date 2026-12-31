@@ -56,6 +56,10 @@ ServerEvents.tags("entity_type", event => {
 	event.add("c:boats", "supplementaries:cannon_boat") // TODO: Report this.
 	event.add("supplementaries:flute_pet", "biomeswevegone:bizzar", "minecraft:iron_golem", "minecraft:snow_golem", "minecraft:player", "minecraft:turtle")
 	event.add("supplementaries:urn_spawn", "minecraft:tropical_fish", "minecraft:rabbit") // Funny.
+
+	if (Platform.isLoaded("subterrous")) {
+		event.add("supplementaries:urn_spawn", "subterrous:erythmite")
+	}
 })
 
 ServerEvents.tags("enchantment", event => {
@@ -128,17 +132,23 @@ LootJS.lootTables(event => {
 		.addEntry(LootEntry.of("supplementaries:rope").withWeight(10).setCount([3, 6]))
 		.addEntry(LootEntry.of("farmersdelight:canvas").withWeight(10).setCount([2, 4]))
 		.addEntry(LootEntry.of("farmersdelight:straw").withWeight(10).setCount([2, 4]))
+		.addEntry(LootEntry.of("minersdelight:cave_carrot").withWeight(8).setCount([1, 5]))
 		.addEntry(LootEntry.of("cobblemon:ancient_slate_ball").withWeight(8).setCount([2, 5]))
 		.addEntry(LootEntry.of("cobblemon:ancient_heavy_ball").withWeight(8).setCount([3, 5]))
 		.addEntry(LootEntry.of("cobblemon:ancient_leaden_ball").withWeight(5).setCount([3, 5]))
 		.addEntry(LootEntry.of("cobblemon:dusk_ball").withWeight(5).setCount([1, 2]))
 		.addEntry(LootEntry.of("cobblemon:super_potion").withWeight(5).setCount([1, 4]))
 		.addEntry(LootEntry.of("cobblemon:revive").withWeight(5))
-		.addEntry(LootEntry.of("minersdelight:cave_carrot").withWeight(8).setCount([1, 5]))
+		.addEntry(LootEntry.of("cobblemon:exp_candy_xs").withWeight(5).setCount([1, 8]))
 		.addEntry(LootEntry.of("minersdelight:smoked_bat_wing").withWeight(5).setCount([1, 4]))
 		.addEntry(LootEntry.of("minersdelight:baked_cave_carrot").withWeight(5).setCount([1, 4]))
 		.addEntry(LootEntry.of("minersdelight:silverfish_eggs").withWeight(2).setCount([1, 3]))
 		.addEntry(LootEntry.of("brewinandchewin:flaxen_cheese_wedge").withWeight(2).setCount([2, 4]))
+		.addEntry(LootEntry.of(Platform.isLoaded("quark") ? "quark:glow_shroom" : "supplementaries:rope").withWeight(2).setCount([2, 3]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:root_fruit" : "supplementaries:rope").withWeight(8).setCount([1, 5]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:citrine_shard" : "supplementaries:rope").withWeight(5).setCount([3, 5]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:erythmite_eggs" : "supplementaries:rope").withWeight(2).setCount([1, 2]))
+		.addEntry(LootEntry.of(Platform.isLoaded("immersive_furniture") ? "immersive_furniture:crafting_material" : "supplementaries:rope").withWeight(5).setCount([2, 8]))
 
 	event.getLootTable("supplementaries:loot/urn_loot/rare").firstPool()
 		.addEntry(LootEntry.of("minersdelight:bat_cookie").withWeight(15).setCount([2, 6]))
@@ -149,15 +159,18 @@ LootJS.lootTables(event => {
 		.addEntry(LootEntry.of("create:raw_zinc").withWeight(10).setCount([3, 8]))
 		.addEntry(LootEntry.of("gag:escape_rope").withWeight(10).setCount([1, 2]))
 		.addEntry(LootEntry.of("cobblemon:ancient_gigaton_ball").withWeight(7).setCount([3, 4]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:throwing_pick" : "supplementaries:rope").withWeight(5).setCount([3, 5]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:tool_cladding_smithing_template" : "supplementaries:rope").withWeight(2).setCount([3, 5]))
 		// TODO: This should be one of a random "rare" ground-type TM. This is a placeholder.
 		.addEntry(LootEntry.of("cobblemon:technical_machine")
 			.jsonFunction({function: "minecraft:set_components", components: {"cobblemon:tm_move": {move: "dig"}}})
 			.withWeight(5))
-		.addEntry(LootEntry.of("cobblemon:blank_tm").withWeight(2))
 		.addEntry(LootEntry.of("bubble_cobble:doublemint_gum").withWeight(1).setCount([1, 2]))
 
 	event.getLootTable("supplementaries:loot/urn_loot/epic").firstPool()
 		.addEntry(LootEntry.of("minersdelight:nutritional_bar").withWeight(10).setCount([2, 6]))
+		.addEntry(LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:golden_root_fruit" : "supplementaries:rope").withWeight(8).setCount([2, 6]))
+		.addEntry(LootEntry.of(Platform.isLoaded("quark") ? "quark:tiny_potato" : "create:raw_zinc").withWeight(5))
 		// TODO: This should be one of a random "epic" ground-type TM. This is a placeholder.
 		.addEntry(LootEntry.of("cobblemon:technical_machine")
 			.jsonFunction({function: "minecraft:set_components", components: {"cobblemon:tm_move": {move: "earthquake"}}})

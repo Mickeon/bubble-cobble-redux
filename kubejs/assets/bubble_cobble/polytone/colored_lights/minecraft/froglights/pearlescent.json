@@ -1,7 +1,8 @@
 {
 	"targets": [
-		"minecraft:pearlescent_froglight",
-		"cobblemon:life_orb"
+		"cobblemon:life_orb",
+		"mega_showdown:power_spot",
+		"minecraft:pearlescent_froglight"
 	],
 	"colored_light": "#F0B8E8"
 }

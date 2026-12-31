@@ -2,6 +2,7 @@
 
 ServerEvents.tags("item", event => {
 	// event.add("bubble_cobble:food_storage_blocks", "farmersdelight:carrot_crate", "farmersdelight:potato_crate", "farmersdelight:beetroot_crate", "farmersdelight:cabbage_crate", "farmersdelight:tomato_crate", "farmersdelight:onion_crate", "farmersdelight:rice_bale", "farmersdelight:rice_bag", "farmersdelight:straw_bale", "quark:sugar_cane_block", "quark:cactus_block", "quark:chorus_fruit_block", "quark:stick_block", "quark:apple_crate", "quark:golden_apple_crate", "quark:golden_carrot_crate", "quark:cocoa_beans_sack", "quark:nether_wart_sack", "quark:gunpowder_sack", "quark:berry_sack", "quark:glowberry_sack", "quark:bonded_leather", "quark:bonded_rabbit_hide", "miners_delight:cave_carrot_crate", "delightful:salmonberry_sack", "delightful:acorn_sack", "corn_delight:corn_crate", "corn_delight:corn_kernel_bag", "mynethersdelight:bullet_pepper_crate", "supplementaries:flax_block", "minecraft:hay_block", "minecraft:dried_kelp_block", "estrogen:estrogen_pill_block")
+	event.add("bubble_cobble:always_keep_on_death", "#quark:pickarangs", "quark:abacus")
 	event.add("bubble_cobble:lanterns", "quark:paper_lantern", "quark:paper_lantern_sakura")
 	event.add("c:mushrooms", "quark:glow_shroom") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.
 	event.add("c:buckets", "quark:slime_in_a_bucket") // Reported: https://github.com/VazkiiMods/Quark/issues/5730.

@@ -1,0 +1,10 @@
+{
+	"targets": [
+		"biomesoplenty:large_rose_quartz_bud",
+		"biomesoplenty:medium_rose_quartz_bud",
+		"biomesoplenty:rose_quartz_block",
+		"biomesoplenty:rose_quartz_cluster",
+		"biomesoplenty:small_rose_quartz_bud"
+	],
+	"colored_light": "#F69387"
+}

@@ -130,7 +130,7 @@ ServerEvents.generateData("after_mods", event => {
 FieldGuideEvents.entryUnlocked(event => {
 	let player = /** @type {$ServerPlayer} */ (event.player)
 	let unlock_factor = KMath.clamp(Math.floor(event.unlockedCount / 2), 0, total_characters)
-	console.log(unlock_factor)
+	// console.log(unlock_factor)
 	for (let i = 0; i < unlock_factor; i++) {
 		let advancement = "bubble_cobble:fieldguide/unlock_entries_" + i
 		if (player.isAdvancementDone(advancement)) {

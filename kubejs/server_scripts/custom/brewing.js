@@ -73,8 +73,7 @@ function fermenting(event, fluid_result, temperature, ingredients, item_result, 
 		temperature: temperature,
 		result: fluid_result,
 		unit: "millibuckets"
-	}).id("bubble_cobble:fermenting/" + fluid_result.fluid.idLocation.path)
-
+	}).id("bubble_cobble:fermenting/" + fluid_result.fluid.idLocation.getPath())
 	event.custom({
 		type: "brewinandchewin:keg_pouring",
 		fluid: {
@@ -84,7 +83,7 @@ function fermenting(event, fluid_result, temperature, ingredients, item_result, 
 		output: item_result,
 		container: Item.of("minecraft:glass_bottle"),
 		unit: "millibuckets"
-	}).id("bubble_cobble:keg_pouring/" + item_result.idLocation.path)
+	}).id("bubble_cobble:keg_pouring/" + item_result.idLocation.getPath())
 }
 
 ServerEvents.tags("item", event => {

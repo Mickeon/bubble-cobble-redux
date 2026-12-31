@@ -1,6 +1,7 @@
 {
 	"targets": [
-		"biomeswevegone:frosted_fairy_slipper"
+		"biomeswevegone:frosted_fairy_slipper",
+		"yungscavebiomes:frost_lily"
 	],
 	"colored_light": "#C3B8FC"
 }

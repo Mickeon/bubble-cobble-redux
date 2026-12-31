@@ -23,6 +23,9 @@ EntityEvents.drops("minecraft:player", event => {
 		case "BluStar7": {
 			add_drop(player, Item.of("minecraft:blue_dye"), 0.75)
 			add_drop(player, Item.of("minecraft:blue_dye").withCustomName("Blue Lyve"), 0.5)
+			if (Platform.isLoaded("vanillabackport")) {
+				add_drop(player, Item.of("minecraft:blue_cushion").withCustomName("BluStar7's ass"), 0.5)
+			}
 		} break;
 		case "BlueBerryNice": {
 			add_drop(player, Item.of("minecraft:iron_nugget", 3), 0.5)
@@ -51,6 +54,10 @@ EntityEvents.drops("minecraft:player", event => {
 			add_drop(player, Item.of("bubble_cobble:chiseled_mud_bricks"), 0.25)
 			add_drop(player, Item.of("minecraft:orange_candle").withCustomName("Fair enough."), 0.25)
 			add_drop(player, Item.of("supplementaries:candle_holder_orange"), 0.1)
+			if (Platform.isLoaded("quark")) {
+				add_drop(player, Item.of("quark:orange_shard", 3), 0.5)
+				add_drop(player, Item.of("quark:framed_glass"), 0.25)
+			}
 		} break;
 		case "CantieLabs": {
 			add_drop(player, Item.of("bubble_cobble:chiseled_mud_bricks"), 0.75)
@@ -85,6 +92,9 @@ EntityEvents.drops("minecraft:player", event => {
 			add_drop(player, Item.of("minecraft:soul_torch"), 0.25)
 			add_drop(player, Item.of("minecraft:blue_candle"), 0.25)
 			add_drop(player, Item.of("supplementaries:candle_holder_blue"), 0.1)
+			if (Platform.isLoaded("quark")) {
+				add_drop(player, Item.of("quark:blue_shard", 3), 0.5)
+			}
 		} break;
 		case "LabbyRosenfeld": {
 			add_drop(player, Item.of("farmersdelight:milk_bottle"), 0.75)
@@ -99,8 +109,11 @@ EntityEvents.drops("minecraft:player", event => {
 		case "LuckyAquapura": {
 			add_drop(player, Item.of("minecraft:white_dye"), 0.75)
 			add_drop(player, Item.of("minecraft:white_wool"), 0.5)
-			add_drop(player, get_funny_salmon(), 0.5)
+			add_drop(player, get_funny_salmon(), 0.25)
 			add_drop(player, Item.of("artifacts:cloud_in_a_bottle"), 0.125)
+			if (Platform.isLoaded("quark")) {
+				add_drop(player, Item.of("quark:bottled_cloud"), 0.5)
+			}
 		} break;
 		case "luigiman0640": {
 			add_drop(player, Item.of("minecraft:lime_dye"), 0.75)
@@ -117,6 +130,10 @@ EntityEvents.drops("minecraft:player", event => {
 			add_drop(player, Item.of("minecraft:magenta_dye").withCustomName(scene_style), 0.75)
 			add_drop(player, Item.of("minecraft:black_dye"), 0.25)
 			add_drop(player, Item.of("minecraft:black_wool"), 0.25)
+			if (Platform.isLoaded("quark")) {
+				add_drop(player, Item.of("quark:pink_shard", 2).withCustomName("I broke the glass"), 0.5)
+				add_drop(player, Item.of("quark:black_shard", 2).withCustomName("It is my glass by the way"), 0.125)
+			}
 		} break;
 		case "NightingaleNil": {
 			add_drop(player, Item.of("minecraft:potion", {"minecraft:potion_contents": {potion: "minecraft:mundane", custom_color: 14466167}})

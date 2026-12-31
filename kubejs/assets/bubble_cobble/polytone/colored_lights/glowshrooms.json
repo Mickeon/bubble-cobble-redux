@@ -1,0 +1,9 @@
+{
+	"targets": [
+		"biomesoplenty:glowing_moss_block",
+		"biomesoplenty:glowing_moss_carpet",
+		"biomesoplenty:glowshroom",
+		"biomesoplenty:glowshroom_block"
+	],
+	"colored_light": "#80D0FC"
+}

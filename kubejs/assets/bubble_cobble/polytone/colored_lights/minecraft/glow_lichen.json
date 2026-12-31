@@ -1,5 +1,9 @@
 {
 	"targets": [
+		"biomesoplenty:glowflower",
+		"biomesoplenty:potted_glowflower",
+		"biomesoplenty:potted_rainbow_birch_sapling",
+		"biomesoplenty:rainbow_birch_sapling",
 		"minecraft:glow_lichen",
 		{"id": "quark:glow_lichen_growth", "required": false},
 		{"id": "quark:potted_glow_lichen_growth", "required": false},

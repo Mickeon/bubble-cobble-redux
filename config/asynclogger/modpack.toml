@@ -25,8 +25,6 @@
 		"[EMI] The following EMI classes have mixins applied to them, which could fundamentally alter behavior and cause issues.",
 		"is tainted by",
 		# Relics missed some frames of animation, which causes GeckoLib to complain.
-		# Not only that, they're not resolving the path of Artifact's borders properly.
-		# I believe this is going to be fixed when Relics is updated.
 		"relics:textures/gui/tooltip",
 		# Appears every pause and it's frankly unneded.
 		"Saving chunks for level",

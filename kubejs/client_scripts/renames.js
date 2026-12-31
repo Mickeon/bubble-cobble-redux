@@ -194,6 +194,14 @@ ClientEvents.lang("en_us", event => {
 		"block.quark.pink_shingles": "Pink Fancy Shingles",
 		"block.quark.shingles": "Fancy Shingles"
 	})
+
+	event.addAll("open_in_inventory", {
+		"open_in_inventory.tooltip.use": "§3Right Click§8 to open",
+		"open_in_inventory.tooltip.use_shift": "§3Shift §8+ §3Right Click§8 to open",
+	})
+
+	// Just to be more specific.
+	event.add("immersive_furniture", "item.immersive_furniture.crafting_material", "Furnishing Material")
 })
 
 // This doesn't work for the first load.

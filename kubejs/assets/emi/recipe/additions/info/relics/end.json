@@ -5,7 +5,8 @@
 		{"type": "item", "id": "relics:midnight_mantle"},
 		{"type": "item", "id": "relics:chorus_staff"},
 		{"type": "item", "id": "relics:clot_of_time"},
-		{"type": "item", "id": "relics:glitchy_mantle"}
+		{"type": "item", "id": "relics:glitchy_mantle"},
+		{"type": "item", "id": "relics:astral_satchel"}
 	],
 	"text": "Can be found as loot in the End, strongholds, and similar transcending places."
 }

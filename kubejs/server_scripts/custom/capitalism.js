@@ -56,11 +56,16 @@ PlayerEvents.inventoryOpened("kubejs:menu", event => {
 	}
 })
 
+const MORNING_THRESHOLD = SEC * 31 // Slightly larger than the Shipping Bin's tick rate. It may trigger twice, but at least it triggers once.
+
 BlockEvents.blockEntityTick("bubble_cobble:shipping_bin", event => {
 	const shipping_bin = /** @type {$KubeBlockEntity} */ (event.block.entity)
-	if (!event.level.gameRules.getBoolean($GameRules.RULE_DAYLIGHT)) {
+	if (!event.level.gameRules.getBoolean($GameRules.RULE_DAYLIGHT)) { // If day-night cycle is stopped.
 		shipping_bin.info.tickFrequency(SEC * 5) // Mostly for debugging purposes.
+	} else if (event.level.getDayTime() % 24000 > MORNING_THRESHOLD) {
+		return // Not roughly 6:00 am.
 	}
+
 	const inventory = /** @type {$InventoryAttachment$Wrapped} */ (shipping_bin.attachments.get("inventory"))
 	let total_price = 0
 	for (let item_stack of inventory.getAllItems()) {
@@ -73,7 +78,7 @@ BlockEvents.blockEntityTick("bubble_cobble:shipping_bin", event => {
 		item_stack.shrink(99)
 	}
 	if (total_price == 0) {
-		return // Optimization.
+		return // Nothing to sell.
 	}
 
 	let coins = Currency.create_coins_from_value(total_price, [])

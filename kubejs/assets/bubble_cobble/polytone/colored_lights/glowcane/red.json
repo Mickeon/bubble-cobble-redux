@@ -1,7 +1,8 @@
 {
 	"targets": [
 		"biomeswevegone:red_glowcane",
-		"biomeswevegone:red_glow_bottle"
+		"biomeswevegone:red_glow_bottle",
+		"mega_showdown:wishing_star_crystal"
 	],
 	"colored_light": "#FC204D"
 }

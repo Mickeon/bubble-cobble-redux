@@ -242,13 +242,17 @@ ServerEvents.recipes(event => {
 		Ingredient.of("biomesoplenty:black_sand")
 	)
 
-	if (Platform.isLoaded("immersive_furniture")) {
-		event.replaceInput({id: "immersive_furniture:crafting_material"}, "minecraft:iron_ingot", "create:zinc_ingot")
-	}
+	// if (Platform.isLoaded("immersive_furniture")) {
+	// 	event.replaceInput({id: "immersive_furniture:crafting_material"}, "minecraft:iron_ingot", "create:zinc_ingot")
+	// }
 
 	if (Platform.isLoaded("urban_decor")) {
 		event.replaceInput({id: "urban_decor:chromite"}, "urban_decor:stainless_steel_nugget", "minecraft:iron_nugget")
 		event.replaceInput({id: "urban_decor:chromite"}, "minecraft:andesite", Ingredient.of("minecraft:prismarine").or("create:veridium").or("create:asurine"))
+		if (Platform.isLoaded("immersive_furniture")) {
+			// Make it more inaccessible (Crafting Material can be found as loot).
+			event.replaceInput({id: "immersive_furniture:crafting_material"}, "minecraft:iron_ingot", "urban_decor:stainless_steel_ingot")
+		}
 	}
 
 	// Flourescent Cattail into Glowstone.

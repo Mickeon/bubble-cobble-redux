@@ -1,7 +1,8 @@
 {
   "keys": [
     "cobblemon:red_card",
-    "fieldguide:page"
+    "fieldguide:page",
+    "gravestone:obituary"
   ],
   "pitch": 1.0,
   "soundEvent": "cobblemon:block.item_block.paper_small.place",

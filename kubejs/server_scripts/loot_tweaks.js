@@ -10,7 +10,7 @@ ServerEvents.tags("item", event => {
 	for (const wood_type of ["oak", "birch", "spruce", "jungle", "dark_oak", "bamboo", "acacia", "cherry", "mangrove", "warped", "crimson"]) {
 		event.add(
 			`bubble_cobble:${wood_type}_furniture`,
-			GENERAL_FURNITURE.and(RegExp(`.*:${wood_type}.*`)).itemIds
+			GENERAL_FURNITURE.and(RegExp(`:${wood_type}`)).itemIds
 		)
 	}
 })
@@ -30,7 +30,8 @@ LootJS.lootTables(event => {
 
 	// Furniture time.
 	if (Platform.isLoaded("handcrafted")) {
-		let furniture_pool = event.create("kubejs:furniture", "chest").createPool()
+		let furniture_loot_table = event.create("kubejs:furniture", "chest")
+		let furniture_pool = furniture_loot_table.createPool()
 
 		furniture_pool.addEntry(
 			LootEntry.tag("bubble_cobble:spruce_furniture", true).withWeight(10)
@@ -122,18 +123,22 @@ LootJS.lootTables(event => {
 			.matchDimension("minecraft:overworld")
 		)
 
-		furniture_pool.addEntry(LootEntry.empty().withWeight(200))
+		if (Platform.isLoaded("immersive_furniture")) {
+			furniture_pool.addEntry(LootEntry.of("immersive_furniture:crafting_material").setCount([10, 20]).withWeight(400))
+		} else {
+			furniture_pool.addEntry(LootEntry.empty().withWeight(200))
+		}
 
-		event.forEachTable(/.*chest.*/, table => {
+		event.forEachTable(/.*(chest|mvs).*/, table => {
 			// event.forEachTable(/supplementaries:loot\/galleon\/chest/, table => {
 			// console.log(`${table.lootType} |\t\t ${table.location}`)
 			if (table.lootType == "BLOCK") {
 				return // Otherwise, Chests would drop furniture at random when destroyed.
 			}
-			table.createPool().rolls(1).bonusRolls(1).addEntry(
+			table.createPool().rolls(1).bonusRolls(2).addEntry(
 				LootEntry.reference("kubejs:furniture")
 					.matchLocation({position: {y: Range.atLeast(50)}})
-					.randomChance(0.1)
+					.randomChance(0.2)
 			)
 		})
 	}
@@ -152,24 +157,26 @@ LootJS.lootTables(event => {
 
 		doohickey_pool.addEntry(
 			LootEntry.group([
-				LootEntry.of("bits_n_bobs:headlamp").withWeight(10).setCount([1, 2]),
 				LootEntry.of("bits_n_bobs:lightbulb").withWeight(8).setCount([1, 3]),
 				LootEntry.of("supplementaries:redstone_illuminator").withWeight(6).setCount([1, 2]),
 				loot_table_from_tag("supplementaries:candle_holders").withWeight(6).setCount([1, 3]),
-				LootEntry.of("supplementaries:crystal_display").withWeight(4).setCount([1, 3]),
+				LootEntry.of(Platform.isLoaded("subterrous") ? "subterrous:glass_bulb" : "supplementaries:ropes").withWeight(6).setCount([2, 4]),
+				LootEntry.of("bits_n_bobs:headlamp").withWeight(4).setCount([1, 8]),
 				LootEntry.of("create:nixie_tube").withWeight(3).setCount([2, 4]),
 				LootEntry.of("bits_n_bobs:nixie_board").withWeight(3).setCount([2, 4]).limitCount(2, 4),
 				LootEntry.of("bits_n_bobs:large_nixie_tube").withWeight(3).setCount([2, 4]),
+				LootEntry.of("supplementaries:crystal_display").withWeight(3).setCount([1, 3]),
+				loot_table_from_tag("snowyspirit:glow_lights").withWeight(3).setCount([2, 4]),
 				LootEntry.of("create:rose_quartz_lamp").withWeight(2).setCount([1, 3]),
 				loot_table_from_tag("bubble_cobble:lanterns").withWeight(2).setCount([1, 4]),
-				loot_table_from_tag("snowyspirit:glow_lights").withWeight(2).setCount([2, 4]),
+				loot_table_from_tag(Platform.isLoaded("quark") ? "quark:crystal_lamp" : "supplementaries:ropes").withWeight(2),
 				LootEntry.of("bits_n_bobs:brass_lamp").withWeight(1),
 			])
 		)
 		let flute_names = [
-			"Amongus Drip", "Cara Mia Addio", "Carol", "Despacito",	"Fallen Kingdom",
-			"Lava Chicken", "Megalovania", "Shooting Stars", "Sweden",
-			"Revenge", "Revenge Full", "Wet Hands",
+			"Amongus Drip", "Cara Mia Addio", "Carol", "Cat", "Despacito", "Fallen Kingdom",
+			"Graze The Roof", "Green Days", "Lava Chicken", "Megalovania",
+			"Shooting Stars", "Sweden", "Revenge", "Revenge Full", "Wet Hands",
 		]
 
 		event.create("kubejs:doohickey/flutes", "chest").createPool().addEntry(
@@ -180,24 +187,22 @@ LootJS.lootTables(event => {
 
 		doohickey_pool.addEntry(
 			LootEntry.group([
-				LootEntry.of("supplementaries:cog_block").withWeight(20).setCount([1, 3]),
 				loot_table_from_tag("supplementaries:awnings").withWeight(20).setCount([1, 3]),
 				loot_table_from_tag("supplementaries:buntings").withWeight(20).setCount([2, 4]),
-				LootEntry.of("brewinandchewin:coaster").withWeight(20).setCount([1, 3]),
+				LootEntry.reference("kubejs:doohickey/flutes").withWeight(15),
+				LootEntry.of("brewinandchewin:coaster").withWeight(12).setCount([1, 3]),
 				LootEntry.of("supplementaries:soap").withWeight(10).setCount([1, 3]),
 				LootEntry.of("supplementaries:bamboo_spikes").withWeight(10).setCount([2, 4]),
 				LootEntry.of("supplementaries:turn_table").withWeight(10).setCount([1, 2]),
 				LootEntry.of("supplementaries:crank").withWeight(10).setCount([1, 2]),
+				LootEntry.of("supplementaries:cog_block").withWeight(10).setCount([1, 3]),
 				LootEntry.of("supplementaries:bubble_blower").withWeight(8),
-				LootEntry.reference("kubejs:doohickey/flutes").withWeight(8),
 				loot_table_from_tag("arts_and_crafts:chalk_sticks").withWeight(8).setCount([1, 2]),
 				loot_table_from_tag("arts_and_crafts:paintbrushes").withWeight(8),
 				LootEntry.of("supplementaries:jar").withWeight(6),
 				LootEntry.of("supplementaries:spring_launcher").withWeight(6).setCount([1, 2]),
 				LootEntry.of("supplementaries:bellows").withWeight(6).setCount([1, 3]),
 				LootEntry.of("supplementaries:timber_frame").withWeight(6).setCount([1, 4]),
-				LootEntry.of("supplementaries:timber_brace").withWeight(6).setCount([1, 4]),
-				LootEntry.of("supplementaries:timber_cross_brace").withWeight(6).setCount([1, 4]),
 				LootEntry.of("supplementaries:relayer").withWeight(4).setCount([2, 6]),
 				LootEntry.of("supplementaries:faucet").withWeight(4).setCount([1, 2]),
 				LootEntry.of("supplementaries:doormat").withWeight(4).setCount([1, 2]),
@@ -209,19 +214,19 @@ LootJS.lootTables(event => {
 				loot_table_from_tag("supplementaries:presents").withWeight(4).setCount([1, 2]),
 				loot_table_from_tag("arts_and_crafts:decorated_pots").withWeight(4),
 				LootEntry.of("supplementaries:slingshot").withWeight(2),
-				LootEntry.of("immersive_paintings:graffiti").withWeight(2).setCount([1, 2]),
-				LootEntry.of("immersive_paintings:glow_graffiti").withWeight(2).setCount([1, 2]),
+				LootEntry.of("immersive_paintings:graffiti").withWeight(1).setCount([1, 2]),
+				LootEntry.of("immersive_paintings:glow_graffiti").withWeight(1).setCount([1, 2]),
 				LootEntry.of("supplementaries:cannon").withWeight(1),
 			])
 		)
 
 		doohickey_pool.addEntry(
 			LootEntry.group([
-				LootEntry.of("create:hand_crank").withWeight(10).setCount([1, 2]),
 				loot_table_from_tag("create:dyed_table_cloths").withWeight(10).setCount([2, 4]),
+				LootEntry.of("create:desk_bell").withWeight(8),
+				LootEntry.of("create:hand_crank").withWeight(6).setCount([1, 2]),
+				LootEntry.of("create:placard").withWeight(6),
 				loot_table_from_tag("create:valve_handles").withWeight(6),
-				LootEntry.of("create:desk_bell").withWeight(6),
-				LootEntry.of("create:placard").withWeight(4),
 				loot_table_from_tag("create:postboxes").withWeight(4).setCount([1, 2]),
 				loot_table_from_tag("create:toolboxes").withWeight(2),
 				LootEntry.of("copycats:copycat_light_weighted_pressure_plate").withWeight(2),
@@ -229,6 +234,25 @@ LootJS.lootTables(event => {
 				LootEntry.of("create:peculiar_bell").withWeight(1),
 			])
 		)
+
+		if (Platform.isLoaded("quark") && Platform.isLoaded("subterrous")) {
+			doohickey_pool.addEntry(
+				LootEntry.group([
+					LootEntry.of("subterrous:amethyst_torch").withWeight(10).setCount([2, 4]),
+					LootEntry.of("subterrous:citrine_torch").withWeight(10).setCount([2, 4]),
+					LootEntry.of("subterrous:emerald_torch").withWeight(6).setCount([2, 4]),
+					LootEntry.of("subterrous:lapis_torch").withWeight(6).setCount([2, 4]),
+					LootEntry.of("subterrous:diamond_torch").withWeight(6).setCount([2, 4]),
+					LootEntry.of("subterrous:redstone_node").withWeight(6).setCount([2, 8]),
+					LootEntry.of("subterrous:note_channel").withWeight(6).setCount([2, 6]),
+					LootEntry.of("quark:magnet").withWeight(6).setCount([1, 2]),
+					LootEntry.of("quark:redstone_randomizer").withWeight(4).setCount([1, 3]),
+					LootEntry.of("subterrous:stochastor").withWeight(2).setCount([1, 3]),
+					loot_table_from_tag("subterrous:inventory_nodes").withWeight(2).setCount([2, 4]),
+					loot_table_from_tag("subterrous:ledgers").withWeight(2).setCount([2, 4]),
+				])
+			)
+		}
 
 		event.forEachTable(/.*chest.*/, table => {
 			if (table.lootType == "BLOCK") {
@@ -238,7 +262,7 @@ LootJS.lootTables(event => {
 			table.firstPool().addEntry(LootEntry.reference("kubejs:doohickey").withWeight(10).randomChance(0.1))
 			table.createPool().rolls([2, 5]).bonusRolls(3)
 					.addEntry(LootEntry.reference("kubejs:doohickey").withWeight(1))
-					.addEntry(LootEntry.empty().withWeight(12))
+					.addEntry(LootEntry.empty().withWeight(10))
 		})
 
 		event.getLootTable("minecraft:gameplay/fishing/junk").firstPool().addEntry(
