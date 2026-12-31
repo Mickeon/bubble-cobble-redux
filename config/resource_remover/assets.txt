@@ -1,0 +1,32 @@
+# See https://www.curseforge.com/minecraft/mc-mods/resource-remover.
+# Placeholders.
+moonlight:textures/map/decorations/dummy1.png
+moonlight:textures/map/decorations/dummy2.png
+# Huge painting of a troll face.
+lodestone:textures/painting/lefunny.png
+# watut:*particles*
+copycats:textures/block/identifiable_texture.png
+
+# Very large icons.
+moogs_structures:textures/gui/*
+accessories:textures/gui/sprites/highlight/clickbait.png
+
+# From CoffeeGUI Modded. We don't have these mods.
+^(chipped|chisel|clientsort|cursors_extended|ftblibrary|iceandfire|immersiveoverlays|inventorio|inventory_sort|inventorymanagement|jei|lightweight-inventory-sorting|more_heart_types|levelz|nemos_inventory_sorting|rei|terrastorage|toms_storage|origins|waystones|yyzsbackpack):.*
+# Unused Enchantment Book/Potion textures.
+^(apotheosis|apothic_attributes|ars_nouveau|enchantments_plus|enderio|friendsandfoes|frostiful|goblintraders|jlme|potionsmaster|somanyenchantments|terramity|tombstone|undergarden|upgrade_aquatic):.*
+
+# Unused plated foods, as we don't have the corresponding mods.
+# ^displaydelight:.*(abd|acd|ad|cd|crd|ctd|df|ed|edd|fd|fr|lm|nd|od|pd)_.*
+
+# Unnecessary. We only use the default Pokemon Egg, no types.
+^cobbreeding:models/item/[^_]*_?[^_]*_pokemon_egg.json$
+
+# "Failed to load item light source" warning.
+^supplementaries:dynamiclights/item/candle_holder_.*_(legacy|culpric|ender|soul|spectacle).json$
+
+# A whole slew of errors since they don't even exist in the modpack.
+^urban_decor:.*(blurple|canary|coral|lavender|rose|sacramento|sangria|sky|umber|wasabi)_.*
+
+# From Rainbow's Foliage Polytone Edition. We don't have these mods.
+^(abundant_atmosphere|abyssal_decor|aether|aether_redux|afc|ars_elemental|ars_nouveau|atmospheric|autumnity|betterend|biomemakeover|bloomingnature|bountifulfares|burnt|chipped|cluttered|croptopia|deep_aether|deeperdarker|ecologics|environmental|eternal_starlight|flying_stuff|fruitsdelight|goety|goodending|malum|manors_bounty|meadow|midgar|mysticsbiomes|natures_spirit|newworld|nomansland|psychedelicraft|pyrellium|rediscovered|regions_unexplored|spawn|tconstruct|tfc|traverse|twilightforest|undergarden|upgrade_aquatic|vinery|wetland_whimsy|windswept):.*

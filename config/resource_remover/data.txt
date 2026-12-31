@@ -1,0 +1,4 @@
+# See https://www.curseforge.com/minecraft/mc-mods/resource-remover.
+
+# A whole slew of errors since they don't even exist in the modpack.
+^urban_decor:.*(blurple|canary|coral|lavender|rose|sacramento|sangria|sky|umber|wasabi)_.*

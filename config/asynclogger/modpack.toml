@@ -30,6 +30,9 @@
 		"relics:textures/gui/tooltip",
 		# Appears every pause and it's frankly unneded.
 		"Saving chunks for level",
+		# Yes, I know what I am removing via ResourceRemover.
+		"Prevented listing of resource",
+		"Prevented loading of resource",
 		# From Vanilla Backport compat. We don't have those mods, we don't need their leaf colors.
 		"Failed to parse leaf color minecraft",
 		# Unavoidable parsing errors for Integrated Structures.

@@ -9665,6 +9665,45 @@
             ]
         },
         {
+            "pakku_id": "WtwVdxFMogYyncC0",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "resource-remover"
+            },
+            "name": {
+                "curseforge": "Resource Remover"
+            },
+            "id": {
+                "curseforge": "1515884"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "resource_remover-1.0-1.21.3-neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1",
+                        "1.21.3",
+                        "1.21.2"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7935/686/resource_remover-1.0-1.21.3-neoforge.jar",
+                    "id": "7935686",
+                    "parent_id": "1515884",
+                    "hashes": {
+                        "sha1": "cf3c66954fc728b620e07bdabb2030c0f1f2748d",
+                        "md5": "4ca3324332192027856120d4056bec78"
+                    },
+                    "required_dependencies": [],
+                    "size": 11202,
+                    "date_published": "2026-04-16T15:49:14.240Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "FSqtWqtlwV6CLO2H",
             "pakku_links": [
                 "MxaX5tahc4l2zYkS",
